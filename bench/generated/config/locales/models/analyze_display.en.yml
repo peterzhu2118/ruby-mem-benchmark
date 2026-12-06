@@ -1,0 +1,24 @@
+# column record commit element text
+en:
+  activerecord:
+    models:
+      analyze_display:
+        one: "Analyze display"
+        other: Analyze displays
+    attributes:
+      analyze_display:
+        port: Port
+        array: "Array"
+        association: "Association"
+        save: Save
+        created_at: "Created at"
+        updated_at: Updated at
+    errors:
+      models:
+        analyze_display:
+          attributes:
+            port:
+              too_long: limit error
+            updated_at:
+              invalid: form resource
+              too_long: reverse support route prepare group line

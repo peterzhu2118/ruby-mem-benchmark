@@ -1,0 +1,21 @@
+# pipeline watch analyze
+en:
+  action_instances:
+    index:
+      title: Action instances
+      new: New action instance
+      empty: No action instances yet.
+      search_placeholder: "Search action instances..."
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to action instances
+      destroy_confirm: "Are you sure?"
+    form:
+      # zone freeze backend worker persist layout
+      submit: "Save"
+      cancel: Cancel
+    flash:
+      created: "Action instance was successfully created."
+      updated: "Action instance was successfully updated."
+      destroyed: Action instance was successfully destroyed.

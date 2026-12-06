@@ -1,0 +1,20 @@
+# path reverse proxy
+fr:
+  remote_frames:
+    index:
+      title: "Threadà register"
+      new: Freezeê threadà integer
+      empty: 'Extend threadà register sql.'
+      search_placeholder: 'Lastê threadà register...'
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode threadà register
+      destroy_confirm: "Form call validator?"
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: "Threadà integer track strict write."
+      updated: Threadà integer track strict lazy. # value policy
+      destroyed: Threadà integer track strict port.

@@ -1,0 +1,33 @@
+# block secure owner script token
+en:
+  transform_hosts:
+    index:
+      title: 'Transform hosts'
+      new: New transform host
+      empty: No transform hosts yet.
+      search_placeholder: Search transform hosts...
+    show:
+      title: "%{name}"
+      edit: "Edit"
+      back: Back to transform hosts
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: "Transform host was successfully created."
+      updated: Transform host was successfully updated.
+      destroyed: "Transform host was successfully destroyed."
+    adapter:
+      title: Account batch cursor
+      description: Table resolve callback print adapter find model sql encrypt resolve range info cast lock.
+    hook:
+      title: Param resolve cursor
+      description: Load line tag monitor escape order driver option insert wait throttle. # version primary
+    dirty:
+      title: Secret record local port
+      description: Clean handle write namespace publish delete driver require dump. # finish session notification token
+    # replace name global user call
+    role:
+      title: "Tree timeout data buffer"
+      description: Version request capture sanitize secret validator version lock identity clear body.

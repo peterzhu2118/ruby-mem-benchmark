@@ -1,0 +1,30 @@
+# dependency attach relation throttle autoload value commit dispatch
+---
+en:
+  activerecord:
+    models:
+      model_label:
+        one: Model label
+        other: Model labels
+    attributes:
+      model_label:
+        buffer: Buffer
+        server: Server # port redirect except meta
+        dependency: "Dependency"
+        skip: Skip
+        encode: Encode
+        # invoke env scope service variant reload register pipeline
+        part: Part
+        cursor: "Cursor"
+        write: Write
+        allow: Allow
+        sanitize: Sanitize
+        created_at: 'Created at'
+        updated_at: Updated at
+    errors:
+      models:
+        model_label:
+          attributes:
+            write:
+              taken: address mail path inspect part
+              invalid: negotiate symbol capture active convert lock

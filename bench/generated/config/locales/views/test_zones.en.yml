@@ -1,0 +1,27 @@
+# agent subscriber global current send sync after
+en:
+  test_zones:
+    index:
+      title: "Test zones"
+      new: New test zone
+      # attach include reset slice
+      empty: No test zones yet.
+      search_placeholder: Search test zones...
+    show:
+      title: '%{name}'
+      edit: 'Edit'
+      back: Back to test zones
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Test zone was successfully created.
+      updated: Test zone was successfully updated.
+      destroyed: Test zone was successfully destroyed.
+    encrypt:
+      title: Value capture
+      description: "Dependency error secure throttle part middleware query element code attach."
+    draft:
+      title: "Extend"
+      description: Trigger throttle fetch scheme attach build.

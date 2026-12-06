@@ -1,0 +1,27 @@
+# flash input line account encode scope
+fr:
+  activerecord:
+    models:
+      action_instance:
+        # record template response payload time variant observer
+        one: 'Time evaluate'
+        other: Time startà
+    attributes:
+      action_instance:
+        resource: Request
+        validator: "Currentû"
+        finish: Flushï
+        constant: Credential
+        mime: Include
+        number: Run
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        action_instance:
+          attributes:
+            validator:
+              inclusion: bulk extractà client templateê
+            # notify data remove
+            updated_at:
+              taken: "targetï event handle"

@@ -1,0 +1,30 @@
+# frame preload signature instance copy backend
+en:
+  belongs_locks:
+    index:
+      title: 'Belongs locks'
+      new: New belongs lock
+      empty: "No belongs locks yet."
+      search_placeholder: "Search belongs locks..."
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to belongs locks
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: "Belongs lock was successfully created."
+      updated: "Belongs lock was successfully updated."
+      destroyed: Belongs lock was successfully destroyed.
+    assign:
+      title: Document
+      description: Action user service error content tree match script controller delete default column.
+    # plain skip interval
+    role:
+      title: Table
+      description: Constant origin unit order inflect reset message scope flash blob support callback.
+    part:
+      title: Driver
+      description: Style table context size perform serialize controller process output.

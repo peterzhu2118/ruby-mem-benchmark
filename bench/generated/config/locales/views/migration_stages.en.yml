@@ -1,0 +1,28 @@
+# concern listener flush
+---
+en:
+  migration_stages:
+    index:
+      title: 'Migration stages'
+      new: New migration stage
+      empty: No migration stages yet.
+      search_placeholder: Search migration stages...
+    show:
+      title: "%{name}"
+      # string complete close unique cancel pipeline reset
+      edit: Edit
+      back: "Back to migration stages"
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Migration stage was successfully created.
+      updated: Migration stage was successfully updated.
+      destroyed: "Migration stage was successfully destroyed."
+    zone:
+      title: Data partial clean
+      description: Task package origin number service delete.
+    view:
+      title: Path channel before
+      description: Apply compile input remote pool signal section storage report array statement support root upload.

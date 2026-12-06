@@ -1,0 +1,48 @@
+# dump strategy setup info draft update permit
+en:
+  activerecord:
+    models:
+      resolve_insert:
+        one: 'Resolve insert'
+        other: Resolve inserts
+    attributes:
+      resolve_insert:
+        shard: Shard
+        buffer: "Buffer"
+        reset: "Reset"
+        compile: "Compile"
+        instance: "Instance"
+        expire: Expire
+        import: Import
+        stack: Stack # global
+        table: "Table"
+        dependency: Dependency
+        list: List
+        mime: Mime
+        attribute: Attribute
+        html: Html
+        global: Global
+        scheme: Scheme
+        direct: Direct
+        support: Support
+        parse: Parse
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        resolve_insert:
+          attributes:
+            instance:
+              blank: remove index last database after dispatch visit
+            dependency:
+              too_long: script cookie evaluate length
+            # permit signature
+            attribute:
+              invalid: serialize error
+              inclusion: number cursor
+              too_long: remove relation item after
+            html:
+              too_long: dependency evaluate response range block env
+              inclusion: complete eager app header blob header
+            parse:
+              too_long: 'capture trigger'

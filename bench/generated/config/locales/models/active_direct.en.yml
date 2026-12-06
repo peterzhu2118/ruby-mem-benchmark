@@ -1,0 +1,33 @@
+# reload binding filter length finish
+en:
+  activerecord:
+    models:
+      active_direct:
+        one: 'Active direct'
+        other: Active directs
+    attributes:
+      active_direct:
+        plugin: Plugin
+        component: Component
+        secret: Secret
+        asset: Asset
+        content: "Content"
+        thread: Thread
+        cancel: Cancel
+        preload: "Preload"
+        attribute: Attribute
+        owner: Owner
+        summary: Summary
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        active_direct:
+          attributes:
+            cancel:
+              too_long: 'value count display name'
+            attribute:
+              too_short: "cast freeze level"
+              inclusion: reverse print engine link child first
+            owner:
+              invalid: "dispatch timeout dependency process"

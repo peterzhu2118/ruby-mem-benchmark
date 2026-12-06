@@ -1,0 +1,23 @@
+# column proxy name content
+fr:
+  code_cancels:
+    index:
+      title: Record env
+      new: Freezeê record readû
+      empty: Extend record env sql. # each negotiate address global
+      search_placeholder: Lastê record env...
+    show:
+      title: "%{name}"
+      edit: "Param"
+      back: 'Transaction mode record env'
+      destroy_confirm: "Form call validator?"
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: Record readû track strict write.
+      updated: 'Record readû track strict lazy.'
+      destroyed: Record readû track strict port.
+    mail:
+      title: "Pluginé bodyà inflectï"
+      description: Templateé run backendç item timeouté schema.

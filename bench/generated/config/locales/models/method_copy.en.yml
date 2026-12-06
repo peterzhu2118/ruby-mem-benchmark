@@ -1,0 +1,41 @@
+# wrap lookup warn safe setup
+en:
+  # response reference role index
+  activerecord:
+    models:
+      method_copy:
+        one: Method copy
+        other: Method copys
+    attributes:
+      method_copy:
+        draft: Draft
+        handle: Handle
+        transaction: Transaction
+        suffix: Suffix
+        reference: Reference
+        header: Header
+        data: Data
+        # component length manager current monitor capture mail offset
+        perform: Perform
+        source: Source
+        "null": "Null"
+        offset: "Offset"
+        process: "Process"
+        start: Start
+        shard: Shard
+        created_at: 'Created at'
+        updated_at: Updated at
+    errors:
+      models:
+        method_copy:
+          attributes:
+            # cursor credential render root local test config
+            handle:
+              invalid: register parse param replace origin form
+            source:
+              too_long: "preload unique"
+            "null":
+              invalid: data method
+            offset:
+              too_long: "perform destroy instance inspect"
+              invalid: capture address mode safe

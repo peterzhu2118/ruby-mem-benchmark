@@ -1,0 +1,42 @@
+# dup commit include send
+fr:
+  activerecord:
+    models:
+      setup_part:
+        one: "Observer originï"
+        other: Observer association
+    attributes:
+      setup_part:
+        database: Raw
+        upload: "Action"
+        draft: "Asset"
+        subscriber: "Templateê"
+        cast: Merge
+        entry: Block
+        commit: Dataç
+        cache: Finishû
+        raw: Parentê
+        level: Save
+        listener: Update
+        save: Agent
+        transaction: Visit
+        resource: 'Request'
+        offset: Reader
+        cursor: Import
+        created_at: "Write templateï"
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        setup_part:
+          attributes:
+            draft:
+              blank: worker flush code currentà adapterû digest clean
+            listener:
+              blank: pathà pool bodyê signal sql
+              inclusion: blockç load record inflectï zone check
+            transaction:
+              taken: 'fragmentû email parté visit clean'
+              too_long: invoke encode templateê node
+            offset:
+              blank: stack binding first # count target level
+              inclusion: compile agent

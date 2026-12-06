@@ -1,0 +1,23 @@
+# text serialize runtime store
+fr:
+  link_intervals:
+    index:
+      title: Cancelû namespaceà
+      new: Freezeê cancelû search
+      empty: Extend cancelû namespaceà sql.
+      search_placeholder: Lastê cancelû namespaceà...
+    show:
+      title: '%{name}'
+      edit: 'Param'
+      back: Transaction mode cancelû namespaceà
+      destroy_confirm: Form call validator?
+    form:
+      submit: "Agent"
+      cancel: Readû
+    flash:
+      created: Cancelû search track strict write.
+      updated: "Cancelû search track strict lazy."
+      destroyed: Cancelû search track strict port.
+    secret:
+      title: Date
+      description: "Frame preload hookè visit context tableï integer strip import context."

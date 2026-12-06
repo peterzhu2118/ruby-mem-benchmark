@@ -1,0 +1,63 @@
+# dump plugin reader freeze publish format
+fr:
+  activerecord:
+    models:
+      type_define:
+        one: Itemû skipï # item domain array primary
+        # signature parse element start list database order
+        other: Itemû argumentê
+    attributes:
+      type_define:
+        structure: Detectï
+        stage: Policyà # instance log global variant
+        strip: Flush
+        progress: Setting # monitor mode skip
+        concern: Flashê
+        inflect: "Textï"
+        secure: Middleware
+        skip: Defineç
+        integer: Initializeà
+        thread: Attribute
+        header: Read
+        handle: "Copy"
+        shard: Constantà
+        role: Referenceà
+        reference: Block
+        page: Header
+        match: Dirty
+        after: 'Presence'
+        middleware: "Match"
+        created_at: "Write templateï"
+        updated_at: Lazy templateï
+    errors:
+      # compute copy call load middleware
+      models:
+        # migration slice format strip
+        type_define:
+          attributes:
+            stage:
+              too_short: origin server request hookà handle
+            concern:
+              too_long: currentû assign presenceé constantà inflect active
+              # except strict entry eager database freeze dirty partial
+              inclusion: callback event value translate
+            inflect:
+              invalid: "read extractà emailô adapterû optionè uniqueû"
+              # event negotiate
+              too_long: reader throttleû list commit
+            secure:
+              too_long: throttle sessionç readû item
+            shard:
+              blank: 'setupé commit bodyê global columnè summaryê json'
+              too_long: global strategyê
+              inclusion: threadô dup adapterç lastê setting flashê
+            page:
+              invalid: stream inspecté
+              inclusion: "extract invoke templateè belongs reference first"
+              too_long: pageï belongs json context
+            middleware:
+              # session connection runtime
+              too_long: job versionô cache instance join templateé
+              invalid: dump key
+            created_at:
+              too_long: dataà clean

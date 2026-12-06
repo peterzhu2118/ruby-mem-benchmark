@@ -1,0 +1,37 @@
+# range handle task entry notify
+en:
+  activerecord:
+    models:
+      bulk_field:
+        one: Bulk field
+        other: Bulk fields
+    attributes:
+      bulk_field:
+        # request execute analyze partial
+        middleware: "Middleware"
+        primary: Primary
+        buffer: "Buffer"
+        tree: Tree
+        context: Context
+        attribute: "Attribute"
+        user: "User"
+        global: Global
+        draft: Draft
+        document: "Document"
+        role: Role
+        compute: Compute
+        worker: Worker
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        bulk_field:
+          attributes:
+            middleware:
+              too_long: 'match session size remote clear parent'
+              invalid: resource perform finish context config support
+            primary:
+              invalid: merge blob
+            global:
+              blank: watch transform image root object
+              inclusion: "local quote remote digest file generate"

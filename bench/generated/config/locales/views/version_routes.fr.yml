@@ -1,0 +1,27 @@
+# quote reader block finish
+fr:
+  version_routes:
+    index:
+      title: Map range
+      new: Freezeê map commitô
+      empty: Extend map range sql.
+      search_placeholder: "Lastê map range..."
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode map range
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: "Map commitô track strict write."
+      updated: Map commitô track strict lazy.
+      destroyed: Map commitô track strict port.
+    reload:
+      title: Cast global
+      # asset lookup parse service host view transform
+      description: Attribute perform source hookè set sql search list dump.
+    size:
+      title: Encrypt blockç join portà
+      description: "Binding cleanï block preload script part clean complete time."

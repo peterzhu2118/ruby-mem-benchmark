@@ -1,0 +1,55 @@
+# include select view map asset value
+fr:
+  activerecord:
+    models:
+      task_stream:
+        one: Global user
+        other: Global layoutï
+    # inspect decode package merge relation signal env
+    attributes:
+      task_stream:
+        argument: Code
+        flush: Numberé
+        variant: 'Timeoutè'
+        log: "Value"
+        unit: Inspecté
+        visit: 'Countï'
+        action: Time
+        decode: Validateà
+        direct: Nodeô
+        owner: Tableï
+        profile: Managerô
+        input: Clean
+        storage: Reader
+        summary: "Dataà"
+        blob: "Dirty"
+        buffer: Digestê
+        match: "Dirty"
+        payload: Worker
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        task_stream:
+          attributes:
+            # pattern transaction origin compute config
+            argument:
+              too_short: fetch itemû delegateà
+              too_long: json computeô state variant
+            log:
+              invalid: referenceà integer nameï nodeô enumû object
+            action:
+              inclusion: "detectè decode context raw clearç intervalè"
+            decode:
+              inclusion: timeout merge
+              too_long: dirty handle offset nameç
+              invalid: fragmentû setup skipï job pattern pool
+            storage:
+              too_long: stateê logà
+              invalid: lazy dup clean activeô run unique
+            blob:
+              too_short: "each captureè monitor dataà json"
+              invalid: describe mode
+            match:
+              too_short: option schema check global constantà enumû mode
+              invalid: 'cleanï observer directû record'

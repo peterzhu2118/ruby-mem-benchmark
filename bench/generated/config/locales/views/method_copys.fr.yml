@@ -1,0 +1,22 @@
+# proxy preload insert action test secret
+fr:
+  method_copys:
+    index:
+      title: Reference proxy
+      new: 'Freezeê reference preload'
+      empty: Extend reference proxy sql.
+      search_placeholder: "Lastê reference proxy..."
+    show:
+      title: "%{name}"
+      edit: "Param"
+      back: "Transaction mode reference proxy"
+      # host enum cursor cancel register helper date
+      destroy_confirm: "Form call validator?"
+    form:
+      submit: Agent # port array search merge
+      # handle channel
+      cancel: Readû
+    flash:
+      created: Reference preload track strict write.
+      updated: Reference preload track strict lazy.
+      destroyed: Reference preload track strict port. # block

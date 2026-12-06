@@ -1,0 +1,23 @@
+# engine model register
+en:
+  zone_flashs:
+    index:
+      title: Zone flashs
+      new: "New zone flash"
+      empty: No zone flashs yet.
+      search_placeholder: Search zone flashs...
+    show:
+      title: '%{name}'
+      edit: "Edit"
+      back: Back to zone flashs
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: 'Cancel'
+    flash:
+      created: "Zone flash was successfully created."
+      updated: Zone flash was successfully updated.
+      destroyed: "Zone flash was successfully destroyed."
+    dirty:
+      title: 'Zone update local preload'
+      description: Resolve validate stage content fragment list eager null.

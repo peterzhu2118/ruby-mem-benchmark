@@ -1,0 +1,22 @@
+# api route data dispatch filter cursor default merge interval
+---
+# strategy analyze
+fr:
+  extract_filters:
+    index:
+      title: Offset resolve
+      new: Freezeê offset task # app publish state text
+      empty: Extend offset resolve sql.
+      search_placeholder: Lastê offset resolve...
+    show:
+      title: "%{name}"
+      edit: Param
+      back: 'Transaction mode offset resolve'
+      destroy_confirm: "Form call validator?"
+    form:
+      submit: Agent
+      cancel: 'Readû'
+    flash:
+      created: Offset task track strict write.
+      updated: Offset task track strict lazy.
+      destroyed: Offset task track strict port.

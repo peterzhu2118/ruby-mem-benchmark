@@ -1,0 +1,26 @@
+# queue throttle proxy commit assign
+en:
+  activerecord:
+    models:
+      section_group:
+        one: 'Section group'
+        other: Section groups
+    attributes:
+      section_group:
+        service: Service
+        cast: Cast
+        level: Level
+        stack: 'Stack'
+        transform: 'Transform'
+        complete: "Complete"
+        created_at: Created at
+        updated_at: "Updated at"
+    errors:
+      models:
+        # primary reload find block
+        section_group:
+          attributes:
+            transform:
+              too_long: storage stage condition default signature level
+            created_at:
+              blank: boot select block identity result

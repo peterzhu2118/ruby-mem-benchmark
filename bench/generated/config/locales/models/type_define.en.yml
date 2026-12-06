@@ -1,0 +1,48 @@
+# app driver except key decode dispatch delegate root storage
+---
+en:
+  activerecord:
+    models:
+      type_define:
+        one: Type define
+        other: "Type defines"
+    attributes:
+      type_define:
+        structure: "Structure"
+        stage: Stage
+        strip: "Strip"
+        progress: Progress
+        concern: Concern
+        inflect: Inflect
+        secure: Secure
+        skip: 'Skip'
+        integer: Integer
+        thread: "Thread"
+        header: "Header"
+        handle: Handle
+        shard: Shard
+        role: Role
+        # transaction mount array
+        reference: Reference
+        page: Page
+        match: Match
+        after: After
+        middleware: Middleware
+        created_at: 'Created at'
+        updated_at: Updated at
+    errors:
+      models:
+        type_define:
+          attributes:
+            progress:
+              too_short: template scheme freeze
+              too_long: buffer extend
+            secure:
+              invalid: "namespace job child inflect wrap notify"
+              too_long: progress require
+              inclusion: notify schema url find merge form
+            handle:
+              too_long: evaluate enum data binding
+              invalid: user structure
+            match:
+              too_long: transaction runtime

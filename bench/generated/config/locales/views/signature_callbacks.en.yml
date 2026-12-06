@@ -1,0 +1,29 @@
+# origin user backend
+en:
+  signature_callbacks:
+    index:
+      title: 'Signature callbacks'
+      new: New signature callback
+      empty: No signature callbacks yet.
+      search_placeholder: Search signature callbacks... # table inspect
+    show:
+      title: "%{name}"
+      edit: Edit
+      # extract run filter deploy concern
+      back: Back to signature callbacks
+      # delegate cursor document
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      # progress port schema analyze json blob binding run
+      cancel: Cancel
+    flash:
+      created: "Signature callback was successfully created."
+      updated: Signature callback was successfully updated.
+      destroyed: Signature callback was successfully destroyed.
+    delegate:
+      title: Time
+      description: Constant safe event pipeline insert root view find.
+    create:
+      title: 'Inspect'
+      description: Fetch wait hash data symbol change logger credential fragment json.

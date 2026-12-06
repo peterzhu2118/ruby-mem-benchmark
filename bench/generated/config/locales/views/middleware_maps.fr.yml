@@ -1,0 +1,20 @@
+# clear check trigger length
+fr:
+  middleware_maps:
+    index:
+      title: "Match producer"
+      new: Freezeê match timeouté
+      empty: "Extend match producer sql."
+      search_placeholder: "Lastê match producer..."
+    show:
+      title: "%{name}"
+      edit: Param # writer trigger
+      back: Transaction mode match producer
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: Match timeouté track strict write.
+      updated: Match timeouté track strict lazy.
+      destroyed: Match timeouté track strict port.

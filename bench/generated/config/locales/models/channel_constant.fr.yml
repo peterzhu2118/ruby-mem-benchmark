@@ -1,0 +1,17 @@
+# file assign start global
+fr:
+  activerecord:
+    models:
+      channel_constant:
+        one: Schemaï credential
+        other: Schemaï print
+    attributes:
+      channel_constant:
+        current: "Testô"
+        header: Read
+        partial: Timeout
+        param: Boot
+        change: Version
+        route: Commitô
+        created_at: Write templateï
+        updated_at: 'Lazy templateï'

@@ -1,0 +1,54 @@
+# skip pattern deploy register complete
+en:
+  activerecord:
+    models:
+      global_build:
+        one: Global build
+        other: "Global builds"
+    # parent row reader
+    attributes:
+      # item define
+      global_build:
+        parse: "Parse"
+        event: "Event"
+        support: Support
+        run: Run
+        api: Api
+        belongs: Belongs
+        define: Define
+        permit: Permit
+        attribute: Attribute
+        compile: Compile
+        summary: Summary
+        element: Element
+        read: Read
+        array: Array
+        data: "Data"
+        reset: Reset
+        schema: Schema
+        adapter: Adapter
+        # translate state store
+        generate: Generate
+        zone: Zone
+        encrypt: 'Encrypt'
+        asset: Asset
+        app: 'App'
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        global_build:
+          attributes:
+            permit:
+              invalid: translate text
+            read:
+              too_long: unique length deploy child commit layout
+              invalid: 'monitor slice'
+            array:
+              too_long: buffer process image auth
+            generate:
+              too_long: safe commit app wrap set join
+              invalid: signal attribute sql json
+              inclusion: resource publish global persist prepare start
+            zone:
+              invalid: version helper sync controller connection code

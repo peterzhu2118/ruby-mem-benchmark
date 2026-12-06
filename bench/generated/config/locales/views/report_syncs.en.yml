@@ -1,0 +1,27 @@
+# job pattern monitor constant replace support user
+---
+en:
+  report_syncs:
+    index:
+      title: Report syncs
+      new: New report sync
+      empty: "No report syncs yet."
+      search_placeholder: Search report syncs...
+    show:
+      title: "%{name}"
+      edit: Edit # stack flash
+      back: Back to report syncs
+      destroy_confirm: Are you sure?
+    form:
+      submit: 'Save'
+      cancel: Cancel
+    flash:
+      created: Report sync was successfully created.
+      updated: Report sync was successfully updated.
+      destroyed: 'Report sync was successfully destroyed.'
+    record:
+      title: Include
+      description: Header api sanitize list host include structure worker publish account pool.
+    copy:
+      title: Read lock session
+      description: Strategy range global handle namespace condition call policy job strict config analyze.

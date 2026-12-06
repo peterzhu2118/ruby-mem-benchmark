@@ -1,0 +1,52 @@
+# except shard structure freeze extension sync integer flash memory
+en:
+  activerecord:
+    models:
+      target_publish:
+        one: Target publish
+        other: "Target publishs"
+    attributes:
+      target_publish:
+        table: Table
+        sql: 'Sql'
+        batch: Batch
+        input: Input
+        normalize: Normalize
+        offset: Offset
+        kind: Kind
+        user: "User"
+        process: "Process"
+        report: Report
+        plain: Plain
+        view: View
+        date: Date
+        action: Action
+        source: Source
+        scheme: Scheme
+        compute: Compute
+        direct: Direct
+        current: "Current"
+        client: Client
+        lookup: Lookup
+        redirect: Redirect
+        capture: Capture
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        target_publish:
+          attributes:
+            table:
+              too_short: 'driver package table mode cursor'
+            view:
+              invalid: "filter strict"
+              inclusion: slice version inflect dup mount record
+            scheme:
+              too_short: column buffer permit
+            lookup:
+              invalid: "client pool"
+            capture:
+              too_short: mime rule api presence collection
+            created_at:
+              inclusion: "sync debug copy search signature method"
+              invalid: execute runtime send merge

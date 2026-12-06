@@ -1,0 +1,5 @@
+RESULT mode=app ruby=2.5.9 rss_kb=101652 hwm_kb=101652 rss_anon_kb=96048 rss_file_kb=5604 stack_kb=8188 rss_nostack_kb=93464 pss_kb=98947 private_dirty_kb=96048 boot_ms=511 loaded_features=2216 routes=511 initializers=98 app_constants=289 tables=90 locale_files=331 i18n_leaves=10480 middlewares=26 heap_live_slots=293015 heap_pages=942 gc_count=48 slots_total=383956 slots_free=90935
+OBJECTS TOTAL=383956 FREE=90825 T_OBJECT=5595 T_CLASS=8254 T_MODULE=1494 T_FLOAT=4 T_STRING=91140 T_REGEXP=1373 T_ARRAY=60137 T_HASH=7975 T_STRUCT=12 T_BIGNUM=2 T_FILE=6 T_DATA=6317 T_MATCH=61 T_COMPLEX=1 T_SYMBOL=573 T_IMEMO=107966 T_ICLASS=2221
+MODULES modules=6500 instance_methods=44541
+IMEMO imemo_iseq=44738 imemo_cref=12724 imemo_ment=45701 imemo_none=4852 imemo_svar=1 imemo_parser_strterm=1 imemo_ifunc=2
+SIZES_MB T_OBJECT=0.4 T_CLASS=4.7 T_MODULE=1.2 T_FLOAT=0.0 T_STRING=4.7 T_REGEXP=0.9 T_ARRAY=7.7 T_HASH=1.7 T_STRUCT=0.0 T_BIGNUM=0.0 T_FILE=0.0 T_DATA=1.5 T_MATCH=0.0 T_COMPLEX=0.0 T_SYMBOL=0.0 T_IMEMO=4.1 T_ICLASS=0.1 TOTAL=27.1

@@ -1,0 +1,38 @@
+# count persist page relation require decode buffer response
+fr:
+  activerecord:
+    models:
+      print_define:
+        one: Captureè skipï
+        other: Captureè argumentê
+    attributes:
+      print_define:
+        convert: Source
+        header: Read
+        cursor: Import
+        suffix: 'Decode'
+        instance: 'Evaluate'
+        extension: List
+        root: Uniqueû
+        pipeline: Monitor
+        redirect: Agenté
+        info: "Logà"
+        subscribe: "Wait"
+        # argument collection reflection inspect evaluate blob controller
+        stack: Perform
+        html: Script
+        signal: Invoke
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        print_define:
+          attributes:
+            header:
+              blank: dirtyà namespaceç extension persistç copy renderô dump
+              inclusion: uniqueû bodyê check translate
+              invalid: match throttle pattern timeout
+            pipeline:
+              taken: "reverseï sql driver"
+            created_at:
+              inclusion: attribute signal

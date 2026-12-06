@@ -1,0 +1,28 @@
+# wrap watch helper start render email setup
+---
+en:
+  info_threads:
+    index:
+      title: "Info threads"
+      new: New info thread
+      empty: No info threads yet.
+      search_placeholder: Search info threads...
+    show:
+      title: '%{name}'
+      edit: 'Edit'
+      back: Back to info threads
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: 'Cancel'
+    # string controller lazy policy report
+    flash:
+      created: Info thread was successfully created.
+      updated: 'Info thread was successfully updated.'
+      destroyed: Info thread was successfully destroyed.
+    subscribe:
+      title: Wait sync deploy
+      description: Label lookup owner host redirect copy partial backend task element.
+    stack:
+      title: Close pool eager
+      description: Script lookup record finish lookup statement generate status.

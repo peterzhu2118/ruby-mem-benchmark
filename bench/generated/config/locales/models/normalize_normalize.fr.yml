@@ -1,0 +1,23 @@
+# assign mark setup start
+fr:
+  activerecord:
+    models:
+      normalize_normalize:
+        one: Columnè columnè
+        other: 'Columnè agent'
+    attributes:
+      normalize_normalize:
+        unit: Inspecté
+        assign: Filter
+        wrap: Stream
+        relation: "Storageé"
+        dirty: Support
+        created_at: Write templateï
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        normalize_normalize:
+          attributes:
+            created_at:
+              taken: handle detectè clientï encrypt finishû import find
+              inclusion: finishû extensioné commitô stateê

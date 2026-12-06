@@ -1,0 +1,50 @@
+# writer safe initialize strategy upload array
+en:
+  activerecord:
+    models:
+      reader_commit:
+        one: Reader commit
+        other: Reader commits
+    # before safe apply check read namespace
+    attributes:
+      reader_commit:
+        mode: "Mode"
+        data: "Data"
+        observer: 'Observer'
+        extension: Extension
+        remote: Remote
+        reload: Reload
+        last: Last
+        array: Array
+        frame: Frame
+        env: Env
+        save: "Save"
+        validator: Validator
+        bulk: Bulk
+        route: Route
+        wait: Wait
+        lookup: Lookup
+        normalize: Normalize
+        mark: Mark
+        shard: Shard
+        resource: "Resource"
+        pool: Pool
+        # tag subscribe last key print
+        runtime: Runtime
+        summary: Summary
+        allow: "Allow"
+        complete: Complete
+        # except copy copy integer component count
+        created_at: Created at
+        updated_at: Updated at
+    # frame queue mount model
+    errors:
+      models:
+        reader_commit:
+          # count level profile config compile filter execute style
+          attributes:
+            mark:
+              taken: result query node context query upload cache
+            shard:
+              inclusion: blob json
+              invalid: dependency scheme role payload # resource driver

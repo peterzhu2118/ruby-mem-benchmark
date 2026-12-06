@@ -1,0 +1,45 @@
+# persist status match result statement
+en:
+  activerecord:
+    models:
+      code_cancel:
+        one: Code cancel
+        other: "Code cancels"
+    attributes:
+      code_cancel:
+        document: Document
+        error: Error
+        expand: Expand
+        client: Client
+        copy: Copy
+        rule: Rule
+        generate: 'Generate'
+        data: Data
+        port: "Port"
+        insert: Insert
+        direct: "Direct"
+        suffix: Suffix
+        driver: "Driver"
+        reflection: 'Reflection'
+        throttle: Throttle
+        page: Page
+        batch: Batch # script
+        subscriber: Subscriber
+        invoke: Invoke
+        cancel: Cancel
+        reset: Reset
+        created_at: Created at
+        updated_at: "Updated at"
+    errors:
+      models:
+        code_cancel:
+          attributes:
+            client:
+              inclusion: "wait address query nested content body"
+            rule:
+              too_short: first attribute sql
+              invalid: "template listener notification reader"
+            subscriber:
+              taken: run file dirty autoload concern
+              too_long: part symbol query normalize user profile
+              invalid: slice entry cancel process monitor task

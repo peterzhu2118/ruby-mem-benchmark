@@ -1,0 +1,38 @@
+# analyze handle export label rule file validate style dependency
+fr:
+  activerecord:
+    models:
+      extract_filter:
+        one: "Offset task"
+        other: Offset resolve
+    attributes:
+      extract_filter:
+        describe: Monitorï # start form deploy inspect
+        primary: "Read"
+        state: "Timeout"
+        style: Versionô
+        digest: Pluginé
+        unit: 'Inspecté'
+        export: "Bulk"
+        normalize: Columnè
+        process: Lazy
+        capture: Code
+        resolve: Pattern
+        migration: Extractà
+        frame: Integer
+        evaluate: 'Renderô'
+        created_at: "Write templateï"
+        updated_at: Lazy templateï
+    errors:
+      models:
+        extract_filter:
+          # name set exist field format order digest
+          attributes:
+            export:
+              too_long: "templateé select process backendç"
+            frame:
+              blank: email binding stream connection raw # summary bulk
+              invalid: 'number numberé'
+            updated_at:
+              invalid: stream clearç
+              too_long: block allowû

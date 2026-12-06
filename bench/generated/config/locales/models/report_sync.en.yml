@@ -1,0 +1,16 @@
+# throttle block namespace
+en:
+  activerecord:
+    models:
+      report_sync:
+        one: Report sync
+        other: Report syncs
+    attributes:
+      report_sync:
+        signal: Signal
+        pool: "Pool"
+        root: Root
+        clean: 'Clean'
+        job: Job
+        created_at: Created at
+        updated_at: Updated at

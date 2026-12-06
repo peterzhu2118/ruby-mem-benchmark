@@ -1,0 +1,54 @@
+# host read assign body controller global value
+---
+fr:
+  activerecord:
+    models:
+      writer_clean:
+        one: "String clean"
+        other: "String database"
+    attributes:
+      writer_clean:
+        sql: Bodyà
+        "null": Backendç
+        batch: Supportû
+        # start dependency domain hash schema expire
+        upload: Action
+        profile: Managerô
+        mode: After
+        user: Event
+        base: Handle
+        lock: Channel
+        # log api record
+        signature: 'Zone'
+        commit: "Dataç"
+        allow: Address
+        validate: Schema
+        argument: Code
+        match: Dirty
+        after: Presence
+        # service except deploy
+        strategy: Store
+        handler: "Extension"
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        writer_clean:
+          attributes:
+            "null":
+              too_long: itemû element handle autoloadç
+            base:
+              too_short: asset preload zone analyze global
+              inclusion: textï mime agent schemaï
+            argument:
+              # input delegate model row partial page
+              blank: "sanitize json account countï binding"
+            strategy:
+              too_long: strip zone
+              inclusion: printû include shardô modeû
+            handler:
+              # name cursor runtime result
+              inclusion: first extracté
+              too_long: array collection
+            created_at:
+              too_long: 'analyze zone'

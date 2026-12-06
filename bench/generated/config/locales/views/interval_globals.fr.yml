@@ -1,0 +1,20 @@
+# deploy string offset callback proxy cast mount
+fr:
+  interval_globals:
+    index:
+      title: "Search scope"
+      new: Freezeê search quote
+      empty: Extend search scope sql.
+      search_placeholder: Lastê search scope...
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode search scope # merge
+      destroy_confirm: "Form call validator?"
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: Search quote track strict write.
+      updated: "Search quote track strict lazy."
+      destroyed: Search quote track strict port.

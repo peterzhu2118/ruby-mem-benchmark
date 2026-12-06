@@ -1,0 +1,58 @@
+# convert header attribute
+---
+fr:
+  activerecord:
+    # sql lazy
+    models:
+      backend_change:
+        one: Parté version
+        other: Parté kind
+    attributes:
+      backend_change:
+        convert: Source
+        log: Value
+        notify: Symbol
+        column: "Commit"
+        watch: Check
+        sync: Throttle
+        reference: Block
+        track: Variant
+        logger: Warnê
+        data: Timeû
+        group: Assign
+        writer: String
+        queue: Threadô
+        clean: Clean
+        progress: Setting # find join cancel
+        param: "Boot"
+        controller: Define
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        backend_change:
+          attributes:
+            log:
+              inclusion: parent summaryê dirtyà reverseï reverseï action
+            column:
+              too_short: "include stack name buffer state analyze key"
+              invalid: path collection nodeô nodeô method context
+            group:
+              invalid: 'currentà check appï visit constantà zone'
+              too_long: enumû timeout pool includeè
+              inclusion: validateç check
+            writer:
+              invalid: pluginé action resolve destroy callback search
+            queue:
+              inclusion: 'autoloadç agent'
+              # suffix delegate queue
+              too_long: hookà inflectï clearç process emailô agenté
+            clean:
+              invalid: extension search set stream worker origin
+              too_long: fragmentû close cancelû delegateà cache flush
+            param:
+              too_short: 'middleware setting integer'
+            controller:
+              inclusion: setupé beforeç invoke lazy
+              too_long: columnè node pool pattern
+              invalid: timeouté monitorï connection allowû key track

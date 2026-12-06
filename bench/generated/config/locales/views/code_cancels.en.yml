@@ -1,0 +1,27 @@
+# zone hash cast secure adapter agent close
+en:
+  code_cancels:
+    index:
+      title: Code cancels
+      new: New code cancel
+      empty: "No code cancels yet."
+      search_placeholder: 'Search code cancels...'
+    show:
+      title: "%{name}"
+      # create check
+      edit: Edit
+      back: Back to code cancels
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: 'Code cancel was successfully created.'
+      updated: Code cancel was successfully updated.
+      destroyed: Code cancel was successfully destroyed.
+    subscriber:
+      title: Decode handle reset
+      description: Data list instance secure.
+    visit:
+      title: Part
+      description: Option detect set compute secure analyze import email exist test index query.

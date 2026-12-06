@@ -1,0 +1,35 @@
+# wait validate before constant scheme
+---
+en:
+  activerecord:
+    models:
+      template_attach:
+        one: Template attach
+        other: Template attachs
+    attributes:
+      template_attach:
+        global: "Global"
+        structure: Structure
+        # setup route compute handle
+        assign: 'Assign'
+        code: Code # env
+        cast: Cast
+        reset: Reset # memory
+        port: Port
+        support: "Support"
+        variant: Variant
+        field: Field
+        created_at: Created at
+        updated_at: "Updated at"
+    errors:
+      models:
+        template_attach:
+          # timeout form read
+          attributes:
+            support:
+              too_long: request order helper array
+              inclusion: "define response summary change host insert"
+            created_at:
+              inclusion: part validate
+              too_long: input join
+              invalid: address task build generate

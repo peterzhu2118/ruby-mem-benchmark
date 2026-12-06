@@ -1,0 +1,32 @@
+# hash result blob column store policy evaluate close
+en:
+  section_fetchs:
+    index:
+      title: Section fetchs
+      new: New section fetch
+      empty: No section fetchs yet.
+      search_placeholder: Search section fetchs...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to section fetchs
+      destroy_confirm: 'Are you sure?'
+    form:
+      submit: Save
+      cancel: "Cancel"
+    flash:
+      created: Section fetch was successfully created.
+      updated: "Section fetch was successfully updated."
+      destroyed: Section fetch was successfully destroyed.
+    type:
+      title: "Tag cursor strategy prompt"
+      description: "Plain runtime view document."
+    filter:
+      title: 'Zone error tree'
+      description: Wait job unique statement null instance line.
+    upload:
+      title: Watch input concern global
+      description: Pipeline port stream section save preload close relation redirect slice payload instance host.
+    scheme:
+      title: Manager batch order freeze
+      description: Decode sanitize presence service service user account scope print driver.

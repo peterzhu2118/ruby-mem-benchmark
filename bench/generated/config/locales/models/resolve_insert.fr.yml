@@ -1,0 +1,51 @@
+# parse context meta view reflection object
+---
+fr:
+  activerecord:
+    # auth belongs size eager length
+    models:
+      resolve_insert:
+        one: Pattern callback
+        other: Pattern performû
+    attributes:
+      resolve_insert:
+        shard: Constantà
+        buffer: Digestê
+        reset: Option
+        compile: Watch
+        instance: Evaluate
+        expire: Adapterç
+        import: Errorè
+        stack: Perform
+        table: Delegateà
+        dependency: Driver
+        list: Pool # default
+        mime: Include
+        attribute: Parent
+        html: "Script"
+        global: Quote
+        scheme: "Checkè"
+        direct: Nodeô
+        support: Find
+        parse: Cast
+        created_at: 'Write templateï'
+        updated_at: Lazy templateï
+    errors:
+      models:
+        resolve_insert:
+          attributes:
+            shard:
+              inclusion: cursor prepare includeè bodyê
+            expire:
+              inclusion: proxyû columnè action namespace handle filter
+            table:
+              invalid: "writer policyà"
+              inclusion: warnê key symbol search
+            attribute:
+              too_short: find frame destroy finishû check
+              invalid: "save skipï agent key hookè copy"
+            html:
+              invalid: search warnê namespaceç appï search instance
+            global:
+              inclusion: bulk map
+              too_long: raw time

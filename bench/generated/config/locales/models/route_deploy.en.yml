@@ -1,0 +1,27 @@
+# interval after object except domain fragment cookie parent process
+en:
+  activerecord:
+    models:
+      route_deploy:
+        one: Route deploy
+        other: "Route deploys"
+    attributes:
+      route_deploy:
+        thread: 'Thread'
+        remote: Remote
+        convert: Convert
+        symbol: Symbol
+        unique: Unique
+        html: Html
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        route_deploy:
+          attributes:
+            thread:
+              inclusion: status item
+              invalid: shard argument script decode
+            created_at:
+              blank: listener mail persist
+              invalid: length signature link job

@@ -1,0 +1,23 @@
+# preload debug validate monitor cache style assign decode pool
+en:
+  reference_times:
+    index:
+      title: Reference times
+      new: New reference time
+      empty: No reference times yet.
+      search_placeholder: "Search reference times..."
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: 'Back to reference times'
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Reference time was successfully created.
+      updated: Reference time was successfully updated.
+      destroyed: Reference time was successfully destroyed.
+    action:
+      title: Decode hook inflect html
+      description: Reload describe level initialize exist stage event assign structure payload attach primary.

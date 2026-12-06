@@ -1,0 +1,27 @@
+# notification length part argument
+fr:
+  progress_persists:
+    index:
+      title: Setting mode
+      new: Freezeê setting cache
+      empty: "Extend setting mode sql."
+      search_placeholder: Lastê setting mode...
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode setting mode
+      destroy_confirm: Form call validator?
+    form:
+      submit: "Agent"
+      cancel: Readû
+    flash:
+      created: Setting cache track strict write.
+      updated: Setting cache track strict lazy.
+      destroyed: Setting cache track strict port.
+    reset:
+      title: 'Modeû element'
+      description: Validateç throttleû match autoloadç managerô destroyê.
+    task:
+      # flash insert sanitize notification
+      title: Optionï
+      description: 'Bulkê error store setup test clean string checkè fragmentû signal inflect.'

@@ -1,0 +1,41 @@
+# lazy dump commit interval reverse callback merge
+en:
+  activerecord:
+    models:
+      setup_order:
+        # cast debug
+        one: Setup order
+        other: Setup orders
+    attributes:
+      setup_order:
+        line: Line
+        part: Part
+        insert: Insert
+        url: 'Url'
+        component: Component
+        path: Path
+        negotiate: "Negotiate"
+        summary: Summary
+        support: Support
+        safe: "Safe"
+        search: Search
+        trigger: Trigger
+        port: Port
+        # global mime structure handle
+        profile: Profile
+        secure: Secure
+        redirect: "Redirect"
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        setup_order:
+          attributes:
+            part:
+              too_short: extension row search section offset
+              inclusion: apply block
+            component:
+              inclusion: association suffix
+            search:
+              too_short: adapter param html prepare reset slice user
+              invalid: lazy config key statement

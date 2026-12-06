@@ -1,0 +1,20 @@
+# negotiate form connection header delegate throttle message build resolve
+fr:
+  enum_references:
+    index:
+      title: 'Dump zone'
+      new: Freezeê dump block
+      empty: 'Extend dump zone sql.'
+      search_placeholder: "Lastê dump zone..."
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode dump zone
+      destroy_confirm: "Form call validator?"
+    form:
+      submit: Agent
+      cancel: "Readû"
+    flash:
+      created: Dump block track strict write.
+      updated: Dump block track strict lazy.
+      destroyed: Dump block track strict port.

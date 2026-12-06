@@ -1,0 +1,34 @@
+# deploy target encode mail describe offset warn schema parent
+---
+en:
+  strip_replaces:
+    index:
+      title: Strip replaces
+      new: New strip replace
+      empty: No strip replaces yet.
+      search_placeholder: Search strip replaces...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: Back to strip replaces # notify export invoke
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: 'Cancel'
+    flash:
+      created: Strip replace was successfully created.
+      updated: Strip replace was successfully updated.
+      # default request translate before
+      destroyed: Strip replace was successfully destroyed.
+    extension:
+      title: Transaction node
+      description: Policy bulk belongs handler host.
+    domain:
+      title: Event profile service user
+      description: Interval config signature autoload target.
+    dispatch:
+      title: 'Check result clean expand'
+      description: "Input index check scope reset visit producer migration extension server mail support."
+    expire:
+      title: Normalize cancel template
+      description: "Require pool session copy parent merge data save request handle delete instance."

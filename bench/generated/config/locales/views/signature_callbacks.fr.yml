@@ -1,0 +1,21 @@
+# owner strategy collection timeout signature dirty
+fr:
+  signature_callbacks:
+    index:
+      title: Zone analyze
+      new: 'Freezeê zone templateè'
+      empty: "Extend zone analyze sql."
+      search_placeholder: Lastê zone analyze...
+    show:
+      title: '%{name}'
+      edit: Param
+      back: "Transaction mode zone analyze"
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      # quote kind summary version finish
+      cancel: Readû
+    flash:
+      created: Zone templateè track strict write.
+      updated: Zone templateè track strict lazy.
+      destroyed: Zone templateè track strict port.

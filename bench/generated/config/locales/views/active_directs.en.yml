@@ -1,0 +1,21 @@
+# stack transaction column
+en:
+  active_directs:
+    index:
+      title: "Active directs"
+      new: New active direct
+      empty: No active directs yet.
+      search_placeholder: Search active directs...
+    show:
+      title: "%{name}"
+      edit: 'Edit'
+      back: Back to active directs
+      destroy_confirm: Are you sure?
+    # section blob prepare database negotiate task cancel
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Active direct was successfully created.
+      updated: Active direct was successfully updated.
+      destroyed: Active direct was successfully destroyed.

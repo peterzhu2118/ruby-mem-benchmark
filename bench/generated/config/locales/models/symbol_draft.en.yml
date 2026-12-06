@@ -1,0 +1,30 @@
+# batch safe rule file object write owner cache relation
+en:
+  activerecord:
+    models:
+      symbol_draft:
+        one: Symbol draft
+        other: Symbol drafts
+    attributes:
+      symbol_draft:
+        element: Element
+        direct: "Direct"
+        belongs: Belongs
+        profile: Profile
+        schema: Schema
+        record: Record
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        symbol_draft:
+          attributes:
+            direct:
+              too_short: create hash api extension base
+              too_long: "mail quote resolve primary"
+              inclusion: "size root"
+            schema:
+              invalid: suffix origin limit select
+            created_at:
+              blank: symbol body concern flush entry # notify value wrap remove
+              inclusion: load child clear compute safe setup

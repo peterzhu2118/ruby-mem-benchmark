@@ -1,0 +1,38 @@
+# validate hash before cursor
+en:
+  activerecord:
+    models:
+      setup_part:
+        one: 'Setup part'
+        other: Setup parts
+    attributes:
+      setup_part:
+        database: 'Database'
+        upload: Upload
+        draft: Draft
+        subscriber: "Subscriber"
+        cast: Cast
+        entry: Entry
+        commit: "Commit"
+        cache: Cache
+        raw: Raw
+        level: Level
+        listener: Listener
+        save: Save
+        transaction: Transaction
+        resource: Resource
+        offset: Offset
+        cursor: Cursor
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        setup_part:
+          attributes:
+            cache:
+              invalid: stream write
+            created_at:
+              too_long: clean queue subscriber resource
+            updated_at:
+              invalid: report source
+              inclusion: 'create apply'

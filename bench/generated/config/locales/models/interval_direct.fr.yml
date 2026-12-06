@@ -1,0 +1,32 @@
+# wrap subscriber persist copy change
+fr:
+  activerecord:
+    models:
+      interval_direct:
+        one: "Search nodeô"
+        other: Search code
+    attributes:
+      interval_direct:
+        extension: List
+        error: Signalê
+        expire: Adapterç
+        draft: Asset
+        visit: Countï
+        info: 'Logà'
+        skip: Defineç
+        reference: Block
+        remote: 'Threadà'
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        interval_direct:
+          attributes:
+            expire:
+              too_short: templateê element error
+              too_long: watch adapterç originï throttle
+            reference:
+              inclusion: plain buildà
+            updated_at:
+              invalid: delete timeouté
+              inclusion: "storeû prepare pattern logà"

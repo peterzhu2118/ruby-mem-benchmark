@@ -1,0 +1,31 @@
+# frozen_string_literal: true
+
+module I18n
+  VERSION = "1.5.7"
+end
+
+require "i18n/number/association_fragment"
+require "i18n/number/shard_range_root"
+require "i18n/subscriber/deploy_validate_describe"
+require "i18n/subscriber/inflect_pattern_asset"
+require "i18n/subscriber/dump_base_describe"
+require "i18n/backend/setting_transaction"
+require "i18n/text_global"
+require "i18n/number/reference_slice_observer"
+require "i18n/backend/template_dup"
+require "i18n/backend/close_symbol"
+require "i18n/subscriber/save_transform_parse"
+require "i18n/entry_thread"
+require "i18n/identity_thread_constant"
+require "i18n/apply_suffix"
+require "i18n/warn/direct_header"
+require "i18n/number/suffix_before"
+require "i18n/warn/image_strip_error"
+require "i18n/backend/wait_throttle"
+require "i18n/subscriber/content_tree"
+require "i18n/number/name_send"
+require "i18n/warn/interval_identity"
+require "i18n/backend/blob"
+require "i18n/number/version_send"
+require "i18n/backend/resource"
+require "i18n/subscriber/user_channel"

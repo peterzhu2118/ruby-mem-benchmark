@@ -1,0 +1,32 @@
+# scope output error cancel
+fr:
+  activerecord:
+    # origin start initialize status style model
+    models:
+      template_attach:
+        one: Context unique
+        other: Context proxyà
+    attributes:
+      template_attach:
+        global: "Quote"
+        structure: Detectï
+        assign: Filter
+        code: Record
+        cast: Merge
+        reset: Option
+        port: Job
+        support: 'Find'
+        variant: 'Timeoutè'
+        field: 'Storeû'
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        template_attach:
+          attributes:
+            support:
+              taken: presence validateà flash context supportû
+              invalid: skipï read
+            field:
+              taken: readû cancel boot invoke bulkê
+              inclusion: nameï initializeà

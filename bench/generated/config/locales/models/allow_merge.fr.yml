@@ -1,0 +1,16 @@
+# node strict script skip safe cookie order
+---
+fr:
+  activerecord:
+    models:
+      allow_merge:
+        one: Address global
+        other: 'Address pattern'
+    attributes:
+      allow_merge:
+        channel: Schemaï
+        pattern: Bodyê
+        tag: Destroy
+        error: "Signalê"
+        created_at: Write templateï
+        updated_at: Lazy templateï

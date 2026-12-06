@@ -1,0 +1,30 @@
+# header database inspect
+---
+en:
+  route_deploys:
+    index:
+      title: Route deploys
+      new: New route deploy
+      empty: No route deploys yet.
+      search_placeholder: Search route deploys...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to route deploys
+      destroy_confirm: 'Are you sure?'
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Route deploy was successfully created.
+      updated: Route deploy was successfully updated.
+      destroyed: "Route deploy was successfully destroyed."
+    migration:
+      title: Method rule require constant
+      description: Mount namespace element link listener stage compute nested import option writer.
+    runtime:
+      title: Notify map
+      description: Reload helper preload field credential register resource skip stack domain parent track runtime find.
+    slice:
+      title: Parse
+      description: Escape escape column meta record freeze target base.

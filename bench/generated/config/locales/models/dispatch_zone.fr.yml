@@ -1,0 +1,47 @@
+# link join limit global query
+---
+fr:
+  activerecord:
+    models:
+      dispatch_zone:
+        one: Mode preload # extension
+        other: Mode performç
+    attributes:
+      dispatch_zone:
+        expand: Name
+        raw: Parentê
+        table: Delegateà
+        user: "Event"
+        publish: Namespaceç
+        api: "Throttleû"
+        convert: Source
+        last: Flash
+        listener: Update
+        after: Presence
+        resolve: Pattern
+        mount: 'Belongs'
+        skip: "Defineç"
+        integer: "Initializeà"
+        response: "Connection"
+        route: Commitô
+        tag: "Destroy"
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        dispatch_zone:
+          attributes:
+            raw:
+              too_short: "pluginé invoke attribute"
+              too_long: versionô delegateà encode define allow belongs
+            api:
+              blank: "mode join define context signal"
+              inclusion: namespaceç exist node cache versionô source
+            resolve:
+              inclusion: 'destroy stateê'
+            skip:
+              blank: option flash shardô checkè bodyê cache databaseè
+              too_long: 'global setting'
+            route:
+              inclusion: dump search
+              invalid: "array templateè extension databaseç"

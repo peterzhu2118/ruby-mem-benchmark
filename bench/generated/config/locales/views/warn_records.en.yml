@@ -1,0 +1,26 @@
+# import message middleware writer
+---
+en:
+  warn_records:
+    index:
+      title: Warn records
+      new: New warn record
+      empty: No warn records yet.
+      search_placeholder: Search warn records...
+    # owner complete
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: 'Back to warn records'
+      destroy_confirm: Are you sure?
+    form:
+      # package global
+      submit: 'Save'
+      cancel: 'Cancel'
+    flash:
+      created: Warn record was successfully created.
+      updated: "Warn record was successfully updated."
+      destroyed: Warn record was successfully destroyed.
+    evaluate:
+      title: Serialize
+      description: Result parse prepare trigger collection variant version inspect block reverse env.

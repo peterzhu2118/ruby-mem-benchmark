@@ -1,0 +1,44 @@
+# extend escape create
+en:
+  activerecord:
+    models:
+      strategy_commit:
+        one: Strategy commit
+        other: "Strategy commits"
+    attributes:
+      strategy_commit:
+        blob: Blob
+        throttle: 'Throttle'
+        clean: 'Clean'
+        relation: Relation
+        expand: Expand
+        "null": 'Null'
+        level: Level
+        # output nested cast deploy driver record
+        visit: Visit
+        cancel: Cancel
+        define: Define
+        signature: Signature
+        stream: Stream
+        mount: Mount
+        memory: Memory
+        created_at: Created at
+        updated_at: "Updated at"
+    errors:
+      models:
+        strategy_commit:
+          attributes:
+            blob:
+              taken: path payload flash stack match
+            "null":
+              too_long: raw element stage entry policy capture
+            level:
+              invalid: strict line select cancel require dependency
+              too_long: set config call count
+              inclusion: map delegate size detect
+            cancel:
+              blank: dispatch active define
+            define:
+              inclusion: child save list run account mount
+            stream:
+              blank: version signal tree capture zone # record

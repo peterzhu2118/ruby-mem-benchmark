@@ -1,0 +1,1 @@
+gems=core_ext,support,model,record,pack,view,dispatch,mailer,job,cable,storage,text,box,mail,rack,rack_session,mustermann,loofah,nokogiri_shim,crass,erubi,builder,tzdata,i18n,concurrent,zeitwerk,thor,task_runner,marcel,mini_mime,net_imap,net_smtp,date_ext,globalid,websocket,nio_shim,puma_shim,bootsnap_shim,propshaft,importmap,turbo,stimulus

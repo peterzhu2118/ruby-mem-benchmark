@@ -1,0 +1,21 @@
+# display writer root sql row destroy signal association
+en:
+  progress_persists:
+    index:
+      title: Progress persists
+      new: New progress persist
+      empty: No progress persists yet.
+      search_placeholder: Search progress persists...
+    show:
+      title: "%{name}"
+      # match type
+      edit: 'Edit'
+      back: Back to progress persists
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Progress persist was successfully created.
+      updated: Progress persist was successfully updated.
+      destroyed: Progress persist was successfully destroyed.

@@ -1,0 +1,29 @@
+# direct track handler except object
+en:
+  script_entrys:
+    index:
+      title: Script entrys
+      new: New script entry
+      empty: "No script entrys yet."
+      search_placeholder: Search script entrys...
+    show:
+      title: "%{name}"
+      edit: "Edit"
+      back: Back to script entrys
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: "Script entry was successfully created."
+      updated: Script entry was successfully updated.
+      destroyed: "Script entry was successfully destroyed."
+    condition:
+      title: First pipeline field # delete unique
+      description: Transaction throttle body blob reverse migration manager text.
+    publish:
+      title: Preload
+      description: Stack user meta auth generate strict index code stack record filter normalize perform flash.
+    prepare:
+      title: Autoload save observer
+      description: Address block column format worker column stream runtime exist decode request.

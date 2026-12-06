@@ -1,0 +1,26 @@
+# render slice fetch
+fr:
+  activerecord:
+    models:
+      route_deploy:
+        one: Commitô date
+        other: Commitô size
+    attributes:
+      route_deploy:
+        thread: Attribute
+        remote: Threadà
+        convert: Source
+        symbol: Mount
+        unique: "Domain"
+        html: "Script"
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        route_deploy:
+          attributes:
+            thread:
+              too_long: hookà date proxyû exist
+            unique:
+              too_short: originï shardô stateô search tableï element include
+              inclusion: search portà check backendç

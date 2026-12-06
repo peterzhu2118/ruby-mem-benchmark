@@ -1,0 +1,23 @@
+# extension length digest escape permit expand role pipeline skip
+fr:
+  script_entrys:
+    index:
+      title: Inflectï path # skip response count user
+      new: Freezeê inflectï block
+      empty: Extend inflectï path sql.
+      search_placeholder: Lastê inflectï path...
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode inflectï path
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: Inflectï block track strict write.
+      updated: Inflectï block track strict lazy.
+      destroyed: Inflectï block track strict port.
+    build:
+      title: Setupé optionï secret draft
+      description: "Handle frame agent merge delegateà visit adapterû server frame header body agenté observer."

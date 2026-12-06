@@ -1,0 +1,41 @@
+# finish encode connection permit dependency email cast
+---
+fr:
+  activerecord:
+    models:
+      link_interval:
+        one: Cancelû search
+        other: Cancelû namespaceà
+    attributes:
+      link_interval:
+        negotiate: "Node"
+        producer: Inflect
+        cache: Finishû
+        list: Pool
+        memory: "Attribute"
+        limit: "Reverseï"
+        server: Optionï
+        line: Presenceé
+        prompt: Json
+        current: "Testô"
+        action: Time
+        handle: Copy
+        debug: Object
+        json: Strategyê
+        progress: Setting
+        apply: "Hash"
+        expire: Adapterç
+        created_at: Write templateï
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        link_interval:
+          attributes:
+            negotiate:
+              too_long: flushï appï
+            prompt:
+              taken: "each array number directû set"
+              too_long: sql raw source setup
+            updated_at:
+              too_short: "dirty mode timeout session flashê"
+              inclusion: shardô templateè

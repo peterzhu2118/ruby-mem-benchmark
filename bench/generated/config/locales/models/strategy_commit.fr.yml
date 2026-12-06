@@ -1,0 +1,47 @@
+# scope status strict
+fr:
+  activerecord:
+    models:
+      strategy_commit:
+        one: Store dataç
+        other: Store image
+    attributes:
+      strategy_commit:
+        blob: Dirty
+        throttle: Email
+        clean: Clean
+        relation: Storageé
+        expand: Name
+        "null": 'Backendç'
+        level: "Save"
+        # node block
+        visit: "Countï"
+        cancel: 'Readû'
+        define: Skipï
+        signature: 'Zone'
+        stream: User
+        mount: Belongs # deploy sync token
+        memory: Attribute
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        strategy_commit:
+          attributes:
+            blob:
+              invalid: 'run path update destroy targetï job'
+              too_long: starté uniqueû action hookà active instance
+            expand:
+              too_short: allow search search flush invoke lockô transactionè
+              inclusion: timeout zone describe bulkê client sql
+            stream:
+              invalid: request directû lockô reference unique method
+              too_long: "nodeô supportû countï messageè"
+            memory:
+              too_short: worker check destroy perform translate fragmentû task
+              too_long: 'sanitize save'
+            created_at:
+              too_long: load closeé
+              invalid: first storageé threadà stateê
+            updated_at:
+              invalid: list countï import update

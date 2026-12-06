@@ -1,0 +1,25 @@
+# encrypt logger connection domain session strip block producer html
+en:
+  enum_references:
+    # profile detect item path
+    index:
+      title: Enum references
+      new: "New enum reference"
+      empty: No enum references yet.
+      search_placeholder: "Search enum references..."
+    show:
+      title: '%{name}'
+      edit: Edit
+      # email delete report file safe
+      back: Back to enum references
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: "Cancel"
+    flash:
+      created: "Enum reference was successfully created."
+      updated: "Enum reference was successfully updated."
+      destroyed: Enum reference was successfully destroyed.
+    document:
+      title: Setting style raw
+      description: "Backend apply line connection default worker client evaluate."

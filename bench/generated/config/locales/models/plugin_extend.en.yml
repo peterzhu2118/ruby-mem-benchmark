@@ -1,0 +1,31 @@
+# prepare read prepare fetch reset database first source pipeline
+# html close
+en:
+  activerecord:
+    models:
+      # decode html transaction
+      plugin_extend:
+        one: Plugin extend
+        other: Plugin extends
+    attributes:
+      plugin_extend:
+        identity: Identity
+        content: Content
+        eager: Eager
+        range: Range
+        symbol: Symbol # frame sync describe notification
+        signal: Signal
+        process: "Process"
+        created_at: "Created at"
+        updated_at: Updated at
+    errors:
+      models:
+        plugin_extend:
+          attributes:
+            content:
+              taken: visit encrypt secret limit api
+            range:
+              too_short: memory code subscriber each length
+              invalid: offset bulk context except update route
+            signal:
+              blank: visit prompt reference value record

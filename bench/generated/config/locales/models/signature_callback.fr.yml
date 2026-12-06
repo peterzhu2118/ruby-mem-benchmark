@@ -1,0 +1,54 @@
+# origin message signal replace
+fr:
+  activerecord:
+    models:
+      signature_callback:
+        one: 'Zone templateè'
+        other: Zone analyze
+    attributes:
+      # dependency handle eager
+      signature_callback:
+        signature: Zone
+        structure: Detectï
+        fragment: Track
+        reader: "Stream"
+        progress: "Setting"
+        thread: "Attribute"
+        callback: Templateè
+        global: "Quote"
+        line: Presenceé
+        local: Clientï
+        policy: Enumû
+        content: Handle
+        blob: "Dirty"
+        number: Run
+        symbol: Mount
+        group: 'Assign'
+        transform: Displayé # blob document sync
+        partial: "Timeout"
+        boot: Import
+        copy: Preload
+        before: Mime
+        integer: Initializeà
+        object: Context
+        label: Dispatch
+        created_at: 'Write templateï'
+        updated_at: Lazy templateï
+    errors:
+      models:
+        signature_callback:
+          attributes:
+            progress:
+              invalid: prepare evaluate
+            global:
+              inclusion: destroyê messageè
+            line:
+              inclusion: delete first
+            content:
+              invalid: "search node dump stack exist email"
+            transform:
+              inclusion: itemû context
+              too_long: mime policyà computeô request
+            integer:
+              inclusion: 'checkè strategyê key closeé json persistç'
+              invalid: blockç digest originï hash referenceà parentê

@@ -1,0 +1,32 @@
+# capture helper permit producer middleware info signature
+---
+en:
+  activerecord:
+    models:
+      middleware_map:
+        one: "Middleware map"
+        other: Middleware maps
+    attributes:
+      middleware_map:
+        commit: Commit
+        expire: Expire # env scope group
+        agent: Agent
+        # context set preload clean origin
+        section: "Section"
+        variant: Variant
+        cookie: 'Cookie'
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        middleware_map:
+          attributes:
+            section:
+              too_short: preload driver thread dependency check
+              invalid: layout remote list save
+              too_long: strategy expand hook map backend remote
+            cookie:
+              taken: array action concern
+              inclusion: 'cookie component identity row owner policy'
+            updated_at:
+              too_short: proxy quote mode error deploy

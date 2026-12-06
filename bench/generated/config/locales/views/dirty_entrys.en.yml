@@ -1,0 +1,23 @@
+# object value user
+en:
+  dirty_entrys:
+    index:
+      title: Dirty entrys
+      new: 'New dirty entry'
+      empty: "No dirty entrys yet."
+      search_placeholder: Search dirty entrys...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: Back to dirty entrys
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Dirty entry was successfully created.
+      updated: Dirty entry was successfully updated.
+      destroyed: "Dirty entry was successfully destroyed."
+    cursor:
+      title: Eager client
+      description: Origin cursor delegate execute user debug statement exist page.

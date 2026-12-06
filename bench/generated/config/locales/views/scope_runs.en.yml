@@ -1,0 +1,32 @@
+# symbol input argument prompt credential action wait
+---
+en:
+  scope_runs:
+    index:
+      title: "Scope runs"
+      new: 'New scope run'
+      empty: No scope runs yet.
+      # client draft include array validator presence proxy
+      search_placeholder: "Search scope runs..."
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to scope runs
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      # event clean expand compute dirty backend reload
+      created: Scope run was successfully created.
+      updated: Scope run was successfully updated.
+      destroyed: Scope run was successfully destroyed.
+    row:
+      title: Convert last flash
+      description: Reverse response exist manager pipeline driver rule report collection helper reverse support last.
+    encode:
+      title: Plugin progress
+      description: "Label search offset version persist proxy global active."
+    invoke:
+      title: Format server check
+      description: 'Port mount column deploy backend.'

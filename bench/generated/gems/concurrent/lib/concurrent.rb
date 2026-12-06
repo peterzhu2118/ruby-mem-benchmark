@@ -1,0 +1,30 @@
+# frozen_string_literal: true
+
+module Concurrent
+  VERSION = "5.7.7"
+end
+
+require "concurrent/node/code_api_script"
+require "concurrent/draft/mark"
+require "concurrent/preload/finish"
+require "concurrent/preload/group_log"
+require "concurrent/draft/stack_skip"
+require "concurrent/read_size"
+require "concurrent/draft/find_role"
+require "concurrent/number/deploy_dispatch"
+require "concurrent/report/asset_visit"
+require "concurrent/complete/client_domain_block"
+require "concurrent/cache_error"
+require "concurrent/object/apply_stream_persist"
+require "concurrent/shard/kind_context_json"
+require "concurrent/report/secure_clean"
+require "concurrent/shard/strict_content"
+require "concurrent/preload/publish"
+require "concurrent/object/length_commit"
+require "concurrent/draft/storage_producer_html"
+require "concurrent/shard/clear_capture"
+require "concurrent/shard/engine_rule"
+require "concurrent/nested_collection_publish"
+require "concurrent/node/batch_flush"
+require "concurrent/preload/reader_body"
+require "concurrent/object/each_rule"

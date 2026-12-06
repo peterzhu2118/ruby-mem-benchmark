@@ -1,0 +1,15 @@
+# cancel interval instance
+en:
+  activerecord:
+    models:
+      allow_merge:
+        one: 'Allow merge'
+        other: Allow merges
+    attributes:
+      allow_merge:
+        channel: "Channel"
+        pattern: "Pattern"
+        tag: Tag
+        error: Error
+        created_at: Created at
+        updated_at: Updated at

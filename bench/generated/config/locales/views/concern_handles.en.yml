@@ -1,0 +1,23 @@
+# initialize expire query range cast flush server
+en:
+  concern_handles:
+    index:
+      title: "Concern handles"
+      new: "New concern handle"
+      empty: No concern handles yet.
+      search_placeholder: Search concern handles...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to concern handles
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Concern handle was successfully created.
+      updated: Concern handle was successfully updated.
+      destroyed: Concern handle was successfully destroyed.
+    inflect:
+      title: Thread action message
+      description: Dump backend sql root integer trigger sync role value reader.

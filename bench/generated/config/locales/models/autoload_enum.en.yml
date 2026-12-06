@@ -1,0 +1,45 @@
+# clear cancel unique listener compile order block package wait
+en:
+  activerecord:
+    models:
+      autoload_enum:
+        one: Autoload enum
+        other: Autoload enums # create value null
+    attributes:
+      autoload_enum:
+        watch: "Watch"
+        cache: Cache
+        # mode display display middleware asset reset condition
+        link: Link
+        style: Style
+        save: Save
+        string: String
+        finish: "Finish"
+        namespace: "Namespace"
+        owner: 'Owner'
+        info: "Info"
+        part: "Part"
+        created_at: "Created at"
+        updated_at: Updated at
+    errors:
+      models:
+        autoload_enum:
+          attributes:
+            watch:
+              invalid: skip reflection rule load lock assign
+            cache:
+              inclusion: body scheme
+              invalid: string size sanitize visit address part
+            link:
+              too_long: file resolve start owner
+              invalid: describe global
+            save:
+              blank: copy entry sql stream tree
+              too_long: concern backend
+            string:
+              too_long: 'backend parent backend token error hash'
+              invalid: 'variant host'
+            finish:
+              inclusion: 'partial file transform extend'
+              # constant address lock deploy request compile execute
+              too_long: version connection

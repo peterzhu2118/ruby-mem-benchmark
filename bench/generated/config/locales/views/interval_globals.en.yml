@@ -1,0 +1,23 @@
+# origin global argument autoload domain translate url string engine
+en:
+  interval_globals:
+    index:
+      title: Interval globals
+      new: New interval global
+      empty: "No interval globals yet."
+      search_placeholder: Search interval globals...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: "Back to interval globals"
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Interval global was successfully created.
+      updated: Interval global was successfully updated.
+      destroyed: Interval global was successfully destroyed.
+    section:
+      title: Statement include extension
+      description: "Migration format style timeout url."

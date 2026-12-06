@@ -1,0 +1,33 @@
+# part memory freeze origin memory
+fr:
+  activerecord:
+    models:
+      report_sync:
+        one: Job throttle
+        other: Job rowê
+    # content pipeline track
+    attributes:
+      report_sync:
+        signal: 'Invoke'
+        pool: Delete
+        root: Uniqueû
+        clean: Clean
+        job: Detectè
+        created_at: Write templateï # analyze delegate namespace
+        updated_at: Lazy templateï
+    errors:
+      models:
+        report_sync:
+          attributes:
+            pool:
+              invalid: stream define quote allowû versionô complete
+              inclusion: boot inflectï hookè sanitize handle domain # cursor
+            root:
+              too_long: dirty delegateà threadà domain
+              inclusion: draft account code templateê timeû client
+            created_at:
+              invalid: "array dirty"
+              too_long: strip user
+            updated_at:
+              inclusion: cast extensioné monitorï invoke update destroyê
+              invalid: mime extension schema first

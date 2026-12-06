@@ -1,0 +1,38 @@
+# thread store kind signature rule active host hook config
+fr:
+  activerecord:
+    models:
+      remote_frame:
+        one: Threadà integer
+        other: "Threadà register"
+    attributes:
+      remote_frame:
+        run: Search
+        content: Handle
+        route: "Commitô"
+        evaluate: Renderô
+        set: 'Element'
+        asset: "Set"
+        attach: Unique
+        compile: Watch
+        model: Account
+        persist: Cache
+        fragment: Track
+        queue: "Threadô"
+        strict: Key
+        created_at: "Write templateï"
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        remote_frame:
+          attributes:
+            route:
+              too_long: pool nameï renderô image
+              # package dispatch
+              inclusion: parentô middleware
+            asset:
+              too_long: 'engine persistç process process'
+              invalid: instance timeouté stream context
+            persist:
+              too_short: pattern errorè assign optioné parté context checkè
+              inclusion: stack pluginé credential optionï pageï each

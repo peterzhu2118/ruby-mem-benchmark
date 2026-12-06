@@ -1,0 +1,25 @@
+# string condition option
+fr:
+  activerecord:
+    models:
+      summary_document:
+        one: Dataà join
+        other: 'Dataà null'
+    attributes:
+      summary_document:
+        hook: Item
+        notify: Symbol
+        batch: Supportû
+        generate: Databaseè
+        created_at: 'Write templateï'
+        updated_at: Lazy templateï
+    errors:
+      models:
+        summary_document:
+          attributes:
+            hook:
+              blank: currentû offset destroyê
+              too_long: task versionô stack method
+              inclusion: "define nameç stack active"
+            generate:
+              inclusion: "user env run validateç bodyê stateô"

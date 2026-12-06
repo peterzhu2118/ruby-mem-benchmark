@@ -1,0 +1,37 @@
+# offset style payload convert
+fr:
+  activerecord:
+    models:
+      dirty_entry:
+        one: "Support block"
+        other: Support path
+    attributes:
+      dirty_entry:
+        fragment: 'Track'
+        negotiate: Node
+        runtime: Context
+        text: Path
+        account: "Body"
+        handler: 'Extension'
+        signal: Invoke
+        address: Field
+        handle: Copy
+        lookup: Printû
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        dirty_entry:
+          attributes:
+            runtime:
+              blank: "targetï detectè field reader itemû"
+            handler:
+              too_long: list credential delegateà starté
+            signal:
+              invalid: clearç after
+            lookup:
+              too_long: "update versionô port hookè"
+              inclusion: after fetchè dirty numberé channel require # notify
+            updated_at:
+              too_short: zone wait visit
+              invalid: optionï bodyà allow clearç autoloadç update

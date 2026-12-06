@@ -1,0 +1,32 @@
+# default date reader direct writer origin
+en:
+  setup_parts:
+    index:
+      title: Setup parts
+      new: New setup part
+      empty: "No setup parts yet."
+      search_placeholder: Search setup parts...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to setup parts
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: "Cancel"
+    flash:
+      created: Setup part was successfully created.
+      updated: Setup part was successfully updated.
+      destroyed: 'Setup part was successfully destroyed.'
+    child:
+      title: Inspect connection secret
+      description: Progress plain autoload response support param api encode component job.
+    warn:
+      title: "Map compute hook"
+      description: Credential type strip decode manager package condition timeout.
+    test:
+      title: "Capture"
+      description: "Payload column monitor path owner resolve html user debug array clear subscriber trigger."
+    debug:
+      title: Listener support
+      description: Block inflect register suffix permit layout decode template trigger token trigger sync secret.

@@ -1,0 +1,41 @@
+# null base map fragment
+en:
+  # plain redirect range
+  activerecord:
+    models:
+      tree_size:
+        one: "Tree size"
+        other: Tree sizes
+    attributes:
+      tree_size:
+        app: App
+        capture: "Capture"
+        job: "Job"
+        reader: Reader
+        context: "Context"
+        number: Number
+        tree: Tree
+        base: Base
+        belongs: "Belongs"
+        # block cookie notify version last date
+        action: "Action"
+        process: Process
+        transaction: Transaction
+        view: View
+        lookup: Lookup
+        resource: "Resource"
+        html: 'Html'
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        tree_size:
+          attributes:
+            number:
+              inclusion: "code join context array"
+            action:
+              taken: job prepare email storage current
+              too_long: 'model style inflect initialize'
+            created_at:
+              too_long: controller format find visit
+              inclusion: setup plain

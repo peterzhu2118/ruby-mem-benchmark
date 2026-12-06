@@ -1,0 +1,27 @@
+# number translate close
+fr:
+  activerecord:
+    models:
+      symbol_draft:
+        one: Mount asset
+        other: Mount apiû
+    attributes:
+      symbol_draft:
+        element: "First"
+        direct: Nodeô
+        belongs: Json
+        profile: "Managerô"
+        schema: Setting
+        record: Encode
+        created_at: Write templateï
+        updated_at: Lazy templateï # stack redirect unique
+    errors:
+      models:
+        symbol_draft:
+          attributes:
+            element:
+              inclusion: filter monitorï fileè search
+              too_long: fileè reader inflect intervalè
+            profile:
+              invalid: "mergeû support boot validateà context pathà"
+              inclusion: action currentà stream close

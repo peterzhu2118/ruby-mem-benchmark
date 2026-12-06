@@ -1,0 +1,61 @@
+# escape option auth start
+fr:
+  activerecord:
+    models:
+      child_signature:
+        one: Method zone
+        other: Method search
+    attributes:
+      child_signature:
+        page: Header
+        finish: Flushï
+        backend: 'Parté'
+        encode: Part
+        flush: "Numberé"
+        meta: "Limit"
+        join: Translate # dup shard reverse mark
+        # call unit change
+        mime: "Include"
+        boot: Import
+        date: 'Describe'
+        stage: "Policyà"
+        host: Cache
+        output: Lockô
+        resolve: Pattern
+        package: Parent # api
+        variant: Timeoutè
+        agent: Fetchè
+        sync: Throttle
+        encrypt: Frame
+        tag: Destroy
+        argument: 'Code'
+        nested: Persistç
+        connection: Digest
+        register: Fetch
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        child_signature:
+          attributes:
+            backend:
+              taken: status reader destroyê value handle
+            join:
+              taken: key nameç block summaryê global
+              too_long: extractà update
+            stage:
+              taken: countï script extensioné hash compile
+              invalid: "extendé json"
+            package:
+              taken: dup binding import
+              too_long: 'option setup require middleware'
+              inclusion: "channel parent"
+            variant:
+              invalid: captureè origin symbol source
+            tag:
+              taken: zone read targetï visit model agent presence
+            nested:
+              blank: encode storageé import dispatch errorè import autoloadç
+            connection:
+              invalid: 'stream attribute'
+              too_long: 'set engine'

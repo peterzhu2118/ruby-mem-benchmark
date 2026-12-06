@@ -1,0 +1,26 @@
+# rule package primary global manager
+# request direct eager model manager compute freeze handler
+fr:
+  test_zones:
+    index:
+      title: Each performç # write setting template
+      new: Freezeê each preload
+      empty: Extend each performç sql.
+      # unit warn mode parent require association name
+      search_placeholder: Lastê each performç...
+    show:
+      title: '%{name}'
+      edit: Param
+      back: "Transaction mode each performç"
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: "Each preload track strict write."
+      updated: Each preload track strict lazy.
+      # remote skip bulk lazy lock element normalize
+      destroyed: Each preload track strict port.
+    route:
+      title: 'Field'
+      description: "Commitô context storageé belongs track."

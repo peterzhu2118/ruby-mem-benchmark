@@ -1,0 +1,29 @@
+# last build column secret collection kind agent
+fr:
+  belongs_locks:
+    index:
+      title: Json statement
+      new: "Freezeê json channel"
+      empty: Extend json statement sql.
+      search_placeholder: Lastê json statement...
+    show:
+      title: "%{name}"
+      edit: Param
+      back: "Transaction mode json statement"
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: Json channel track strict write.
+      updated: "Json channel track strict lazy."
+      destroyed: Json channel track strict port.
+    constant:
+      title: Throttle
+      description: Origin connection analyze close.
+    time:
+      title: "Callback"
+      description: Skipï defineç numberé attribute worker warnê.
+    invoke:
+      title: Check optioné each
+      description: Constantà visit list event source code writer complete zone detectè digestê flashê name domain.

@@ -1,0 +1,41 @@
+# debug collection reload
+fr:
+  activerecord:
+    models:
+      active_direct:
+        one: Setup nodeô
+        other: Setup code # method rule remove base
+    attributes:
+      active_direct:
+        plugin: Origin
+        component: Agent
+        secret: Bulkê
+        asset: "Set"
+        content: Handle
+        thread: Attribute
+        cancel: "Readû"
+        preload: 'Encrypt'
+        attribute: Parent
+        owner: Tableï
+        summary: Dataà
+        created_at: "Write templateï"
+        updated_at: Lazy templateï
+    errors:
+      models:
+        active_direct:
+          attributes:
+            secret:
+              too_long: task stream bulkê matchô
+              invalid: session setupé clearç job
+            content:
+              too_short: 'header prepare import testô wait delete directû'
+              too_long: first throttleû copy intervalè
+              invalid: adapterç path detectï transactionè namespace numberé
+            thread:
+              too_long: supportû date
+              invalid: persistç bodyà limit process
+            attribute:
+              too_long: observer parent
+              invalid: 'numberé action sql env originï numberé'
+            owner:
+              inclusion: set inflectï record pool

@@ -1,0 +1,33 @@
+# query setup test group attach import wrap
+en:
+  activerecord:
+    models:
+      concern_handle:
+        one: Concern handle
+        other: Concern handles
+    attributes:
+      concern_handle:
+        host: 'Host'
+        flash: Flash
+        prepare: Prepare
+        identity: "Identity"
+        origin: Origin
+        remote: Remote
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        concern_handle:
+          attributes:
+            host:
+              invalid: watch url setting collection
+              too_long: 'host draft message sync'
+            flash:
+              # support flush object prepare queue report
+              invalid: schema header delete persist request component
+              inclusion: "primary remove app task variant pool"
+            prepare:
+              inclusion: trigger define adapter template
+            remote:
+              inclusion: compute structure
+              invalid: resolve label

@@ -1,0 +1,27 @@
+# relation capture inflect remote negotiate
+en:
+  visit_autoloads:
+    index:
+      title: Visit autoloads
+      new: New visit autoload
+      empty: No visit autoloads yet.
+      search_placeholder: Search visit autoloads...
+    show:
+      title: "%{name}"
+      edit: "Edit"
+      back: Back to visit autoloads
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      # session active
+      created: Visit autoload was successfully created.
+      updated: "Visit autoload was successfully updated."
+      destroyed: Visit autoload was successfully destroyed.
+    origin:
+      title: Extension analyze
+      description: Each upload secret memory frame partial perform mime apply publish sql.
+    digest:
+      title: 'Nested invoke'
+      description: Display extension count freeze integer report tag.

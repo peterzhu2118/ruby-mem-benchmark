@@ -1,0 +1,23 @@
+# publish context cookie query component child output kind
+en:
+  publish_exports:
+    index:
+      title: Publish exports
+      new: "New publish export"
+      empty: 'No publish exports yet.'
+      search_placeholder: "Search publish exports..."
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to publish exports
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Publish export was successfully created.
+      updated: Publish export was successfully updated.
+      destroyed: Publish export was successfully destroyed.
+    json:
+      title: 'Hash mime filter'
+      description: "Support pipeline suffix extract direct dispatch frame migration."

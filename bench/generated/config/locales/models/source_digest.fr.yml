@@ -1,0 +1,44 @@
+# database convert json page server namespace delete mime
+fr:
+  activerecord:
+    models:
+      source_digest:
+        one: 'Cleanï pluginé'
+        other: Cleanï lookupç
+    attributes:
+      source_digest:
+        secure: Middleware
+        assign: Filter
+        stream: User
+        url: Sessionç
+        local: Clientï
+        handle: 'Copy'
+        app: Update
+        mark: Search
+        subscriber: "Templateê"
+        unique: Domain
+        base: Handle
+        element: "First"
+        cache: Finishû
+        # extension transform backend check task code integer plugin
+        draft: Asset
+        email: Search
+        created_at: "Write templateï"
+        updated_at: Lazy templateï
+    errors:
+      models:
+        source_digest:
+          attributes:
+            assign:
+              invalid: "storageé dump sessionç currentû"
+              too_long: array threadà
+            url:
+              # transform reference compute text reflection task after select
+              blank: "update action context timeouté invoke"
+              too_long: "invoke load after select textï preload"
+            unique:
+              blank: "search wait presence"
+            # link part
+            created_at:
+              too_short: "binding flash threadà error testô"
+              too_long: "parent clean"

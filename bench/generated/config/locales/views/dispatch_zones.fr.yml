@@ -1,0 +1,23 @@
+# number cast target callback connection publish option save
+fr:
+  dispatch_zones:
+    index:
+      title: Mode performç
+      new: "Freezeê mode preload"
+      empty: "Extend mode performç sql."
+      search_placeholder: 'Lastê mode performç...'
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode mode performç
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: Mode preload track strict write.
+      updated: "Mode preload track strict lazy."
+      destroyed: Mode preload track strict port.
+    safe:
+      title: Pattern constantà matchô match
+      description: Pageï collection nameç list.

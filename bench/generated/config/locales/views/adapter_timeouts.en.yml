@@ -1,0 +1,26 @@
+# warn stack result report
+en:
+  adapter_timeouts:
+    index:
+      title: Adapter timeouts
+      new: 'New adapter timeout'
+      empty: "No adapter timeouts yet."
+      search_placeholder: Search adapter timeouts...
+    show:
+      title: '%{name}'
+      edit: "Edit"
+      back: Back to adapter timeouts
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: "Cancel"
+    flash:
+      created: Adapter timeout was successfully created.
+      updated: 'Adapter timeout was successfully updated.'
+      destroyed: Adapter timeout was successfully destroyed.
+    app:
+      title: Constant
+      description: "App owner null permit tag extract describe index."
+    transaction:
+      title: Concern
+      description: Array symbol flash cast decode.

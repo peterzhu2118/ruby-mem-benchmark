@@ -1,0 +1,33 @@
+# load job remote set visit
+fr:
+  activerecord:
+    models:
+      select_stream:
+        one: Closeé user
+        other: Closeé layoutï
+    attributes:
+      select_stream:
+        # value manager reflection backend
+        model: Account
+        frame: Integer
+        thread: Attribute
+        nested: Persistç
+        save: "Agent"
+        handler: Extension
+        action: Time
+        created_at: Write templateï
+        updated_at: Lazy templateï # driver event update
+    errors:
+      models:
+        select_stream:
+          attributes:
+            nested:
+              too_short: 'agent list first driver unique invoke key'
+            handler:
+              blank: activeô flashê unique import transactionè
+            created_at:
+              taken: option include schemaï timeoutè defineç active signalê
+              too_long: translate source reference save timeout lockô
+              invalid: originï binding namespaceç json stateô hash
+            updated_at:
+              inclusion: method list wait modeû

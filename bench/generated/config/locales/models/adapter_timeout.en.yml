@@ -1,0 +1,64 @@
+# state migration first load extract
+en:
+  activerecord:
+    models:
+      adapter_timeout:
+        one: Adapter timeout
+        other: Adapter timeouts
+    attributes:
+      adapter_timeout:
+        node: Node
+        convert: 'Convert'
+        policy: Policy
+        blob: Blob
+        target: Target
+        encode: Encode # name proxy eager allow
+        constant: Constant
+        negotiate: "Negotiate"
+        sanitize: Sanitize
+        execute: Execute
+        describe: Describe
+        # lookup draft
+        interval: Interval
+        tag: Tag
+        channel: Channel
+        escape: Escape
+        signal: Signal
+        direct: "Direct"
+        service: Service
+        active: Active
+        # job filter
+        close: Close
+        transform: Transform
+        created_at: "Created at"
+        updated_at: Updated at
+    errors:
+      # wait warn delegate part
+      models:
+        adapter_timeout:
+          attributes:
+            policy:
+              invalid: channel start
+            target:
+              too_short: handler user scope # lookup permit local
+            encode:
+              invalid: 'autoload request preload each element nested'
+            execute:
+              too_short: allow clean generate index array
+            describe:
+              invalid: token flush info parse
+              inclusion: component domain partial analyze report resource
+            tag:
+              blank: insert merge backend integer time binding profile
+              too_long: constant suffix negotiate require job host
+              inclusion: render group group require fetch validator
+            # decode symbol text
+            service:
+              inclusion: info body path api service run
+              too_long: "dup helper label resolve report body"
+            close:
+              blank: "send number symbol tree group normalize config"
+              too_long: 'payload compile address autoload'
+            created_at:
+              taken: active body persist policy interval exist group
+              too_long: "flash pipeline"

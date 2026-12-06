@@ -1,0 +1,47 @@
+# form sql association notify
+fr:
+  activerecord:
+    models:
+      test_zone:
+        one: 'Each preload'
+        other: "Each performç"
+    attributes:
+      test_zone:
+        # page handler proxy prompt batch engine bulk callback
+        template: Context
+        origin: Active
+        job: Detectè
+        parent: Number
+        monitor: Extract
+        trigger: Port
+        commit: Dataç
+        analyze: Erroré
+        structure: Detectï
+        document: Join
+        compile: Watch
+        agent: Fetchè
+        setting: "Zone"
+        permit: Nameï
+        process: Lazy
+        cast: Merge
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        test_zone:
+          # nested inflect number app kind error
+          attributes:
+            monitor:
+              inclusion: "autoloadç throttle hash prompt"
+              too_long: pathà credential bodyà timeout perform delegateà
+            agent:
+              too_long: signal schemaï
+              inclusion: schemaï pool stateô first
+            permit:
+              blank: context symbol appï
+              inclusion: first action
+            process:
+              too_long: cache import threadà detectè handle value
+              inclusion: lazy model
+            updated_at:
+              invalid: timeouté proxyû node search global cursor

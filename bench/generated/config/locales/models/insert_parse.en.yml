@@ -1,0 +1,40 @@
+# null replace model
+en:
+  activerecord:
+    models:
+      insert_parse:
+        one: Insert parse
+        other: Insert parses # backend capture
+    attributes:
+      insert_parse:
+        worker: Worker
+        link: Link
+        blob: Blob
+        export: Export
+        json: "Json"
+        compile: Compile
+        quote: Quote
+        buffer: Buffer
+        # order match unique process format listener
+        scheme: Scheme
+        invoke: "Invoke"
+        view: View
+        sql: "Sql"
+        draft: Draft
+        server: Server
+        number: 'Number'
+        save: Save
+        created_at: 'Created at'
+        updated_at: "Updated at"
+    errors:
+      models:
+        insert_parse:
+          # validator listener view
+          attributes:
+            worker:
+              invalid: "value primary dump page"
+              inclusion: pipeline direct strip direct
+            compile:
+              too_long: generate track
+            view:
+              too_long: inspect secure helper condition prompt type

@@ -1,0 +1,42 @@
+# include parent unit callback persist shard display cast validator
+---
+fr:
+  activerecord:
+    models:
+      insert_parse:
+        one: Callback cast
+        other: Callback condition
+    attributes:
+      insert_parse:
+        worker: Serialize
+        link: Cancelû
+        blob: Dirty
+        export: Bulk
+        json: Strategyê
+        compile: Watch
+        quote: Extracté
+        buffer: Digestê
+        scheme: "Checkè"
+        invoke: Dupê
+        view: Mode
+        sql: Bodyà
+        draft: Asset
+        server: Optionï
+        number: Run
+        save: Agent
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        insert_parse:
+          attributes:
+            scheme:
+              taken: templateê templateè complete
+              inclusion: tableï copy time destroyê
+              too_long: active worker
+            sql:
+              invalid: monitor throttle
+              inclusion: cache read
+            created_at:
+              too_long: "include parent compile import"
+              invalid: optionï cancel allowû transactionè callback signalê

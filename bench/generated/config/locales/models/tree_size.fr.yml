@@ -1,0 +1,44 @@
+# source context document safe deploy memory name
+fr:
+  activerecord:
+    models:
+      tree_size:
+        one: Hookà secret
+        other: Hookà belongs
+    attributes:
+      tree_size:
+        app: Update
+        capture: Code
+        job: "Detectè"
+        reader: Stream
+        context: Autoloadç
+        number: Run
+        tree: Hookà
+        base: Handle
+        belongs: 'Json'
+        action: Time
+        process: Lazy
+        transaction: Visit
+        view: Mode
+        lookup: Printû
+        resource: Request
+        html: Script
+        created_at: 'Write templateï'
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        tree_size:
+          attributes:
+            capture:
+              taken: mode option hookà
+              inclusion: belongs closeé unique pool encrypt context
+              invalid: destroyê client script select
+            number:
+              blank: object nameç task timeout offset
+              invalid: "clean code agenté set filter hookè"
+            belongs:
+              invalid: analyze databaseè
+              inclusion: destroy reference active domain cache search
+            created_at:
+              too_short: account pluginé perform resolve pool attribute extractà
+              inclusion: 'dirty pathà buildà mode field blockç'

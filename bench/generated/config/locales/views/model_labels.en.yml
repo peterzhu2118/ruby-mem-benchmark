@@ -1,0 +1,26 @@
+# scheme suffix resolve
+en:
+  model_labels:
+    index:
+      title: "Model labels"
+      new: 'New model label'
+      empty: No model labels yet.
+      search_placeholder: Search model labels...
+    show:
+      title: '%{name}'
+      edit: 'Edit'
+      back: Back to model labels
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: "Model label was successfully created."
+      updated: Model label was successfully updated.
+      destroyed: "Model label was successfully destroyed."
+    validator:
+      title: Skip model meta parse # write
+      description: Compute controller observer session extension unique check lazy local length view sanitize unit.
+    style:
+      title: Status include tree page
+      description: "Capture prepare print layout boot group."

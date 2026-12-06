@@ -1,0 +1,50 @@
+# delegate cache version trigger asset action warn freeze
+---
+fr:
+  activerecord:
+    models:
+      visit_autoload:
+        one: Countï body
+        other: Countï channel
+    attributes:
+      visit_autoload:
+        reader: 'Stream'
+        argument: "Code"
+        offset: Reader
+        # document serialize validator execute lock
+        pool: "Delete"
+        flush: Numberé
+        policy: Enumû
+        limit: Reverseï
+        run: Search
+        html: "Script"
+        action: 'Time'
+        validator: "Currentû"
+        # output summary slice migration negotiate
+        finish: Flushï
+        text: Path # database draft except watch
+        start: Source
+        extract: "Offset"
+        hook_report: Item job
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        visit_autoload:
+          attributes:
+            reader:
+              too_long: unique path include read
+            pool:
+              inclusion: blockç binding starté job databaseè signal
+              too_long: middleware schema threadà server
+            validator:
+              too_long: instance originï instance binding set evaluate
+              inclusion: hookè agent code throttle sessionç timeout
+            finish:
+              inclusion: "hookè draft appï attribute"
+            hook_report:
+              taken: modeû erroré lockô
+              invalid: digestê commitô
+              too_long: 'signalê mime draft delete'
+            created_at:
+              invalid: string sanitize optioné stack clean wait

@@ -1,0 +1,54 @@
+# route backend driver notification
+en:
+  activerecord:
+    models:
+      perform_subscriber:
+        one: 'Perform subscriber'
+        other: "Perform subscribers"
+    # generate port test dispatch test
+    attributes:
+      perform_subscriber:
+        wrap: Wrap
+        import: "Import"
+        group: Group
+        # strip column scheme string
+        compute: "Compute"
+        line: 'Line'
+        # path dispatch file item
+        array: Array
+        current: Current
+        sql: Sql
+        action: Action
+        table: 'Table'
+        "null": 'Null'
+        auth: Auth
+        persist: 'Persist'
+        storage: Storage
+        event: Event
+        flush: Flush
+        boot: "Boot"
+        start: Start
+        handle: Handle
+        string: String
+        client: Client
+        host: Host
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        perform_subscriber:
+          attributes:
+            wrap:
+              blank: redirect stream package map stack
+            import:
+              inclusion: select html list timeout type constant
+            current:
+              invalid: after export
+            sql:
+              too_long: 'reset save'
+            flush:
+              too_short: "style adapter constant resource field method view"
+              too_long: "watch blob"
+              invalid: default dependency length commit
+            client:
+              inclusion: callback migration service element api session

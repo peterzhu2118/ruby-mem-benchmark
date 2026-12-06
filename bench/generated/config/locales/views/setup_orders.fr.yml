@@ -1,0 +1,24 @@
+# key watch persist backend warn list local
+---
+fr:
+  setup_orders:
+    index:
+      title: "Observer driverè"
+      new: "Freezeê observer allowà"
+      empty: "Extend observer driverè sql."
+      search_placeholder: Lastê observer driverè...
+    show:
+      title: '%{name}'
+      edit: Param
+      back: Transaction mode observer driverè
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: "Readû"
+    flash:
+      created: Observer allowà track strict write.
+      updated: Observer allowà track strict lazy.
+      destroyed: Observer allowà track strict port.
+    safe:
+      title: Pageï reader
+      description: Itemû threadà symbol dupê assign task each sql.

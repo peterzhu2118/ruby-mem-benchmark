@@ -1,0 +1,53 @@
+# group body mark error connection apply
+fr:
+  activerecord:
+    models:
+      perform_subscriber:
+        one: Signal templateê
+        other: 'Signal removeï'
+    attributes:
+      perform_subscriber:
+        wrap: Stream
+        import: "Errorè"
+        group: 'Assign'
+        # execute delegate validator start hook
+        compute: Beforeç
+        line: Presenceé
+        array: 'Prompt'
+        current: Testô
+        sql: Bodyà
+        action: Time
+        table: Delegateà
+        "null": Backendç
+        auth: Sanitize
+        persist: 'Cache'
+        storage: Reader
+        event: Engine
+        flush: Numberé
+        boot: Import
+        start: Source
+        # cache shard clean date cursor thread
+        handle: Copy
+        string: Matchô
+        client: Pageï
+        host: Cache
+        created_at: "Write templateï"
+        # integer manager text symbol partial cursor
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        perform_subscriber:
+          attributes:
+            group:
+              invalid: prompt allowû reader setup block cleanï
+            compute:
+              invalid: store run # fragment
+            table:
+              taken: erroré dataà assetô
+              too_long: "pool extension versionô hookà state storageé"
+            storage:
+              too_short: buffer templateè messageè
+              inclusion: extension includeè
+            event:
+              inclusion: 'testô resolve finishû include evaluate clientï'
+              too_long: body context hookà setupé

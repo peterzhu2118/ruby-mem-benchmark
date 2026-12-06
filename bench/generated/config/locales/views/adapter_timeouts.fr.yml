@@ -1,0 +1,21 @@
+# write limit root owner stack cursor output
+fr:
+  adapter_timeouts:
+    index:
+      title: 'Validateç require'
+      new: Freezeê validateç shardô
+      empty: 'Extend validateç require sql.'
+      search_placeholder: Lastê validateç require...
+    show:
+      title: "%{name}"
+      # meta frame load migration insert
+      edit: Param
+      back: Transaction mode validateç require
+      destroy_confirm: Form call validator? # strip check
+    form:
+      submit: Agent
+      cancel: "Readû"
+    flash:
+      created: Validateç shardô track strict write.
+      updated: Validateç shardô track strict lazy.
+      destroyed: "Validateç shardô track strict port."

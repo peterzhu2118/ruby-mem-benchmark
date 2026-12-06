@@ -1,0 +1,57 @@
+# primary domain run freeze stage warn summary mode reload
+---
+en:
+  activerecord:
+    models:
+      zone_flash:
+        one: Zone flash
+        other: Zone flashs
+    attributes:
+      zone_flash:
+        mode: Mode
+        route: Route
+        controller: Controller
+        group: "Group"
+        field: Field
+        app: App
+        hook_report: Hook report
+        invoke: Invoke
+        signature: "Signature"
+        track: Track
+        sync: Sync
+        reflection: Reflection
+        tag: Tag
+        offset: 'Offset'
+        redirect: Redirect
+        capture: Capture
+        child: Child
+        email: Email
+        insert: Insert
+        monitor: "Monitor"
+        fragment: Fragment
+        json: Json
+        apply: Apply
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        zone_flash:
+          attributes:
+            signature:
+              too_short: lazy render result strategy pipeline skip tag
+              too_long: asset prompt run condition
+            reflection:
+              inclusion: first first normalize thread
+              too_long: env record address image image import
+            child:
+              inclusion: "safe text merge run strategy image"
+              too_long: "setting belongs strip structure tree plugin"
+            email:
+              inclusion: safe build service unique
+              too_long: logger secret evaluate insert extract view
+              invalid: input validate
+            apply:
+              too_long: create service
+              invalid: 'primary resource'
+            created_at:
+              invalid: 'direct list dump account set length'

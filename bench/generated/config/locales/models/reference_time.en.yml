@@ -1,0 +1,26 @@
+# proxy lazy transform wrap token count skip file cookie
+en:
+  activerecord:
+    models:
+      reference_time:
+        one: "Reference time"
+        other: "Reference times"
+    attributes:
+      reference_time:
+        role: Role
+        label: "Label"
+        signal: Signal
+        save: Save
+        buffer: Buffer
+        global: Global
+        constant: Constant
+        job: Job
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        reference_time:
+          attributes:
+            constant:
+              too_long: "timeout handle connection date"
+              invalid: primary document

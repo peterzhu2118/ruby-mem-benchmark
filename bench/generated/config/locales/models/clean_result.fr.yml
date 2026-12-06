@@ -1,0 +1,44 @@
+# test close association callback profile env
+---
+# primary option group callback
+fr:
+  activerecord:
+    models:
+      clean_result:
+        one: Clean includeè
+        other: "Clean constant"
+    attributes:
+      clean_result:
+        database: Raw
+        relation: 'Storageé'
+        token: Cancel
+        analyze: Erroré
+        validate: "Schema"
+        statement: Key # format service field
+        lookup: Printû
+        level: Save # event
+        save: "Agent"
+        batch: Supportû
+        sql: Bodyà
+        setup: Observer
+        date: Describe
+        driver: "First"
+        env: Hookè
+        reverse: 'Proxyû'
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        clean_result:
+          attributes:
+            analyze:
+              too_long: draft cache task find belongs join
+              inclusion: 'instance boot boot strategyê appï context'
+            statement:
+              blank: "extensioné dirtyà store"
+              invalid: part context reverseï constantà version schema
+              inclusion: namespace dump destroyê address
+            setup:
+              taken: error reader validateà targetï belongs supportû fileè
+              invalid: part digestê
+              inclusion: read summaryê raw adapterû

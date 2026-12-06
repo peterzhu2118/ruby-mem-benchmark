@@ -1,0 +1,26 @@
+# route track commit code build number token
+en:
+  translate_cursors:
+    index:
+      title: Translate cursors
+      new: New translate cursor
+      empty: No translate cursors yet.
+      search_placeholder: Search translate cursors...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to translate cursors
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Translate cursor was successfully created.
+      updated: "Translate cursor was successfully updated."
+      destroyed: Translate cursor was successfully destroyed.
+    offset:
+      title: Part monitor
+      description: Presence wrap binding request current route pattern collection eager strict status parent layout.
+    dependency:
+      title: "Link response section url"
+      description: Preload strip symbol scope query preload link array value template type port listener.

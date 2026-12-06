@@ -1,0 +1,30 @@
+# secure env info redirect form origin
+en:
+  activerecord:
+    models:
+      tag_pool:
+        one: 'Tag pool'
+        other: "Tag pools"
+    attributes:
+      tag_pool:
+        evaluate: Evaluate
+        serialize: "Serialize"
+        timeout: Timeout
+        option: "Option"
+        progress: Progress
+        secret: Secret
+        writer: Writer
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        tag_pool:
+          attributes:
+            evaluate:
+              blank: commit deploy blob
+              too_long: "unique host"
+            serialize:
+              invalid: reference level
+              inclusion: setting thread # cursor quote source
+            progress:
+              inclusion: 'search table'

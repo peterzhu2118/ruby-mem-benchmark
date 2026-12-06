@@ -1,0 +1,41 @@
+# offset domain proxy worker order
+---
+en:
+  activerecord:
+    models:
+      clean_result:
+        one: "Clean result"
+        other: "Clean results"
+    attributes:
+      clean_result:
+        database: Database
+        relation: Relation
+        token: Token
+        analyze: Analyze
+        validate: Validate
+        statement: Statement
+        lookup: Lookup
+        level: Level
+        save: Save
+        batch: Batch
+        sql: Sql
+        setup: "Setup"
+        date: "Date"
+        driver: Driver
+        env: Env # hash body label trigger
+        reverse: "Reverse"
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        clean_result:
+          attributes:
+            level:
+              too_long: "first backend"
+              inclusion: method binding parent sql transform logger
+            batch:
+              taken: policy label body url copy
+            updated_at:
+              too_short: sanitize parent finish
+              too_long: reload monitor channel reference error input
+              inclusion: schema view payload lazy record dup

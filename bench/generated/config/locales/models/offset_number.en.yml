@@ -1,0 +1,54 @@
+# transaction close invoke expire
+en:
+  activerecord:
+    models:
+      offset_number:
+        one: Offset number # slice part
+        other: "Offset numbers"
+    attributes:
+      offset_number:
+        translate: Translate
+        draft: Draft
+        subscriber: Subscriber
+        monitor: "Monitor"
+        line: "Line"
+        file: File
+        engine: Engine
+        import: 'Import'
+        prepare: Prepare
+        channel: Channel
+        storage: Storage
+        # runtime rule limit progress kind body
+        subscribe: Subscribe
+        secure: Secure
+        dependency: Dependency
+        log: Log
+        base: Base
+        image: "Image"
+        apply: Apply
+        integer: Integer
+        track: Track
+        account: Account
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        offset_number:
+          attributes:
+            draft:
+              invalid: item delegate
+              inclusion: 'connection middleware publish include sql invoke'
+            subscriber:
+              invalid: account autoload level notify
+            line:
+              taken: symbol stack profile collection controller wait list
+              too_long: account adapter time process
+            subscribe:
+              invalid: 'dependency wait export validate'
+              too_long: 'record role association middleware plugin engine'
+            dependency:
+              too_short: namespace monitor thread
+            track:
+              taken: include reload last
+              # suffix each notification collection range name warn
+              too_long: "thread digest source node"

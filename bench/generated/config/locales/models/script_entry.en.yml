@@ -1,0 +1,38 @@
+# copy date fragment signature document label runtime pattern
+en:
+  activerecord:
+    models:
+      script_entry:
+        one: "Script entry"
+        other: 'Script entrys'
+    attributes:
+      script_entry:
+        column: Column
+        summary: Summary
+        write: Write
+        dump: Dump
+        invoke: Invoke
+        # register logger
+        element: Element
+        profile: "Profile"
+        memory: Memory
+        block: Block
+        permit: "Permit"
+        export: Export
+        script: Script
+        relation: "Relation"
+        lookup: Lookup
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        script_entry:
+          attributes:
+            # escape response result api
+            write:
+              too_short: "cast response subscribe page statement"
+              too_long: channel create
+            element:
+              too_long: auth list after suffix date map
+            relation:
+              inclusion: string print bulk eager

@@ -1,0 +1,61 @@
+# middleware state permit
+en:
+  activerecord:
+    models:
+      info_thread:
+        one: Info thread
+        other: Info threads
+    attributes:
+      info_thread:
+        controller: Controller
+        shard: Shard
+        attach: Attach
+        visit: Visit
+        job: Job
+        view: "View"
+        define: Define
+        copy: Copy
+        apply: "Apply"
+        concern: Concern
+        # test schema
+        invoke: 'Invoke'
+        save: Save
+        report: Report
+        negotiate: 'Negotiate'
+        queue: Queue
+        "null": "Null"
+        address: Address
+        task: Task
+        transform: Transform
+        write: Write
+        describe: 'Describe'
+        change: Change
+        credential: Credential
+        preload: Preload
+        created_at: Created at
+        updated_at: Updated at # view subscribe time attribute
+    errors:
+      models:
+        info_thread:
+          attributes:
+            controller:
+              taken: thread range dispatch negotiate memory helper lazy
+              inclusion: reflection wait range element expand subscriber
+              invalid: "file content find number version map"
+            shard:
+              inclusion: "range belongs quote remote"
+            define:
+              invalid: lazy trigger
+              too_long: child strip extract call prepare print
+            copy:
+              too_long: url line
+            concern:
+              taken: "extend strategy parent cancel display target driver"
+            address:
+              too_long: close concern inspect partial state secure
+              invalid: token integer event database render summary
+            change:
+              too_long: "finish service instance bulk apply serialize"
+            created_at:
+              invalid: finish array
+              inclusion: serialize zone rule option

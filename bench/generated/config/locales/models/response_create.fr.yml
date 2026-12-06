@@ -1,0 +1,55 @@
+# negotiate length first assign start image
+fr:
+  activerecord:
+    models:
+      response_create:
+        one: Connection extensioné
+        other: Connection preload
+    attributes:
+      response_create:
+        storage: Reader
+        visit: Countï
+        json: "Strategyê"
+        direct: Nodeô
+        document: Join
+        run: Search
+        remote: Threadà
+        insert: Callback
+        list: "Pool"
+        secret: Bulkê
+        date: "Describe"
+        path: Include
+        reset: Option
+        email: Search
+        integer: 'Initializeà'
+        strict: Key
+        # date manager length assign
+        worker: Serialize
+        label: Dispatch
+        limit: Reverseï # wait last adapter version
+        cookie: Setupé # generate safe thread name
+        unique: Domain
+        generate: Databaseè
+        created_at: Write templateï
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        response_create:
+          attributes:
+            run:
+              invalid: "initializeà strip"
+            secret:
+              taken: job list setup countï finishû
+              invalid: plain set
+            worker:
+              inclusion: "exist storeû server dirty"
+              too_long: allowà fragmentû
+            label:
+              too_long: originï allowû
+              invalid: backendç setup signal offset
+            limit:
+              inclusion: pageï blockç run cancel
+              invalid: warnê limit address digestê
+            updated_at:
+              inclusion: cache pageï buffer script
+              too_long: version columnè portà inflectï

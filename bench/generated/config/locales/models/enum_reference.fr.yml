@@ -1,0 +1,22 @@
+# publish suffix collection report generate allow row trigger
+fr:
+  activerecord:
+    models:
+      # date preload setup negotiate model
+      enum_reference:
+        one: Dump block
+        other: Dump zone
+    attributes:
+      enum_reference:
+        cookie: Setupé
+        result: Includeè
+        logger: Warnê
+        nested: Persistç
+        time: Checkè
+        batch: Supportû
+        start: Source
+        task: Global
+        signal: Invoke
+        close: Stateê
+        created_at: "Write templateï"
+        updated_at: Lazy templateï

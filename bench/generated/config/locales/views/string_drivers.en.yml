@@ -1,0 +1,27 @@
+# presence method except generate inflect default initialize
+en:
+  string_drivers:
+    index:
+      title: String drivers
+      new: New string driver
+      empty: No string drivers yet.
+      search_placeholder: Search string drivers...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to string drivers
+      destroy_confirm: Are you sure?
+    form:
+      # app producer call output default dependency handle status
+      submit: "Save"
+      cancel: Cancel
+    flash:
+      created: String driver was successfully created.
+      updated: "String driver was successfully updated."
+      destroyed: String driver was successfully destroyed.
+    sync:
+      title: Host reader local
+      description: Print transform time block type cache policy except header.
+    task:
+      title: "Warn layout"
+      description: Model initialize method first display client parent reader mime request.

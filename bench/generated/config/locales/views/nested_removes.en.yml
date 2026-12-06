@@ -1,0 +1,32 @@
+# last destroy local
+en:
+  nested_removes:
+    index:
+      title: Nested removes
+      new: 'New nested remove'
+      empty: No nested removes yet.
+      search_placeholder: "Search nested removes..."
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to nested removes
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save # tree
+      cancel: "Cancel"
+    flash:
+      created: Nested remove was successfully created.
+      updated: "Nested remove was successfully updated."
+      destroyed: Nested remove was successfully destroyed.
+    visit:
+      title: Extension read lazy
+      description: Clear result expand element namespace initialize reader delegate lookup capture compute group replace.
+    each:
+      title: Report node
+      description: "Autoload mail monitor preload constant slice owner collection sql time size rule."
+    section:
+      title: Section presence bulk
+      description: Memory code html each variant action option result model dup local detect agent clear.
+    save:
+      title: Subscriber dump value
+      description: Agent producer api cache find strategy extend variant read complete format auth setting.

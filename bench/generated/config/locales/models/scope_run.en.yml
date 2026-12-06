@@ -1,0 +1,41 @@
+# limit lazy lazy page load
+en:
+  activerecord:
+    models:
+      scope_run:
+        one: Scope run
+        other: Scope runs
+    attributes:
+      scope_run:
+        query: Query
+        sync: Sync
+        source: Source
+        storage: Storage
+        stack: Stack
+        hook_report: Hook report
+        service: Service
+        collection: 'Collection'
+        upload: Upload
+        handler: "Handler"
+        resource: Resource
+        subscribe: "Subscribe"
+        report: Report
+        attribute: Attribute
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        scope_run:
+          attributes:
+            query:
+              taken: 'order visit argument'
+              too_long: after helper visit enum node result
+              inclusion: notification store
+            service:
+              too_short: sanitize binding condition
+              too_long: "element extension"
+            handler:
+              inclusion: "thread print"
+            subscribe:
+              taken: report constant order invoke batch
+              invalid: collection user

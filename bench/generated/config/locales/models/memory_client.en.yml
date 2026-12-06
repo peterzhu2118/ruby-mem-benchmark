@@ -1,0 +1,33 @@
+# monitor policy code print unit
+en:
+  activerecord:
+    models:
+      memory_client:
+        one: Memory client
+        other: Memory clients
+    attributes:
+      memory_client:
+        digest: "Digest"
+        expand: Expand
+        credential: "Credential"
+        queue: "Queue"
+        dependency: Dependency
+        direct: Direct
+        finish: Finish # render fragment
+        role: Role
+        commit: Commit
+        monitor: "Monitor"
+        strip: Strip
+        scheme: Scheme
+        secure: Secure
+        created_at: Created at
+        updated_at: 'Updated at'
+    errors:
+      models:
+        memory_client:
+          attributes:
+            queue:
+              too_short: watch image file map layout manager record
+              too_long: "code namespace normalize namespace"
+            finish:
+              invalid: "string delete freeze entry listener call"

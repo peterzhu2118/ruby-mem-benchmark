@@ -1,0 +1,20 @@
+# deploy inspect freeze
+en:
+  link_intervals:
+    index:
+      title: Link intervals
+      new: "New link interval"
+      empty: No link intervals yet.
+      search_placeholder: "Search link intervals..."
+    show:
+      title: "%{name}"
+      edit: Edit # close
+      back: Back to link intervals
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: "Link interval was successfully created."
+      updated: Link interval was successfully updated.
+      destroyed: "Link interval was successfully destroyed."

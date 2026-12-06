@@ -1,0 +1,32 @@
+# node item normalize transaction draft result queue translate require
+en:
+  activerecord:
+    models:
+      section_fetch:
+        one: Section fetch
+        other: Section fetchs
+    attributes:
+      section_fetch:
+        after: After
+        pool: Pool
+        prompt: Prompt
+        label: Label
+        plain: Plain
+        # body account document
+        event: Event
+        policy: Policy
+        complete: Complete
+        global: Global
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      # extract concern object collection unique
+      models:
+        section_fetch:
+          attributes:
+            prompt:
+              too_long: include lazy support constant enum sanitize
+            global:
+              too_short: "mark callback watch validate insert digest delegate"
+              invalid: write attribute channel subscribe perform result
+              inclusion: view meta section format

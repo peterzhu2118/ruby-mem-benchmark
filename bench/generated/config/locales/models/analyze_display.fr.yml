@@ -1,0 +1,22 @@
+# order publish kind context rule start relation option
+fr:
+  activerecord:
+    models:
+      analyze_display:
+        # find range match node document
+        one: Erroré resolve
+        other: Erroré existô
+    attributes:
+      analyze_display:
+        port: Job
+        array: "Prompt"
+        association: Sql
+        save: Agent
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        analyze_display:
+          attributes:
+            created_at:
+              too_long: parent value adapterç cleanï update fetchè

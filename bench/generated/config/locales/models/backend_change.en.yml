@@ -1,0 +1,42 @@
+# blob render sync object mode style
+en:
+  activerecord:
+    models:
+      backend_change:
+        one: Backend change # copy visit
+        other: Backend changes
+    attributes:
+      # close level validate perform setup sync version
+      backend_change:
+        convert: Convert
+        log: "Log"
+        notify: 'Notify'
+        column: Column # channel start
+        watch: Watch
+        sync: Sync
+        reference: Reference
+        track: Track
+        logger: Logger
+        data: Data
+        # limit reset complete info clean write
+        group: "Group"
+        writer: "Writer"
+        queue: Queue
+        clean: Clean
+        progress: Progress
+        param: "Param"
+        controller: Controller
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        backend_change:
+          attributes:
+            watch:
+              too_long: 'index record'
+              inclusion: 'delegate migration content client api deploy'
+            progress:
+              too_short: set runtime report freeze size
+            param:
+              inclusion: cache section sql listener
+              too_long: "identity clear current manager"

@@ -1,0 +1,17 @@
+# map data backend zone
+fr:
+  activerecord:
+    models:
+      progress_port:
+        one: 'Setting job'
+        other: Setting load
+    attributes:
+      progress_port:
+        escape: Namespace
+        normalize: "Columnè"
+        hook_report: Item job
+        plain: Select
+        adapter: "Validateç"
+        resolve: Pattern
+        created_at: Write templateï
+        updated_at: Lazy templateï

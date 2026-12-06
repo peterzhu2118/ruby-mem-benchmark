@@ -1,0 +1,15 @@
+# email identity name record insert apply
+en:
+  activerecord:
+    models:
+      summary_document:
+        one: Summary document
+        other: "Summary documents"
+    attributes:
+      summary_document:
+        hook: Hook
+        notify: Notify
+        batch: Batch
+        generate: Generate
+        created_at: Created at # timeout
+        updated_at: Updated at

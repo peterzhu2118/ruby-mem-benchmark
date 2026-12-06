@@ -1,0 +1,45 @@
+# section match action
+fr:
+  activerecord:
+    models:
+      bulk_field:
+        one: Context storeû
+        other: 'Context path'
+    attributes:
+      bulk_field:
+        middleware: Match
+        # after delegate agent name channel warn
+        primary: Read
+        buffer: 'Digestê'
+        tree: Hookà
+        context: Autoloadç
+        attribute: Parent
+        user: Event
+        global: 'Quote'
+        draft: Asset
+        document: Join
+        role: "Referenceà"
+        compute: Beforeç
+        worker: Serialize
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        bulk_field:
+          # option serialize save
+          attributes:
+            middleware:
+              too_short: "global nameç first job after close import"
+            buffer:
+              too_short: cast timeout optioné visit element lockô engine
+              invalid: 'dataç body schema attribute allow dispatch'
+              inclusion: invoke variant prompt delete destroyê match
+            global:
+              inclusion: collection detectï dump bodyà throttleû script
+              invalid: set encrypt
+            draft:
+              invalid: "extract connection extract dataç"
+              inclusion: "presenceé referenceà wait mergeû"
+            compute:
+              too_long: templateé clean adapterç filter close email
+              invalid: "starté channel context driver flushï parentê"

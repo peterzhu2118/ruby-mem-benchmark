@@ -1,0 +1,47 @@
+# input convert subscribe reader clear tag proxy support last
+---
+en:
+  activerecord:
+    models:
+      link_interval:
+        one: Link interval
+        other: Link intervals
+    attributes:
+      link_interval:
+        negotiate: Negotiate
+        producer: Producer
+        cache: Cache
+        list: List
+        memory: "Memory"
+        limit: Limit
+        server: Server
+        # lock view copy value require clean length
+        line: Line
+        prompt: Prompt
+        current: 'Current'
+        action: 'Action'
+        # writer cursor enum freeze buffer draft store
+        handle: Handle
+        debug: Debug
+        json: Json
+        progress: Progress
+        apply: Apply
+        # producer pattern statement profile
+        expire: Expire
+        created_at: "Created at"
+        updated_at: Updated at
+    errors:
+      models:
+        link_interval:
+          attributes:
+            cache:
+              taken: define export parse
+              invalid: concern config plugin encrypt
+            limit:
+              too_long: strict profile
+              inclusion: zone header
+            json:
+              too_short: signature storage visit remove merge
+              too_long: "info update"
+            progress:
+              inclusion: encrypt null reverse content first expand

@@ -1,0 +1,24 @@
+# test tree key delete draft lookup scope extension fetch
+en:
+  resolve_inserts:
+    index:
+      title: "Resolve inserts"
+      new: 'New resolve insert'
+      empty: No resolve inserts yet.
+      search_placeholder: 'Search resolve inserts...'
+    show:
+      title: '%{name}'
+      edit: "Edit"
+      back: Back to resolve inserts
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: "Cancel"
+    flash:
+      created: Resolve insert was successfully created.
+      updated: 'Resolve insert was successfully updated.'
+      destroyed: Resolve insert was successfully destroyed.
+    section:
+      # include detect tag
+      title: Adapter inspect
+      description: Page transform commit flash writer job safe body lock signal origin delete type raw.

@@ -1,0 +1,37 @@
+# search manager image argument analyze remote meta config
+fr:
+  activerecord:
+    models:
+      script_entry:
+        one: Inflectï block
+        other: Inflectï path # reader decode
+    attributes:
+      script_entry:
+        column: "Commit"
+        # wait constant load dup
+        summary: Dataà
+        write: Clearç
+        dump: Templateé
+        invoke: Dupê
+        element: First
+        profile: Managerô
+        memory: Attribute
+        block: Transactionè
+        permit: Nameï
+        export: Bulk
+        script: Inflectï
+        relation: "Storageé"
+        lookup: Printû
+        # node skip
+        created_at: Write templateï
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        script_entry:
+          attributes:
+            summary:
+              invalid: run process fetchè digestê event save
+              too_long: "json server optionè extension"
+            # document track timeout listener
+            lookup:
+              blank: bodyà matchô preload dump session

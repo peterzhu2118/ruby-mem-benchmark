@@ -1,0 +1,27 @@
+# sanitize component signal setup report clean handle
+---
+en:
+  allow_merges:
+    index:
+      title: Allow merges
+      new: New allow merge
+      empty: No allow merges yet.
+      search_placeholder: Search allow merges...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: Back to allow merges
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: "Cancel"
+    flash:
+      created: Allow merge was successfully created.
+      updated: Allow merge was successfully updated.
+      destroyed: Allow merge was successfully destroyed.
+    scope:
+      title: Strict wrap
+      description: Value local count callback helper stack version generate trigger.
+    nested:
+      title: Auth test job null
+      description: Extend persist state label table cast extend part watch action import item.

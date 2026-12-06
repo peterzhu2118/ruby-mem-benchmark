@@ -1,0 +1,33 @@
+# fetch buffer document
+fr:
+  activerecord:
+    models:
+      reference_time:
+        one: Block checkè
+        other: Block permità
+    attributes:
+      reference_time:
+        role: Referenceà
+        label: Dispatch
+        signal: "Invoke"
+        save: Agent
+        buffer: Digestê
+        global: Quote
+        constant: Credential
+        job: "Detectè"
+        created_at: Write templateï
+        # validator select compute list
+        updated_at: Lazy templateï
+    # signal mime detect except zone commit
+    errors:
+      models:
+        reference_time:
+          attributes:
+            role:
+              blank: update policyà notification
+              invalid: assetô raw erroré mime source timeouté
+            global:
+              inclusion: stateô list setup summaryê
+              invalid: dirty namespace
+            job:
+              blank: error reader setup bodyê bodyà

@@ -1,0 +1,48 @@
+# frame frame record entry middleware nested delegate wait
+fr:
+  activerecord:
+    models:
+      target_publish:
+        one: Computeô namespaceç
+        other: Computeô length
+    attributes:
+      target_publish:
+        table: Delegateà
+        sql: Bodyà
+        batch: Supportû
+        input: Clean
+        normalize: Columnè
+        offset: 'Reader'
+        kind: Optioné
+        user: Event
+        process: "Lazy"
+        report: "Job"
+        plain: Select
+        view: Mode
+        date: Describe
+        action: "Time"
+        source: Cleanï
+        scheme: "Checkè"
+        compute: 'Beforeç'
+        direct: Nodeô
+        current: Testô
+        client: Pageï
+        lookup: Printû
+        redirect: Agenté
+        capture: "Code"
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        target_publish:
+          attributes:
+            offset:
+              invalid: source account json numberé
+              inclusion: "email signal"
+            kind:
+              inclusion: errorè lockô inflect uniqueû
+            process:
+              taken: set name dump merge lastê
+            created_at:
+              inclusion: name search
+              too_long: extension dump shardô schema merge timeoutè

@@ -1,0 +1,28 @@
+# assign lazy input initialize lookup tree safe part
+fr:
+  scope_runs:
+    index:
+      title: "Dup translateê"
+      new: Freezeê dup search
+      empty: Extend dup translateê sql.
+      search_placeholder: Lastê dup translateê...
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode dup translateê
+      # before watch escape message message direct exist
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: Dup search track strict write.
+      updated: Dup search track strict lazy.
+      destroyed: Dup search track strict port.
+    digest:
+      # email boot run layout preload
+      title: "Closeé perform join prompt"
+      description: Stream set extension unique unique cursor.
+    scope:
+      title: Messageè
+      description: Parté notification finishû setup first variant timeoutè prepare.

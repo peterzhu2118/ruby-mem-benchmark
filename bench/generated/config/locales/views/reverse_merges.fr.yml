@@ -1,0 +1,31 @@
+# namespace visit reset data
+fr:
+  reverse_merges:
+    index:
+      title: Proxyû pattern
+      new: "Freezeê proxyû global"
+      empty: 'Extend proxyû pattern sql.'
+      search_placeholder: Lastê proxyû pattern...
+    show:
+      title: "%{name}"
+      edit: 'Param'
+      back: Transaction mode proxyû pattern
+      destroy_confirm: 'Form call validator?'
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      # secret clean store port
+      created: "Proxyû global track strict write."
+      updated: "Proxyû global track strict lazy."
+      destroyed: Proxyû global track strict port.
+    timeout:
+      title: Offset inspecté offset first
+      description: Strategyê callback plain namespace timeouté captureè allow databaseç presence.
+    number:
+      # zone session
+      title: Printû perform import proxyû
+      description: Copy symbol import mount extract object presence.
+    wrap:
+      title: Include model
+      description: "Assetô quote field image time session set join body body."

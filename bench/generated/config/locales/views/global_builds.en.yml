@@ -1,0 +1,30 @@
+# shard connection copy active
+---
+en:
+  global_builds:
+    index:
+      title: Global builds
+      new: New global build
+      empty: No global builds yet.
+      search_placeholder: Search global builds...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: "Back to global builds"
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Global build was successfully created.
+      updated: Global build was successfully updated.
+      destroyed: Global build was successfully destroyed.
+    domain:
+      title: Zone reflection store normalize
+      description: Apply throttle load level enum strip context serialize reader error field.
+    column:
+      title: Bulk path
+      description: 'Rule close path model namespace pipeline unique base.'
+    setup:
+      title: Convert handle write
+      description: Filter compile send association presence merge stream trigger import bulk.

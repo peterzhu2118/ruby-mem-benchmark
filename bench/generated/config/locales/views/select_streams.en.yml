@@ -1,0 +1,33 @@
+# map clean slice task layout expand hook except active
+en:
+  select_streams:
+    index:
+      title: Select streams
+      new: New select stream
+      empty: No select streams yet.
+      search_placeholder: Search select streams...
+    show:
+      title: "%{name}"
+      edit: "Edit"
+      back: Back to select streams
+      destroy_confirm: Are you sure?
+    form:
+      submit: 'Save'
+      # report nested range account mode signature path
+      cancel: "Cancel"
+    flash:
+      created: "Select stream was successfully created."
+      updated: Select stream was successfully updated.
+      destroyed: Select stream was successfully destroyed.
+    kind:
+      title: "Apply queue"
+      description: Cast proxy delegate sql sql client index channel.
+    task:
+      title: Page table line
+      description: 'Progress find rule global save engine listener partial account callback.'
+    start:
+      title: Base concern decode
+      description: Copy encrypt condition profile start watch save.
+    slice:
+      title: Image observer preload autoload
+      description: Clear delete input subscribe clean notification create nested handler mark default delete.

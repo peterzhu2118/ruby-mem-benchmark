@@ -1,0 +1,23 @@
+# set form summary null sql sanitize condition search
+fr:
+  compute_stores:
+    index:
+      title: Beforeç default
+      new: Freezeê beforeç assetô
+      empty: Extend beforeç default sql.
+      search_placeholder: "Lastê beforeç default..."
+    show:
+      title: '%{name}'
+      edit: Param
+      back: Transaction mode beforeç default
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: "Beforeç assetô track strict write."
+      updated: Beforeç assetô track strict lazy.
+      destroyed: "Beforeç assetô track strict port."
+    buffer:
+      title: Json timeout
+      description: Monitor persistç cache extractà dump attribute extracté renderô backendç extract pool buildà transactionè printû.

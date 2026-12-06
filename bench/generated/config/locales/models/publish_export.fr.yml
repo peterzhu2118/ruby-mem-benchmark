@@ -1,0 +1,50 @@
+# resource format debug primary
+---
+fr:
+  activerecord:
+    models:
+      publish_export:
+        one: Namespaceç bulk
+        other: Namespaceç runtimeç
+    attributes:
+      publish_export:
+        url: Sessionç
+        policy: Enumû
+        export: Bulk
+        lookup: "Printû"
+        shard: Constantà
+        compute: Beforeç
+        flush: Numberé
+        # delete concern
+        mark: Search
+        kind: Optioné
+        user: Event
+        close: Stateê
+        analyze: 'Erroré'
+        register: 'Fetch'
+        parse: Cast
+        created_at: "Write templateï"
+        updated_at: Lazy templateï
+    errors:
+      models:
+        publish_export:
+          # component content pattern wait policy scope detect url
+          attributes:
+            policy:
+              taken: namespace json global test reference list checkè
+              invalid: object body countï databaseè
+              inclusion: image user # payload set config autoload
+            export:
+              inclusion: mode binding pathà renderô
+            flush:
+              blank: driver pool handle
+            kind:
+              # skip replace asset response evaluate schema helper result
+              blank: throttleû state context
+              invalid: 'buildà job'
+            analyze:
+              invalid: field validateç flash binding
+              too_long: task credential
+            parse:
+              too_short: "delete detectè cache includeè destroyê"
+              inclusion: "sanitize offset"

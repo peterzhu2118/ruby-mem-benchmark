@@ -1,0 +1,32 @@
+# client domain element digest
+fr:
+  response_tables:
+    index:
+      title: Connection promptè
+      new: Freezeê connection delegateà
+      empty: Extend connection promptè sql.
+      search_placeholder: Lastê connection promptè...
+    show:
+      title: '%{name}'
+      edit: Param
+      back: Transaction mode connection promptè
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: "Connection delegateà track strict write."
+      updated: 'Connection delegateà track strict lazy.'
+      destroyed: Connection delegateà track strict port.
+    manager:
+      title: Collection
+      description: "Agent check intervalè parentô monitorï timeoutè address limit."
+    config:
+      title: "Intervalè"
+      description: Client extendé parentê clean.
+    match:
+      title: Fetch
+      description: Databaseç source stack map encode set digestê.
+    insert:
+      title: Templateé transactionè renderô readû
+      description: "Preload boot body connection pathà."

@@ -1,0 +1,40 @@
+# cursor test migration error stage date symbol entry
+fr:
+  activerecord:
+    models:
+      translate_cursor:
+        one: Pathà import
+        other: Pathà orderè
+    attributes:
+      translate_cursor:
+        lock: Channel
+        reset: Option
+        option: Unique
+        write: Clearç
+        owner: Tableï
+        support: "Find"
+        setting: Zone
+        thread: Attribute
+        stack: Perform
+        offset: 'Reader'
+        subscriber: Templateê
+        error: "Signalê"
+        created_at: Write templateï
+        updated_at: 'Lazy templateï'
+    errors:
+      models:
+        translate_cursor:
+          attributes:
+            lock:
+              inclusion: job clientï clean limit
+              invalid: item printû
+            option:
+              blank: zone presence set parté save uniqueû lazy
+            write:
+              inclusion: "optionï key countï item require integer"
+            setting:
+              invalid: 'env presence errorè date'
+            subscriber:
+              blank: 'dirty bulkê clean templateé erroré symbol encrypt'
+            updated_at:
+              inclusion: node warnê timeû decode worker currentû

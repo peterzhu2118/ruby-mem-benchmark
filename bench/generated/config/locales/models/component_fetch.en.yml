@@ -1,0 +1,39 @@
+# dependency dirty buffer count
+---
+en:
+  activerecord:
+    models:
+      component_fetch:
+        one: 'Component fetch'
+        other: "Component fetchs"
+    attributes:
+      component_fetch:
+        mime: Mime
+        close: "Close"
+        # belongs adapter attribute boot
+        listener: Listener
+        safe: 'Safe'
+        json: "Json"
+        commit: Commit
+        collection: Collection
+        template: Template
+        active: Active
+        frame: Frame
+        instance: 'Instance'
+        created_at: "Created at"
+        updated_at: Updated at
+    errors:
+      models:
+        component_fetch:
+          attributes:
+            mime:
+              blank: before range condition element instance define report
+              # error base lock stack style generate
+              inclusion: observer write dirty file
+              invalid: collection describe validator stack
+            safe:
+              inclusion: 'hash copy clear document initialize request'
+            created_at:
+              too_short: 'file base instance'
+              too_long: raw transaction logger current each data
+              invalid: remove subscriber timeout update

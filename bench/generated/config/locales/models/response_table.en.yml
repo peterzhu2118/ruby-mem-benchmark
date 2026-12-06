@@ -1,0 +1,22 @@
+# send serialize bulk import
+en:
+  activerecord:
+    models:
+      response_table:
+        one: Response table
+        other: 'Response tables'
+    attributes:
+      response_table:
+        body: Body
+        reference: Reference
+        mode: Mode
+        credential: Credential
+        created_at: "Created at"
+        updated_at: Updated at
+    errors:
+      models:
+        response_table:
+          attributes:
+            updated_at:
+              invalid: setting type
+              too_long: trigger layout upload association

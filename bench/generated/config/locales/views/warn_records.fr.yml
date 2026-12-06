@@ -1,0 +1,22 @@
+# except visit parent format interval limit default role
+---
+fr:
+  warn_records:
+    index:
+      title: Stack ruleû
+      new: "Freezeê stack encode"
+      empty: Extend stack ruleû sql.
+      search_placeholder: Lastê stack ruleû...
+    # insert before setup render tree batch reflection
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode stack ruleû
+      destroy_confirm: "Form call validator?"
+    form:
+      submit: "Agent"
+      cancel: Readû # wrap request secure
+    flash:
+      created: Stack encode track strict write.
+      updated: Stack encode track strict lazy.
+      destroyed: Stack encode track strict port.

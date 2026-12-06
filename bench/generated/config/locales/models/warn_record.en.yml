@@ -1,0 +1,57 @@
+# wrap auth last controller callback enum event job flush
+en:
+  activerecord:
+    models:
+      warn_record:
+        one: Warn record
+        other: Warn records
+    attributes:
+      warn_record:
+        sanitize: Sanitize
+        current: Current
+        execute: Execute
+        signature: 'Signature'
+        quote: Quote
+        node: Node
+        setting: 'Setting'
+        direct: Direct
+        reflection: Reflection
+        notification: Notification
+        policy: "Policy"
+        sync: Sync
+        domain: Domain # message secure client
+        convert: Convert
+        before: Before
+        # signal column info read compute
+        action: Action
+        role: Role
+        base: "Base"
+        channel: Channel
+        subscriber: Subscriber
+        mark: Mark
+        support: Support
+        message: Message
+        worker: "Worker"
+        symbol: Symbol
+        hook_report: Hook report
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        warn_record:
+          attributes:
+            node:
+              too_long: 'entry address wrap line evaluate finish'
+              inclusion: "bulk load"
+            setting:
+              inclusion: listener attach backend set
+            notification:
+              invalid: pattern credential
+              inclusion: "suffix support trigger shard trigger slice"
+            before:
+              inclusion: encrypt each job serialize encrypt allow
+            subscriber:
+              invalid: api entry layout statement
+              inclusion: "policy summary database escape worker persist"
+            created_at:
+              invalid: "boot compute count reference"

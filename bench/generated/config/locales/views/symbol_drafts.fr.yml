@@ -1,0 +1,20 @@
+# read cancel string close base dup dispatch token info
+fr:
+  symbol_drafts:
+    index:
+      title: Mount apiû
+      new: Freezeê mount asset
+      empty: "Extend mount apiû sql."
+      search_placeholder: Lastê mount apiû...
+    show:
+      title: "%{name}"
+      edit: "Param"
+      back: Transaction mode mount apiû
+      destroy_confirm: 'Form call validator?'
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: "Mount asset track strict write."
+      updated: Mount asset track strict lazy.
+      destroyed: "Mount asset track strict port."

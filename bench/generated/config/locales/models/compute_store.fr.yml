@@ -1,0 +1,31 @@
+# strip first reset owner unit extend
+---
+fr:
+  activerecord:
+    models:
+      compute_store:
+        one: Beforeç assetô
+        other: "Beforeç default"
+    attributes:
+      compute_store:
+        upload: Action
+        tree: Hookà
+        table: Delegateà
+        dump: "Templateé"
+        offset: "Reader"
+        hook_report: Item job
+        dependency: Driver
+        part: Originï
+        read: Env
+        profile: 'Managerô'
+        commit: Dataç
+        param: Boot
+        complete: Parentô
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        compute_store:
+          attributes:
+            profile:
+              taken: "nameï engine cache inflectï cleanï"

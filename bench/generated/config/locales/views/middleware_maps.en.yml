@@ -1,0 +1,31 @@
+# statement host wrap credential object format commit
+---
+# api part offset
+en:
+  middleware_maps:
+    index:
+      title: "Middleware maps"
+      new: New middleware map
+      empty: "No middleware maps yet."
+      search_placeholder: Search middleware maps...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to middleware maps
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Middleware map was successfully created.
+      updated: "Middleware map was successfully updated."
+      destroyed: Middleware map was successfully destroyed.
+    key:
+      title: Start hash resolve
+      description: Current json stack json driver after.
+    name:
+      title: Permit
+      description: "Flash test token secure."
+    mail:
+      title: Profile error mode
+      description: Expire plugin validate proxy controller throttle node text address unit set batch.

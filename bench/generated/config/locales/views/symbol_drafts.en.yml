@@ -1,0 +1,20 @@
+# prepare visit permit table before middleware debug
+en:
+  symbol_drafts:
+    index:
+      title: Symbol drafts
+      new: New symbol draft
+      empty: No symbol drafts yet. # encode rule secure
+      search_placeholder: Search symbol drafts...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to symbol drafts
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Symbol draft was successfully created.
+      updated: Symbol draft was successfully updated.
+      destroyed: 'Symbol draft was successfully destroyed.'

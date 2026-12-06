@@ -1,0 +1,4 @@
+RESULT mode=app ruby=1.9.3 rss_kb=119028 hwm_kb=119028 rss_anon_kb=114172 rss_file_kb=4856 stack_kb=36 rss_nostack_kb=118992 pss_kb=116376 private_dirty_kb=114172 boot_ms=942 loaded_features=2213 routes=511 initializers=98 app_constants=289 tables=90 locale_files=331 i18n_leaves=10480 middlewares=26 heap_live_slots=331437 heap_pages=1564 gc_count=144 slots_total=639445 slots_free=305962
+OBJECTS TOTAL=639445 FREE=305853 T_OBJECT=5594 T_CLASS=8259 T_MODULE=1490 T_FLOAT=11 T_STRING=156429 T_REGEXP=1381 T_ARRAY=56640 T_HASH=7972 T_STRUCT=12 T_BIGNUM=3 T_FILE=6 T_DATA=53130 T_MATCH=53 T_COMPLEX=1 T_RATIONAL=1 T_NODE=40396 T_ICLASS=2214
+MODULES modules=4721 instance_methods=35637
+SIZES_MB T_OBJECT=0.2 T_CLASS=4.9 T_MODULE=1.4 T_STRING=2.5 T_REGEXP=0.9 T_ARRAY=1.4 T_HASH=2.1 T_FILE=0.0 T_DATA=58.4 T_MATCH=0.0 TOTAL=71.8

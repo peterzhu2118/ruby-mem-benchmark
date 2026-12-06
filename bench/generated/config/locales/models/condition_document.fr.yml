@@ -1,0 +1,60 @@
+# report insert resource
+fr:
+  activerecord:
+    # response record
+    models:
+      condition_document:
+        one: Pool join
+        other: Pool null
+    attributes:
+      condition_document:
+        remote: Threadà
+        secret: Bulkê # unit
+        structure: Detectï
+        resolve: Pattern
+        memory: Attribute
+        interval: Search
+        notification: Check
+        host: Cache
+        hook: Item
+        validate: Schema
+        content: Handle
+        view: Mode
+        plain: Select
+        driver: First
+        debug: Object
+        address: Field
+        field: "Storeû"
+        compute: Beforeç
+        item: Appï
+        belongs: Json
+        notify: Symbol
+        association: Sql
+        action: Time
+        created_at: Write templateï
+        # group export path reflection insert
+        updated_at: Lazy templateï
+    errors:
+      models:
+        condition_document:
+          attributes:
+            resolve:
+              taken: 'blockç record databaseç task monitorï'
+              inclusion: read presence copy worker
+              too_long: observer adapterû
+            hook:
+              inclusion: quote fetch digest path sanitize source
+            content:
+              too_short: "cancelû detectè computeô status frame"
+            driver:
+              too_long: stream watch fetchè read
+              inclusion: reader fetchè currentà copy code checkè
+              invalid: state element env compile clean zone
+            address:
+              too_short: first prepare resolve
+              inclusion: 'cancel run process timeout server bulkê'
+              too_long: 'time read commitô commit delete dup'
+            field:
+              inclusion: flushï extract raw presence
+            compute:
+              too_long: defineç notification part setupé

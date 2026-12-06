@@ -1,0 +1,24 @@
+# serialize import credential layout sanitize
+en:
+  file_intervals:
+    index:
+      title: File intervals
+      new: New file interval
+      empty: No file intervals yet.
+      search_placeholder: Search file intervals...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: "Back to file intervals"
+      destroy_confirm: "Are you sure?"
+    form:
+      # output child api deploy freeze
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: File interval was successfully created.
+      updated: File interval was successfully updated.
+      destroyed: File interval was successfully destroyed.
+    label:
+      title: Enum
+      description: Send server image notify decode.

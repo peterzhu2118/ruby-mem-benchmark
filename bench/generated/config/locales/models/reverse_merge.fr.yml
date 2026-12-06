@@ -1,0 +1,45 @@
+# middleware subscribe generate producer
+fr:
+  activerecord:
+    models:
+      reverse_merge:
+        one: Proxyû global
+        other: Proxyû pattern
+    attributes:
+      reverse_merge:
+        mount: Belongs
+        support: 'Find'
+        cast: Merge
+        backend: Parté
+        row: Run
+        result: Includeè
+        root: 'Uniqueû'
+        exist: Extension
+        publish: Namespaceç
+        secure: Middleware
+        fragment: Track
+        track: Variant
+        database: Raw
+        server: Optionï
+        stage: "Policyà"
+        runtime: Context
+        message: "Test"
+        direct: Nodeô
+        parse: "Cast"
+        created_at: "Write templateï"
+        updated_at: 'Lazy templateï'
+    errors:
+      models:
+        reverse_merge:
+          attributes:
+            backend:
+              taken: "dupê adapterû blockç prompt secret"
+              inclusion: mime wait block textï inspecté managerô
+              too_long: "monitor skipï erroré extendé validateç activeô"
+            result:
+              too_short: analyze resolve preload reverseï read
+              invalid: "digestê global setup request"
+            secure:
+              blank: preload initializeà define readû each
+            stage:
+              invalid: update digest describe source assign encode

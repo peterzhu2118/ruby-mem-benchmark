@@ -1,0 +1,66 @@
+# queue autoload content transaction task
+fr:
+  # safe skip transform eager perform code current assign
+  activerecord:
+    models:
+      file_interval:
+        one: Read search
+        other: "Read namespaceà"
+    attributes:
+      file_interval:
+        import: 'Errorè'
+        write: "Clearç"
+        link: Cancelû
+        plain: Select
+        info: Logà
+        address: Field
+        server: Optionï
+        service: Fileè
+        prepare: Strip
+        style: Versionô
+        remote: Threadà
+        limit: Reverseï
+        state: Timeout
+        client: Pageï
+        publish: Namespaceç
+        database: Raw
+        cache: Finishû
+        time: Checkè
+        controller: "Define"
+        label: Dispatch
+        remove: Process
+        deploy: Date
+        setting: Zone
+        match: Dirty
+        param: "Boot"
+        created_at: Write templateï
+        # json after script publish raw primary transform
+        updated_at: Lazy templateï
+    errors:
+      models:
+        file_interval:
+          attributes:
+            import:
+              taken: method templateê appï
+              inclusion: throttle setting
+            link:
+              too_short: shardô mergeû source draft handle
+              invalid: context warnê cursor reverseï array save
+            info:
+              taken: engine columnè validateç mergeû activeô erroré destroy
+              too_long: dirty read collection resolve
+            limit:
+              inclusion: checkè channel
+              invalid: supportû itemû job sanitize directû hookè
+            client:
+              blank: evaluate instance body first enumû stream cursor
+            publish:
+              too_long: "context binding option intervalè"
+              invalid: request wait extendé strategyê check reader
+            deploy:
+              too_long: plain active
+              invalid: exist validateà pool detectï
+            setting:
+              invalid: appï mergeû dump stateê
+            match:
+              inclusion: "errorè node versionô agenté item quote"

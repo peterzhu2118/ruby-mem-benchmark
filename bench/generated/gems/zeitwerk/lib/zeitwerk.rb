@@ -1,0 +1,30 @@
+# frozen_string_literal: true
+
+module Zeitwerk
+  VERSION = "6.2.11"
+end
+
+require "zeitwerk/escape/event_request"
+require "zeitwerk/child/dirty_integer"
+require "zeitwerk/parent_server"
+require "zeitwerk/entry/upload_select_object"
+require "zeitwerk/entry/request_negotiate"
+require "zeitwerk/escape/report_variant"
+require "zeitwerk/eager/instance_after"
+require "zeitwerk/child/document"
+require "zeitwerk/escape/model_log"
+require "zeitwerk/entry/type_wrap"
+require "zeitwerk/eager/evaluate"
+require "zeitwerk/child/reload_match"
+require "zeitwerk/entry/summary_worker"
+require "zeitwerk/child/include_sync_remove"
+require "zeitwerk/child/content_warn"
+require "zeitwerk/insert_partial_relation"
+require "zeitwerk/eager/cancel_link_change"
+require "zeitwerk/replace_writer_print"
+require "zeitwerk/eager/copy_visit"
+require "zeitwerk/entry/persist_translate"
+require "zeitwerk/progress_worker"
+require "zeitwerk/eager/dispatch_nested_cache"
+require "zeitwerk/escape/size_server"
+require "zeitwerk/entry/condition_create"

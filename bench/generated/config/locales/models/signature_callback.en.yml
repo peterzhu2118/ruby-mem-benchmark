@@ -1,0 +1,64 @@
+# expire lazy enum signature select helper link policy
+en:
+  activerecord:
+    models:
+      signature_callback:
+        one: Signature callback
+        other: Signature callbacks
+    attributes:
+      signature_callback:
+        signature: Signature
+        structure: 'Structure'
+        fragment: Fragment
+        reader: Reader
+        progress: Progress
+        thread: Thread
+        callback: Callback
+        global: "Global"
+        # template template table safe select server default label
+        line: Line
+        local: 'Local'
+        policy: Policy
+        content: Content
+        blob: Blob
+        number: Number
+        symbol: Symbol
+        # app state collection stream
+        group: "Group"
+        transform: Transform
+        partial: Partial
+        boot: Boot
+        copy: Copy
+        before: Before
+        integer: "Integer"
+        object: Object
+        label: "Label"
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        signature_callback:
+          attributes:
+            structure:
+              inclusion: range unit group parent helper block
+              invalid: "relation mode"
+            fragment:
+              inclusion: connection controller update map load form
+              invalid: task find
+            progress:
+              taken: 'dup payload search create agent'
+            line:
+              blank: quote level pattern execute credential
+            # date app
+            boot:
+              blank: "link inspect root log dependency"
+              invalid: "filter task"
+              inclusion: "lazy notification"
+            copy:
+              too_long: list delegate
+              inclusion: "symbol find"
+            label:
+              blank: address info complete label primary
+            created_at:
+              invalid: "buffer evaluate reload date writer format"
+              inclusion: token plugin query concern

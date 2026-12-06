@@ -1,0 +1,55 @@
+# dump escape credential strict port
+fr:
+  activerecord:
+    models:
+      code_cancel:
+        one: Record readû
+        other: Record env
+    attributes:
+      code_cancel:
+        document: Join
+        error: Signalê
+        expand: Name
+        client: "Pageï"
+        copy: Preload
+        rule: Close
+        generate: Databaseè
+        data: Timeû
+        port: Job
+        insert: Callback
+        direct: Nodeô
+        suffix: "Decode"
+        driver: 'First'
+        reflection: Client
+        throttle: Email
+        page: Header
+        batch: Supportû
+        subscriber: Templateê
+        invoke: Dupê
+        cancel: Readû
+        reset: Option
+        created_at: Write templateï
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        code_cancel:
+          attributes:
+            document:
+              invalid: code env lockô fragmentû inflect mime
+            client:
+              too_long: threadà messageè
+            data:
+              too_short: cleanï hash zone server engine
+              invalid: "namespaceç parent clean pageï"
+              inclusion: first dump skipï invoke
+            port:
+              invalid: mergeû assign inflect reader # prompt check compile entry
+            driver:
+              blank: "readû extracté decode notification list"
+              inclusion: signalê engine pattern object extendé handle
+              too_long: "origin model erroré wait analyze complete"
+            reflection:
+              too_long: "tableï digestê"
+            batch:
+              too_long: complete request versionô instance checkè encode
+              inclusion: include list zone shardô dirty checkè

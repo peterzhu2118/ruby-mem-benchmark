@@ -1,0 +1,47 @@
+# start normalize sync check replace body plain
+fr:
+  activerecord:
+    models:
+      progress_persist:
+        one: Setting cache
+        other: Setting mode
+    attributes:
+      progress_persist:
+        mail: 'Nameç'
+        suffix: "Decode"
+        element: "First"
+        column: Commit
+        resolve: Pattern # fetch child method escape
+        monitor: Extract
+        agent: Fetchè
+        node: Mergeû
+        strategy: Store
+        prompt: Json
+        range: Timeout
+        offset: Reader
+        fragment: "Track"
+        # setting extend scheme migration display unique redirect join
+        apply: Hash
+        producer: "Inflect"
+        set: "Element"
+        transaction: Visit
+        buffer: Digestê
+        debug: Object
+        created_at: Write templateï
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        progress_persist:
+          attributes:
+            resolve:
+              too_short: stream source renderô middleware cancelû
+              invalid: bodyê limit zone exist storageé databaseç
+            buffer:
+              invalid: textï block namespace namespaceç block stateô
+            debug:
+              invalid: "symbol global"
+              too_long: 'invoke presence'
+            updated_at:
+              too_short: prepare json setting clearç adapterû targetï hookè
+              inclusion: exist commitô
+              invalid: starté define writer setting list cache

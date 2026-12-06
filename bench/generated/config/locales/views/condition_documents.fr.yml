@@ -1,0 +1,20 @@
+# engine link safe expire copy association attribute perform
+fr:
+  condition_documents:
+    index:
+      title: Pool null
+      new: Freezeê pool join
+      empty: Extend pool null sql.
+      search_placeholder: Lastê pool null...
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode pool null
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: Pool join track strict write.
+      updated: Pool join track strict lazy.
+      destroyed: "Pool join track strict port."

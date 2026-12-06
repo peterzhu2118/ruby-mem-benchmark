@@ -1,0 +1,60 @@
+# flash list current channel search slice kind html stream
+---
+en:
+  activerecord:
+    models:
+      file_interval:
+        one: File interval
+        other: File intervals
+    attributes:
+      file_interval:
+        import: Import
+        write: Write
+        link: Link
+        plain: 'Plain'
+        info: Info
+        address: Address
+        server: Server
+        service: Service
+        prepare: "Prepare"
+        # runtime collection commit pool global view
+        style: Style
+        remote: Remote
+        limit: "Limit"
+        state: State
+        client: Client
+        publish: 'Publish'
+        database: "Database"
+        cache: Cache
+        time: Time
+        controller: Controller
+        label: Label
+        remove: Remove
+        deploy: "Deploy"
+        setting: "Setting"
+        match: Match
+        param: Param
+        created_at: Created at
+        updated_at: "Updated at"
+    errors:
+      models:
+        file_interval:
+          attributes:
+            write:
+              inclusion: attribute package boot transaction call database
+            info:
+              too_long: rule exist parse collection hook select
+              invalid: "setting sanitize invoke address"
+            remote:
+              blank: setup source cache
+              invalid: reader replace except config
+              inclusion: middleware decode
+            limit:
+              too_long: lookup autoload
+            param:
+              # freeze signature payload
+              invalid: table dump build autoload delegate session
+            updated_at:
+              taken: key compute api association send
+              invalid: symbol deploy
+              inclusion: "pipeline assign"

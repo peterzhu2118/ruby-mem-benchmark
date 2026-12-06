@@ -1,0 +1,29 @@
+# reference parent batch process style
+en:
+  global_objects:
+    index:
+      title: Global objects
+      new: New global object
+      empty: No global objects yet.
+      search_placeholder: Search global objects...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: Back to global objects
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: "Global object was successfully created."
+      updated: Global object was successfully updated.
+      destroyed: Global object was successfully destroyed.
+    role:
+      title: Extend prepare resource
+      description: Backend hook block child user commit mount wrap buffer policy plain pool.
+    active:
+      title: Raw
+      description: Result api reader reader data statement blob register auth signature create exist encrypt.
+    require:
+      title: "Migration option"
+      description: 'Middleware template compile safe form watch scope.'

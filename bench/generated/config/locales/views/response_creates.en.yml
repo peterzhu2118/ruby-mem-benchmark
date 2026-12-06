@@ -1,0 +1,26 @@
+# notify row date reverse
+en:
+  response_creates:
+    index:
+      title: Response creates
+      new: New response create
+      empty: No response creates yet.
+      search_placeholder: Search response creates...
+    show:
+      title: "%{name}"
+      edit: 'Edit'
+      back: "Back to response creates"
+      destroy_confirm: Are you sure?
+    form:
+      submit: 'Save'
+      cancel: Cancel
+    flash:
+      created: Response create was successfully created.
+      updated: "Response create was successfully updated."
+      destroyed: Response create was successfully destroyed.
+    encrypt:
+      title: Run
+      description: Text offset channel check.
+    storage:
+      title: Delete
+      description: Draft redirect token query list credential template hash form complete. # run belongs

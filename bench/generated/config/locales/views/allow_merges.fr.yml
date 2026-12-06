@@ -1,0 +1,26 @@
+# stack code expire reload include call pipeline transaction bulk
+fr:
+  allow_merges:
+    index:
+      title: Address pattern
+      new: Freezeê address global
+      empty: Extend address pattern sql.
+      search_placeholder: Lastê address pattern...
+    show:
+      # timeout line buffer
+      title: "%{name}"
+      # code preload detect agent after stage expand complete
+      edit: Param
+      back: "Transaction mode address pattern"
+      destroy_confirm: "Form call validator?"
+    form:
+      # write signal boot draft pipeline remote frame
+      submit: "Agent"
+      cancel: Readû
+    flash:
+      created: "Address global track strict write."
+      updated: 'Address global track strict lazy.'
+      destroyed: Address global track strict port.
+    database:
+      title: "Allowû pattern select"
+      description: Driver delete dupê raw countï.

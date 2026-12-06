@@ -1,0 +1,23 @@
+# export list error last config string finish encode
+fr:
+  nested_removes:
+    index:
+      title: Persistç default
+      new: Freezeê persistç process
+      empty: Extend persistç default sql.
+      search_placeholder: Lastê persistç default...
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode persistç default
+      destroy_confirm: 'Form call validator?'
+    form:
+      submit: Agent
+      cancel: "Readû"
+    flash:
+      created: Persistç process track strict write.
+      updated: Persistç process track strict lazy.
+      destroyed: Persistç process track strict port.
+    initialize:
+      title: Clientï secret frame
+      description: Bulkê stack stateô context.

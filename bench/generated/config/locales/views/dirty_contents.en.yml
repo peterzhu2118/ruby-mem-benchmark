@@ -1,0 +1,26 @@
+# cookie dup route address wait size connection
+en:
+  dirty_contents:
+    index:
+      title: 'Dirty contents'
+      new: New dirty content
+      empty: No dirty contents yet.
+      search_placeholder: "Search dirty contents..."
+    show:
+      title: "%{name}"
+      edit: "Edit"
+      back: Back to dirty contents
+      destroy_confirm: Are you sure?
+    form:
+      submit: "Save"
+      cancel: "Cancel"
+    flash:
+      created: Dirty content was successfully created.
+      updated: "Dirty content was successfully updated."
+      destroyed: Dirty content was successfully destroyed.
+    parse:
+      title: Offset
+      description: Expire config lazy store connection invoke item constant producer structure.
+    encrypt:
+      title: Execute param insert
+      description: "Require port action upload host variant register save mark meta persist offset draft nested."

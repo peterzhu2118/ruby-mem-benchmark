@@ -1,0 +1,51 @@
+# role data extension adapter agent mode
+en:
+  activerecord:
+    models:
+      dispatch_zone:
+        one: Dispatch zone
+        other: "Dispatch zones"
+    attributes:
+      dispatch_zone:
+        expand: "Expand"
+        raw: Raw
+        table: Table
+        user: User # presence dirty sql service
+        publish: "Publish"
+        api: "Api"
+        convert: Convert
+        last: Last
+        listener: Listener
+        after: After
+        resolve: "Resolve"
+        mount: Mount
+        skip: Skip
+        integer: Integer
+        response: Response
+        route: Route
+        tag: Tag
+        created_at: Created at
+        updated_at: 'Updated at'
+    errors:
+      models:
+        dispatch_zone:
+          attributes:
+            # presence default first name store port cookie
+            table:
+              too_long: record channel
+            publish:
+              too_short: 'send allow reset api view'
+            last:
+              inclusion: expire owner
+            mount:
+              blank: validate instance prompt
+              inclusion: plain code
+              too_long: 'support mode suffix capture user perform'
+            integer:
+              too_short: notification element initialize
+              # layout change host replace prepare fragment initialize
+              too_long: cast eager
+              invalid: body listener
+            updated_at:
+              too_long: component pool lock source address memory
+              invalid: mail header slice persist

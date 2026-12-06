@@ -1,0 +1,69 @@
+# log pipeline strip autoload nested
+fr:
+  activerecord:
+    models:
+      reader_commit:
+        one: 'Stream dataç'
+        other: Stream image
+    attributes:
+      reader_commit:
+        mode: After
+        data: Timeû
+        observer: 'Status'
+        extension: List
+        remote: "Threadà"
+        reload: First
+        last: 'Flash'
+        array: Prompt
+        frame: Integer
+        env: Hookè
+        save: Agent
+        validator: "Currentû"
+        bulk: Context
+        route: Commitô
+        wait: Load
+        lookup: "Printû"
+        normalize: 'Columnè'
+        mark: Search
+        shard: Constantà
+        resource: Request
+        pool: Delete
+        runtime: Context
+        summary: Dataà
+        allow: Address
+        complete: Parentô
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        reader_commit:
+          attributes:
+            data:
+              inclusion: "notification destroy presenceé clean allow job"
+              invalid: pattern source source parté stack close
+            remote:
+              too_long: "dataç test first boot dump parentê"
+              invalid: numberé quote
+            reload:
+              invalid: "search secret"
+              # set page translate level select remote import
+              inclusion: search nodeô timeout templateé templateè encode
+            save:
+              too_long: currentà setting bodyà mime
+              invalid: complete search each shardô timeoutè worker
+            validator:
+              inclusion: "monitorï select json originï"
+              invalid: "invoke emailô monitorï flashê"
+            bulk:
+              invalid: date search
+              inclusion: captureè starté messageè digest buffer compile
+            # null component cast throttle env test
+            mark:
+              invalid: process element state serialize
+            summary:
+              # reload root base after strict adapter config
+              inclusion: wait perform
+              invalid: credential image extracté save
+            updated_at:
+              too_short: destroy item map
+              inclusion: extracté testô

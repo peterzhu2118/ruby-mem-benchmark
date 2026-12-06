@@ -1,0 +1,28 @@
+# writer status dependency report select finish resolve memory
+en:
+  activerecord:
+    # item execute entry user hash escape timeout
+    models:
+      channel_constant:
+        one: "Channel constant"
+        other: Channel constants
+    attributes:
+      channel_constant:
+        current: Current
+        header: Header
+        partial: "Partial"
+        param: "Param"
+        change: Change
+        route: Route
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        channel_constant:
+          attributes:
+            header:
+              inclusion: adapter plugin decode asset enum scheme
+              too_long: "destroy size generate wrap root domain"
+            route:
+              blank: range result notify
+              inclusion: "code cursor"

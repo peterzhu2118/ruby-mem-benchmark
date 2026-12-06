@@ -1,0 +1,27 @@
+# notification flash writer cursor negotiate validator mark call
+---
+en:
+  clean_results:
+    index:
+      title: Clean results
+      new: New clean result
+      empty: No clean results yet.
+      search_placeholder: Search clean results...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: "Back to clean results"
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: "Save"
+      cancel: Cancel
+    flash:
+      created: Clean result was successfully created.
+      updated: Clean result was successfully updated.
+      destroyed: Clean result was successfully destroyed.
+    image:
+      title: "Unit strip"
+      description: Key asset listener config save frame listener monitor account statement warn fetch direct resolve.
+    frame:
+      title: Namespace
+      description: Commit hook dup scope suffix.

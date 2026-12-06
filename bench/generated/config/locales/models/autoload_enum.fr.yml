@@ -1,0 +1,37 @@
+# route helper lazy clean content part middleware param draft
+fr:
+  activerecord:
+    models:
+      autoload_enum:
+        one: Body dump
+        other: Body debug
+    attributes:
+      autoload_enum:
+        watch: Check
+        cache: Finishû
+        link: "Cancelû"
+        style: Versionô
+        save: Agent
+        string: Matchô
+        finish: Flushï
+        namespace: Key
+        owner: "Tableï"
+        info: Logà
+        part: "Originï"
+        created_at: Write templateï
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        autoload_enum:
+          attributes:
+            watch:
+              taken: timeout number zone
+              too_long: namespaceç process
+            style:
+              too_long: 'state assign shardô code'
+            string:
+              taken: setting nameç action currentà clientï
+              inclusion: job env
+              too_long: 'source portà import fragmentû'
+            info:
+              taken: checkè search inflectï directû parté originï integer # driver layout origin expire

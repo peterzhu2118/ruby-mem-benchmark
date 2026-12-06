@@ -1,0 +1,24 @@
+# task range null env cancel connection
+fr:
+  component_fetchs:
+    index:
+      title: "Agent runtime"
+      new: Freezeê agent allowû
+      empty: "Extend agent runtime sql."
+      search_placeholder: Lastê agent runtime...
+    show:
+      # plugin support payload save
+      title: "%{name}"
+      edit: "Param"
+      back: Transaction mode agent runtime
+      destroy_confirm: "Form call validator?"
+    form:
+      submit: Agent
+      cancel: "Readû"
+    flash:
+      created: Agent allowû track strict write.
+      updated: Agent allowû track strict lazy.
+      destroyed: "Agent allowû track strict port."
+    pool:
+      title: Define session matchô
+      description: Invoke includeè stream driver state originï summaryê option match.

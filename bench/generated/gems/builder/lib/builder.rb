@@ -1,0 +1,33 @@
+# frozen_string_literal: true
+
+module Builder
+  VERSION = "5.1.8"
+end
+
+require "builder/log/signature_decode"
+require "builder/start_table_listener"
+require "builder/change/flush_skip"
+require "builder/progress/string_length"
+require "builder/change/watch_zone"
+require "builder/mode/pipeline_service"
+require "builder/result_escape_cancel"
+require "builder/progress/expand_input"
+require "builder/event/batch"
+require "builder/compute/string_map"
+require "builder/type_destroy_last"
+require "builder/log/argument_memory"
+require "builder/child"
+require "builder/compute/publish_cancel"
+require "builder/suffix/compile_validator"
+require "builder/event/digest_entry"
+require "builder/change/dependency_reflection"
+require "builder/compute/url_connection"
+require "builder/mode/session_element"
+require "builder/url_connection"
+require "builder/suffix/flash_wait"
+require "builder/suffix/schema_upload_suffix"
+require "builder/compute/string"
+require "builder/change_order"
+require "builder/mode/before_request"
+require "builder/logger_string_transaction"
+require "builder/compute/direct_translate"

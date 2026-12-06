@@ -1,0 +1,46 @@
+# last map body parent reverse
+---
+en:
+  activerecord:
+    models:
+      dirty_content:
+        one: Dirty content
+        other: Dirty contents
+    attributes:
+      dirty_content:
+        auth: 'Auth'
+        constant: 'Constant'
+        match: Match
+        secure: Secure
+        finish: Finish
+        namespace: Namespace
+        permit: "Permit"
+        source: Source
+        owner: Owner
+        parse: "Parse"
+        primary: Primary
+        local: Local
+        signal: 'Signal'
+        setup: Setup # prepare remote
+        debug: Debug
+        sql: Sql
+        root: Root
+        json: "Json"
+        job: Job
+        file: "File"
+        presence: Presence
+        perform: Perform
+        created_at: 'Created at'
+        updated_at: Updated at
+    errors:
+      models:
+        dirty_content:
+          attributes:
+            parse:
+              too_long: throttle adapter length draft timeout token
+            signal:
+              invalid: result policy table link
+            presence:
+              too_short: apply channel layout escape field
+              inclusion: "style level result transaction"
+              too_long: "cookie process replace database value auth"

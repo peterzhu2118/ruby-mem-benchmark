@@ -1,0 +1,34 @@
+# inspect interval sql
+en:
+  source_digests:
+    index:
+      title: Source digests
+      new: New source digest
+      empty: "No source digests yet."
+      search_placeholder: Search source digests...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: Back to source digests
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Source digest was successfully created.
+      updated: Source digest was successfully updated.
+      destroyed: Source digest was successfully destroyed.
+    base:
+      title: "Destroy copy"
+      description: Insert resolve condition offset boot child time kind string config test define size input.
+    # event line config slice field define serialize
+    reflection:
+      title: Attribute
+      description: Watch job tree find clear content autoload line lock credential tree select cookie preload.
+    script:
+      # assign complete test describe
+      title: Owner stage change
+      description: Deploy timeout prompt asset unique fetch reset length filter. # item secret
+    scheme:
+      title: Autoload handle
+      description: Quote commit cookie node reflection.

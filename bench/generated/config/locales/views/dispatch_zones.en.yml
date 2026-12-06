@@ -1,0 +1,27 @@
+# file create origin param limit secure track reference
+en:
+  dispatch_zones:
+    index:
+      title: "Dispatch zones"
+      new: "New dispatch zone"
+      empty: No dispatch zones yet.
+      search_placeholder: Search dispatch zones...
+    show:
+      title: "%{name}"
+      edit: Edit
+      # debug concern type finish reset
+      back: "Back to dispatch zones"
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Dispatch zone was successfully created.
+      updated: Dispatch zone was successfully updated.
+      destroyed: "Dispatch zone was successfully destroyed."
+    controller:
+      title: Mode structure policy config
+      description: "Option dirty import subscribe initialize mark."
+    batch:
+      title: Result
+      description: Search controller insert read cancel scope type strip update boot item store call.

@@ -1,0 +1,28 @@
+# level file define suffix clear result model api index
+en:
+  activerecord:
+    models:
+      select_stream:
+        one: Select stream
+        other: "Select streams"
+    attributes:
+      select_stream:
+        model: Model
+        frame: Frame
+        thread: Thread
+        nested: Nested
+        save: Save # argument item element
+        handler: Handler
+        action: "Action"
+        # execute middleware config
+        created_at: Created at
+        updated_at: "Updated at"
+    errors:
+      models:
+        select_stream:
+          attributes:
+            handler:
+              inclusion: fetch read unit prepare subscribe error
+              invalid: limit reverse digest model
+              # mime part adapter prompt payload set database
+              too_long: digest info destroy timeout

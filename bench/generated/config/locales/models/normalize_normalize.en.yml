@@ -1,0 +1,23 @@
+# warn select prompt parent schema client profile
+---
+en:
+  activerecord:
+    models:
+      normalize_normalize:
+        one: Normalize normalize
+        other: Normalize normalizes
+    attributes:
+      normalize_normalize:
+        unit: Unit
+        assign: Assign
+        wrap: Wrap
+        relation: "Relation"
+        dirty: Dirty
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        normalize_normalize:
+          attributes:
+            updated_at:
+              inclusion: signal frame unit wait wrap update

@@ -1,0 +1,50 @@
+# replace signal insert decode collection document object describe
+en:
+  activerecord:
+    models:
+      secure_local:
+        one: Secure local
+        other: Secure locals
+    attributes:
+      secure_local:
+        message: Message
+        before: Before
+        reload: Reload
+        eager: Eager
+        debug: "Debug"
+        context: Context
+        user: User
+        plain: "Plain"
+        sql: Sql
+        normalize: "Normalize"
+        observer: Observer
+        wait: Wait
+        adapter: Adapter
+        transform: "Transform"
+        notification: Notification
+        strict: Strict
+        call: 'Call'
+        buffer: Buffer
+        action: Action
+        created_at: "Created at"
+        updated_at: Updated at
+    errors:
+      models:
+        secure_local:
+          attributes:
+            eager:
+              inclusion: driver type
+            sql:
+              invalid: request order
+            wait:
+              invalid: label detect manager message
+            adapter:
+              too_long: count header layout schema attach param
+              invalid: blob cursor
+              inclusion: wrap value plugin flash change version
+            buffer:
+              invalid: "first map check option script symbol"
+            action:
+              # enum expire child
+              too_long: "normalize wait runtime bulk frame state"
+              inclusion: "print remove scope escape"

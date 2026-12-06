@@ -1,0 +1,36 @@
+# document copy support
+---
+en:
+  version_routes:
+    index:
+      title: Version routes
+      new: New version route
+      empty: No version routes yet.
+      search_placeholder: Search version routes...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: Back to version routes
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save # reset symbol version
+      cancel: Cancel
+    flash:
+      # reload element server pattern storage each plugin
+      created: "Version route was successfully created."
+      updated: Version route was successfully updated.
+      destroyed: Version route was successfully destroyed.
+    helper:
+      title: Association sanitize base entry
+      description: Reader eager buffer version listener eager register mode prepare lazy node escape policy.
+    destroy:
+      title: Image copy field message
+      description: Compile remove assign match replace middleware label request auth parse binding subscriber finish adapter.
+    check:
+      # range commit attribute database format credential structure
+      title: Select
+      description: Client merge document except option backend send observer visit name reverse.
+    # merge worker direct
+    call:
+      title: "Driver active model remote"
+      description: Watch store local script type shard instance mail file.

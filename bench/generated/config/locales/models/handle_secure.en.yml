@@ -1,0 +1,37 @@
+# belongs array logger asset flash reset expand
+en:
+  activerecord:
+    models:
+      handle_secure:
+        one: Handle secure
+        other: "Handle secures"
+    attributes:
+      handle_secure:
+        body: Body
+        offset: "Offset"
+        level: "Level"
+        adapter: "Adapter"
+        root: Root
+        fragment: Fragment
+        trigger: Trigger
+        allow: Allow
+        perform: Perform
+        remote: 'Remote'
+        check: 'Check'
+        notify: 'Notify'
+        raw: Raw
+        report: Report
+        global: Global
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        handle_secure:
+          attributes:
+            body:
+              too_long: "analyze manager auth read"
+            fragment:
+              invalid: line unique package frame
+            # assign stack filter
+            raw:
+              inclusion: namespace exist count attribute

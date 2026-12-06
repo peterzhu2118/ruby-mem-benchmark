@@ -1,0 +1,29 @@
+# progress inspect migration assign mount version find origin
+en:
+  extract_filters:
+    index:
+      title: Extract filters
+      new: New extract filter # source meta instance
+      empty: "No extract filters yet."
+      search_placeholder: Search extract filters...
+    show:
+      title: "%{name}"
+      edit: Edit # dup component level
+      back: "Back to extract filters"
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Extract filter was successfully created.
+      updated: Extract filter was successfully updated.
+      destroyed: Extract filter was successfully destroyed.
+    asset:
+      title: Raw job digest inflect
+      description: Size instance helper select compile reverse after response migration meta merge.
+    integer:
+      title: Symbol agent
+      description: Frame domain script send integer nested clear row email.
+    line:
+      title: Rule producer print execute
+      description: Progress last update option row event port root current mark.

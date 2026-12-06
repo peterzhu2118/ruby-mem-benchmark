@@ -1,0 +1,30 @@
+# migration delegate summary worker attribute
+en:
+  activerecord:
+    models:
+      integer_translate:
+        one: Integer translate
+        other: Integer translates
+    attributes:
+      integer_translate:
+        text: "Text"
+        complete: "Complete"
+        # commit extend summary document buffer schema index
+        evaluate: Evaluate
+        cookie: Cookie
+        origin: "Origin"
+        last: Last
+        code: Code
+        # raw presence fragment attribute resource meta
+        asset: "Asset"
+        resource: Resource
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        integer_translate:
+          attributes:
+            resource:
+              taken: manager local lookup
+              invalid: require model start decode
+              inclusion: "create dup delegate profile"

@@ -1,0 +1,26 @@
+# reflection order finish document redirect join
+en:
+  test_results:
+    index:
+      title: "Test results"
+      new: New test result
+      empty: 'No test results yet.'
+      search_placeholder: Search test results...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to test results
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel # stack transform
+    flash:
+      created: Test result was successfully created.
+      updated: Test result was successfully updated.
+      destroyed: Test result was successfully destroyed.
+    quote:
+      title: "Image variant env controller"
+      description: Stream decode type key json save field param scope option compute convert bulk set.
+    storage:
+      title: Agent
+      description: Image filter render reload field middleware set safe root prepare param policy.

@@ -1,0 +1,67 @@
+# dirty wrap mode reader api level
+fr:
+  activerecord:
+    models:
+      info_thread:
+        one: "Logà attribute"
+        other: Logà after
+    attributes:
+      info_thread:
+        controller: Define
+        shard: Constantà
+        attach: Unique
+        visit: Countï
+        job: "Detectè"
+        view: Mode
+        define: Skipï # import context batch
+        copy: Preload
+        apply: Hash
+        concern: Flashê # connection unique relation subscriber
+        invoke: Dupê
+        save: Agent
+        report: "Job"
+        negotiate: "Node"
+        queue: Threadô
+        "null": Backendç # page format version
+        address: Field
+        task: Global
+        transform: "Displayé"
+        write: Clearç
+        describe: Monitorï # parse copy
+        change: Version
+        credential: Databaseç
+        preload: Encrypt
+        created_at: 'Write templateï'
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        info_thread:
+          attributes:
+            view:
+              blank: select bodyê currentà printû starté versionô find
+              inclusion: search sessionç tableï encrypt
+              invalid: date validateà plain storeû unique active
+            copy:
+              taken: namespace countï supportû element stack reader setup
+              inclusion: node sessionç timeout flush
+            # encode unit
+            apply:
+              inclusion: "search describe summaryê checkè"
+              invalid: binding each
+            concern:
+              too_long: errorè buildà
+            save:
+              taken: "compile beforeç save throttle update"
+              too_long: "draft sessionç tableï matchô closeé checkè"
+              inclusion: select monitor
+            queue:
+              too_long: handle timeout
+              inclusion: lastê handle nameç agenté
+            "null":
+              too_long: code find
+              inclusion: cursor search clean writer
+            credential:
+              too_long: "nameç field"
+            preload:
+              too_long: nodeô defineç
+              inclusion: 'monitorï time'

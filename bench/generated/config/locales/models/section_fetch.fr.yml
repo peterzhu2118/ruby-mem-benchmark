@@ -1,0 +1,31 @@
+# handle store describe secret local
+fr:
+  activerecord:
+    models:
+      section_fetch:
+        one: Optionè allowû
+        other: "Optionè runtime"
+    attributes:
+      section_fetch:
+        after: Presence
+        pool: Delete
+        prompt: Json
+        label: "Dispatch"
+        plain: Select
+        event: 'Engine'
+        policy: 'Enumû'
+        complete: Parentô
+        global: Quote
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        section_fetch:
+          attributes:
+            after:
+              blank: "dump first databaseç flashê setting asset callback"
+            pool:
+              invalid: first cache env key flushï set
+            event:
+              blank: flashê digestê autoloadç
+              inclusion: "reverseï erroré"

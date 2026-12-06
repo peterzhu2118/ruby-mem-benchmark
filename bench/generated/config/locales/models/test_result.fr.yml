@@ -1,0 +1,30 @@
+# preload storage client lookup signature file
+fr:
+  activerecord:
+    models:
+      test_result:
+        one: Each includeè
+        other: Each constant
+    attributes:
+      test_result:
+        api: "Throttleû"
+        logger: Warnê
+        dirty: "Support"
+        shard: Constantà
+        # token block compile belongs parse variant debug
+        sql: Bodyà
+        number: Run
+        created_at: "Write templateï"
+        updated_at: 'Lazy templateï'
+    errors:
+      models:
+        test_result:
+          attributes:
+            api:
+              too_long: set frame referenceà collection
+              inclusion: digestê json origin prepare read translate
+            shard:
+              inclusion: list hookè attribute node tableï unique
+            sql:
+              invalid: "analyze adapterû blockç closeé managerô activeô"
+              too_long: time global date source context number # save option draft

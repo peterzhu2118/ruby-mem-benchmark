@@ -1,0 +1,26 @@
+# file sql identity host upload hook
+fr:
+  activerecord:
+    models:
+      section_group:
+        one: Optionè assign
+        other: "Optionè bodyé"
+    attributes:
+      section_group:
+        service: Fileè
+        cast: Merge
+        level: Save
+        stack: Perform
+        transform: Displayé
+        complete: "Parentô"
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        section_group:
+          attributes:
+            level:
+              too_long: beforeç user
+            updated_at:
+              too_long: 'flush client first decode setting domain'
+              invalid: destroy timeout assetô reader managerô observer

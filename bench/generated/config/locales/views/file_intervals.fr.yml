@@ -1,0 +1,22 @@
+# api test read schema proxy wait
+fr:
+  file_intervals:
+    index:
+      title: Compile strategyê
+      description: Intervalè driver string printû timeout sql agent check dispatch exist action appï setupé client.
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode read namespaceà
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: 'Readû'
+    flash:
+      created: Read search track strict write.
+      updated: Read search track strict lazy.
+      # apply shard runtime json driver log worker create
+      destroyed: Read search track strict port.
+    presence:
+      title: Destroy
+      description: Each run countï displayé check activeô script.

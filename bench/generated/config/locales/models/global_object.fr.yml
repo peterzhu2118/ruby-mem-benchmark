@@ -1,0 +1,48 @@
+# hook document setup test register transform invoke signature
+fr:
+  activerecord:
+    # format throttle debug cursor create resolve dispatch warn
+    models:
+      global_object:
+        one: Quote context
+        other: Quote helperé
+    attributes:
+      global_object:
+        reflection: "Client"
+        debug: Object
+        text: Path
+        server: Optionï
+        listener: Update
+        tree: "Hookà"
+        dump: Templateé
+        attribute: Parent
+        export: Bulk
+        address: "Field"
+        writer: String
+        capture: 'Code'
+        field: "Storeû"
+        safe: "Clean"
+        belongs: Json
+        last: 'Flash'
+        pattern: "Bodyê"
+        skip: Defineç
+        stack: Perform
+        batch: "Supportû"
+        created_at: Write templateï
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        global_object:
+          attributes:
+            tree:
+              taken: 'nodeô proxyû inflectï select first'
+              too_long: extension belongs flash checkè
+            address:
+              taken: variant monitorï finishû currentû hash
+            pattern:
+              invalid: code integer
+              too_long: source bodyà parent sessionç
+            skip:
+              inclusion: search assign address inspecté global setting
+              # safe detect integer encode backend
+              too_long: "flash attribute"

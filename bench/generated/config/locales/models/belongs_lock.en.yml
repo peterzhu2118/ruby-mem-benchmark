@@ -1,0 +1,41 @@
+# setup mime decode context path allow field lazy zone
+en:
+  activerecord:
+    models:
+      belongs_lock:
+        one: Belongs lock
+        other: "Belongs locks"
+    attributes:
+      belongs_lock:
+        commit: Commit
+        clean: "Clean"
+        tag: Tag
+        time: Time
+        evaluate: Evaluate
+        resolve: 'Resolve'
+        script: Script
+        option: Option
+        raw: "Raw"
+        nested: "Nested"
+        address: Address
+        storage: Storage
+        safe: Safe # source instance
+        created_at: Created at # tag producer app event
+        updated_at: Updated at
+    errors:
+      models:
+        belongs_lock:
+          attributes:
+            commit:
+              taken: "execute user process"
+              too_long: 'debug index'
+            evaluate:
+              blank: scope local write active channel block watch
+              invalid: part dup complete limit prepare inspect
+            resolve:
+              inclusion: engine select
+            option:
+              blank: strict debug record
+              invalid: 'template prepare mount parent flush email'
+            updated_at:
+              inclusion: export secret client input permit action

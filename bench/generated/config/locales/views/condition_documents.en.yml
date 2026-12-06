@@ -1,0 +1,34 @@
+# email raw strict manager runtime shard data
+---
+en:
+  condition_documents:
+    # unit object generate offset line run translate strip
+    index:
+      title: "Condition documents"
+      new: New condition document
+      empty: "No condition documents yet."
+      search_placeholder: "Search condition documents..."
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: 'Back to condition documents'
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      cancel: "Cancel"
+    flash:
+      created: Condition document was successfully created.
+      updated: "Condition document was successfully updated."
+      destroyed: Condition document was successfully destroyed.
+    stage:
+      title: Mark driver update schema
+      description: "Expire session manager token last start flush transform."
+    wait:
+      title: Param field remove
+      description: Header mark write format listener service convert array timeout detect wait.
+    strict:
+      title: Expand stack interval worker
+      description: Index raw scheme decode data secret direct read create preload close extension document.
+    sql:
+      title: Include relation reset remove # presence
+      description: Kind analyze define complete.

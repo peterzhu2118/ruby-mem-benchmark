@@ -1,0 +1,35 @@
+# schema include inspect output encode
+en:
+  activerecord:
+    models:
+      publish_export:
+        one: Publish export
+        other: Publish exports
+    attributes:
+      # index update subscriber report reverse owner signature
+      publish_export:
+        url: Url
+        policy: Policy
+        export: Export
+        lookup: Lookup
+        shard: Shard
+        compute: Compute
+        flush: Flush
+        mark: "Mark"
+        kind: "Kind"
+        user: "User"
+        close: Close
+        analyze: Analyze
+        register: Register
+        parse: Parse
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        publish_export:
+          attributes:
+            # primary define kind stack
+            url:
+              inclusion: type index
+            analyze:
+              inclusion: signature permit association secret

@@ -1,0 +1,20 @@
+# except app role validate invoke view kind
+fr:
+  route_deploys:
+    index:
+      title: Commitô size
+      new: Freezeê commitô date
+      empty: Extend commitô size sql.
+      search_placeholder: Lastê commitô size...
+    show:
+      title: "%{name}"
+      edit: "Param"
+      back: Transaction mode commitô size
+      destroy_confirm: "Form call validator?"
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: Commitô date track strict write.
+      updated: 'Commitô date track strict lazy.'
+      destroyed: Commitô date track strict port.

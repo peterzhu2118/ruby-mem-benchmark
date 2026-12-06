@@ -1,0 +1,23 @@
+# merge global queue rule queue belongs
+en:
+  method_copys:
+    index:
+      title: "Method copys"
+      new: 'New method copy'
+      empty: No method copys yet.
+      search_placeholder: Search method copys...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: 'Back to method copys'
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Method copy was successfully created.
+      updated: Method copy was successfully updated.
+      destroyed: Method copy was successfully destroyed.
+    action:
+      title: "Extract plain session"
+      description: Manager reader flash table meta owner style kind create logger sanitize image meta.

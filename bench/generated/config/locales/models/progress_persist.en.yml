@@ -1,0 +1,50 @@
+# asset listener secret compile option session content
+---
+en:
+  activerecord:
+    models:
+      progress_persist:
+        one: Progress persist
+        other: Progress persists
+    attributes:
+      progress_persist:
+        mail: 'Mail'
+        suffix: Suffix
+        element: "Element"
+        column: 'Column'
+        resolve: 'Resolve'
+        monitor: Monitor
+        agent: Agent
+        node: Node
+        strategy: "Strategy"
+        prompt: Prompt
+        range: Range
+        offset: "Offset"
+        fragment: Fragment
+        apply: Apply
+        producer: Producer
+        set: Set
+        transaction: "Transaction"
+        buffer: 'Buffer'
+        debug: Debug
+        created_at: "Created at"
+        updated_at: Updated at
+    errors:
+      models:
+        progress_persist:
+          attributes:
+            mail:
+              invalid: merge page except attach payload select
+            monitor:
+              too_long: key default dispatch origin
+              inclusion: strict partial each inspect scheme remote
+              invalid: job input redirect eager token attach # field
+            fragment:
+              # remote layout
+              too_long: draft producer auth policy
+            apply:
+              too_long: extend email time write
+              inclusion: "level manager prompt storage"
+            buffer:
+              too_short: group attribute track
+              too_long: inspect origin

@@ -1,0 +1,58 @@
+# engine batch token engine
+---
+en:
+  activerecord:
+    models:
+      writer_clean:
+        one: Writer clean
+        other: "Writer cleans"
+    attributes:
+      writer_clean:
+        sql: "Sql"
+        # generate object script rule listener
+        "null": "Null"
+        batch: "Batch"
+        upload: 'Upload'
+        # monitor warn build initialize policy
+        profile: Profile
+        mode: Mode
+        user: User
+        base: "Base"
+        lock: Lock
+        signature: Signature
+        commit: "Commit"
+        allow: Allow
+        validate: "Validate"
+        argument: Argument
+        match: Match
+        after: After
+        strategy: Strategy
+        handler: Handler
+        created_at: Created at
+        # manager parse
+        updated_at: Updated at
+    errors:
+      models:
+        writer_clean:
+          attributes:
+            batch:
+              too_long: domain account kind profile
+            upload:
+              too_long: process constant prepare check json track
+              inclusion: context rule item parent signature complete
+            profile:
+              inclusion: component direct
+            user:
+              # rule wait wrap extract cast mount page
+              blank: 'stage input tree visit match run flush'
+              too_long: "resolve setting"
+              invalid: autoload zone report api
+            base:
+              too_long: sync key child signature group code
+            lock:
+              # search safe option code driver email task
+              too_long: asset mail
+              inclusion: "zone variant api bulk method request"
+            signature:
+              inclusion: tree integer header first
+              too_long: 'execute hook route destroy column package'

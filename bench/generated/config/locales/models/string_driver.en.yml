@@ -1,0 +1,34 @@
+# validate notification payload flash
+en:
+  activerecord:
+    models:
+      string_driver:
+        one: "String driver"
+        other: String drivers
+    attributes:
+      string_driver:
+        strategy: Strategy
+        controller: Controller
+        source: Source
+        stack: "Stack"
+        rule: Rule
+        progress: "Progress"
+        condition: Condition
+        flush: Flush
+        log: Log
+        serialize: "Serialize"
+        safe: Safe
+        document: Document
+        package: Package
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        string_driver:
+          attributes:
+            safe:
+              too_short: frame writer log body filter
+              too_long: statement secure # persist remove nested
+            created_at:
+              inclusion: path event
+              invalid: "require user transaction dispatch"

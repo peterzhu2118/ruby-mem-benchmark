@@ -1,0 +1,43 @@
+# bulk notify buffer check secret rule allow text eager
+---
+en:
+  activerecord:
+    models:
+      test_zone:
+        one: Test zone
+        # transaction listener timeout nested clear strategy link pipeline
+        other: Test zones
+    attributes:
+      test_zone:
+        # line string action attach
+        template: "Template"
+        origin: Origin
+        job: Job
+        parent: Parent
+        monitor: Monitor
+        trigger: Trigger
+        commit: Commit
+        analyze: Analyze
+        structure: Structure
+        document: Document
+        compile: "Compile"
+        agent: Agent
+        setting: Setting
+        permit: "Permit"
+        process: Process
+        cast: "Cast"
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        test_zone:
+          attributes:
+            document:
+              too_long: 'structure controller store statement'
+              invalid: deploy wrap section hook address transform
+            compile:
+              inclusion: inflect shard root apply before layout
+            # autoload validator argument allow client backend reference
+            permit:
+              # context state page import
+              invalid: style lookup

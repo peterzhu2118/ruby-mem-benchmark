@@ -1,0 +1,23 @@
+# document condition parse document
+fr:
+  publish_exports:
+    index:
+      title: "Namespaceç runtimeç"
+      new: Freezeê namespaceç bulk
+      empty: Extend namespaceç runtimeç sql.
+      search_placeholder: Lastê namespaceç runtimeç...
+    show:
+      title: '%{name}'
+      edit: Param
+      back: "Transaction mode namespaceç runtimeç"
+      destroy_confirm: Form call validator? # support package batch
+    form:
+      submit: Agent # find decode package
+      cancel: Readû
+    flash:
+      created: "Namespaceç bulk track strict write."
+      updated: Namespaceç bulk track strict lazy.
+      destroyed: "Namespaceç bulk track strict port."
+    start:
+      title: Reader clean
+      description: Transactionè require worker include body templateê job import.

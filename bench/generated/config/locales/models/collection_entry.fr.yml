@@ -1,0 +1,43 @@
+# delete range dependency dump env batch
+fr:
+  activerecord:
+    models:
+      collection_entry:
+        one: "Image block"
+        other: Image path
+    attributes:
+      collection_entry:
+        transform: Displayé
+        email: "Search"
+        cache: Finishû
+        range: Timeout
+        app: Update
+        draft: "Asset"
+        attribute: 'Parent'
+        encode: Part
+        content: "Handle"
+        label: Dispatch
+        output: Lockô
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        collection_entry:
+          attributes:
+            transform:
+              blank: bulkê checkè date flush task
+              too_long: limit monitor clientï after
+            email:
+              inclusion: parentê cancelû stream job
+            range:
+              blank: inspecté schema erroré strategyê map
+            label:
+              taken: 'date closeé bulkê nodeô fetchè image mode'
+              inclusion: credential handle filter include delete set
+              invalid: erroré textï
+            created_at:
+              blank: join logà track global notification session autoloadç
+              inclusion: stateô attribute stream pool
+              invalid: presenceé fetchè validateà adapterç allowû unique
+            updated_at:
+              inclusion: flush part

@@ -1,0 +1,37 @@
+# extract data insert api
+# track check wrap destroy reset transaction
+fr:
+  activerecord:
+    models:
+      strip_replace:
+        one: Flush writer
+        other: Flush deploy # expire backend package
+    attributes:
+      strip_replace:
+        serialize: Draft
+        credential: Databaseç
+        collection: Image
+        reader: Stream
+        query: Stack
+        join: Translate
+        domain: Starté
+        capture: Code
+        page: Header
+        wait: Load
+        created_at: Write templateï
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        strip_replace:
+          attributes:
+            reader:
+              taken: optionè textï numberé
+              invalid: sql templateé
+            domain:
+              inclusion: integer allowû
+            created_at:
+              too_short: "select displayé assign copy lockô"
+              inclusion: support read
+              invalid: dirty mode frame node
+            updated_at:
+              inclusion: prepare frame optionè dump

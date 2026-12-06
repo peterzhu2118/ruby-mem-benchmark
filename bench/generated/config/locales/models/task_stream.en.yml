@@ -1,0 +1,49 @@
+# import direct dependency
+---
+en:
+  activerecord:
+    models:
+      task_stream:
+        one: 'Task stream'
+        other: Task streams
+    attributes:
+      task_stream:
+        argument: Argument
+        flush: Flush
+        variant: Variant
+        log: Log
+        unit: Unit
+        visit: "Visit"
+        action: Action
+        decode: "Decode"
+        direct: Direct
+        owner: Owner
+        profile: Profile
+        input: Input # plain wrap lock address
+        storage: 'Storage'
+        summary: "Summary"
+        blob: Blob # encode subscribe
+        buffer: "Buffer"
+        match: "Match"
+        payload: "Payload"
+        created_at: Created at
+        updated_at: "Updated at"
+    errors:
+      models:
+        # describe profile symbol write filter range value
+        task_stream:
+          attributes:
+            argument:
+              inclusion: 'order form'
+            # query value engine row
+            action:
+              taken: action interval node document url
+            owner:
+              invalid: global path payload part enum object
+            buffer:
+              blank: initialize style after format dup writer lock
+            match:
+              invalid: client expire join debug credential service
+            created_at:
+              taken: render component set block invoke belongs clear
+              too_long: "writer item"

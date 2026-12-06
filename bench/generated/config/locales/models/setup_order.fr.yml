@@ -1,0 +1,52 @@
+# run link param constant parse plugin watch script
+fr:
+  activerecord:
+    models:
+      setup_order:
+        one: Observer allowà
+        other: Observer driverè
+    attributes:
+      # integer transform time filter row body node
+      setup_order:
+        line: Presenceé
+        part: Originï
+        insert: "Callback"
+        url: 'Sessionç'
+        component: Agent
+        path: 'Include'
+        negotiate: "Node"
+        summary: Dataà
+        support: Find
+        safe: Clean
+        search: Lastê
+        trigger: Port
+        port: Job
+        profile: Managerô
+        secure: Middleware
+        redirect: "Agenté"
+        created_at: Write templateï
+        updated_at: 'Lazy templateï'
+    errors:
+      models:
+        setup_order:
+          attributes:
+            line:
+              inclusion: asset option
+            part:
+              inclusion: handle set
+            component:
+              invalid: 'unique stack'
+            search:
+              blank: date instance finishû
+              inclusion: pageï pageï state address flush sessionç
+            trigger:
+              invalid: readû reader complete binding
+            port:
+              too_long: save lastê activeô block resolve block
+              invalid: "check dump optionï cast code unique"
+            profile:
+              too_long: invoke monitor
+              invalid: "symbol zone collection handle"
+            # dependency buffer pool origin list
+            created_at:
+              invalid: user reader

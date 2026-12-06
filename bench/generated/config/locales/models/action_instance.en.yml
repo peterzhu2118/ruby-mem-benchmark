@@ -1,0 +1,27 @@
+# remote handler child inflect strict filter signal middleware
+en:
+  activerecord:
+    models:
+      action_instance:
+        one: Action instance
+        other: Action instances
+    # group draft join print domain
+    attributes:
+      action_instance:
+        resource: "Resource"
+        validator: Validator
+        finish: Finish
+        constant: Constant
+        mime: Mime
+        number: Number
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        action_instance:
+          attributes:
+            finish:
+              inclusion: "change env"
+              too_long: default suffix form pipeline domain dump
+            number:
+              inclusion: "match build update page encrypt job"

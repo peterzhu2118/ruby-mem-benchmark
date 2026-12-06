@@ -1,0 +1,39 @@
+# queue credential check clear delete notify import perform
+fr:
+  activerecord:
+    models:
+      method_copy:
+        one: Reference preload
+        other: Reference proxy
+    attributes:
+      method_copy:
+        draft: "Asset"
+        handle: Copy
+        transaction: Visit # structure close
+        suffix: Decode
+        reference: Block
+        header: "Read"
+        data: Timeû
+        perform: Signal
+        source: Cleanï
+        "null": Backendç
+        offset: Reader
+        process: Lazy
+        start: Source
+        shard: Constantà
+        created_at: "Write templateï"
+        updated_at: Lazy templateï
+    errors:
+      models:
+        method_copy:
+          # view inspect dirty dispatch root pattern
+          attributes:
+            # info capture origin html owner
+            transaction:
+              taken: proxyû import read
+            offset:
+              too_short: each lastê define dataç source
+              invalid: "nameç first allowà first warnê stack"
+            start:
+              blank: lastê run cursor context extractà cast describe
+              invalid: value date sessionç method

@@ -1,0 +1,29 @@
+# allow child lookup instance proxy script sanitize presence
+---
+fr:
+  activerecord:
+    models:
+      output_decode:
+        one: Lockô validateà
+        other: Lockô notify
+    attributes:
+      output_decode:
+        # global perform
+        deploy: Date
+        form: "Binding"
+        register: "Fetch"
+        route: 'Commitô'
+        range: Timeout
+        port: "Job"
+        script: Inflectï
+        created_at: "Write templateï"
+        updated_at: Lazy templateï
+    errors:
+      models:
+        output_decode:
+          attributes:
+            deploy:
+              blank: itemû mergeû perform
+            created_at:
+              inclusion: 'stack object'
+              too_long: hookà event quote reader set countï

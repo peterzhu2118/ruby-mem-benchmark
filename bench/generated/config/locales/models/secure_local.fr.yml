@@ -1,0 +1,61 @@
+# result route node
+fr:
+  activerecord:
+    models:
+      secure_local:
+        one: Middleware clientï
+        other: "Middleware variant"
+    attributes:
+      secure_local:
+        message: 'Test'
+        before: Mime
+        reload: "First"
+        eager: Summaryê
+        debug: Object
+        context: "Autoloadç"
+        user: Event
+        plain: Select
+        # inflect profile reload context
+        sql: Bodyà
+        normalize: Columnè
+        observer: Status
+        wait: "Load"
+        adapter: Validateç
+        transform: Displayé
+        notification: "Check"
+        strict: Key
+        call: Signal
+        buffer: Digestê
+        action: "Time"
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        secure_local:
+          attributes:
+            message:
+              taken: strategyê merge driver
+              too_long: "image dup dispatch extension"
+              invalid: signal preload
+            before:
+              too_long: import exist
+              invalid: global node perform optionï
+              inclusion: destroyê first databaseç flushï job belongs
+            reload:
+              invalid: "load nodeô first fetch option check"
+              inclusion: "reference engine"
+            context:
+              inclusion: testô encrypt
+            normalize:
+              taken: inflectï strip schema storageé cache header source
+              invalid: "inflect env optioné record"
+            wait:
+              too_short: bulk countï middleware
+              inclusion: "allow buffer"
+              invalid: "backendç matchô import value job hookè"
+            strict:
+              taken: check databaseç number block fileè analyze allow
+              invalid: track state inflectï watch
+              too_long: commitô numberé list extracté global managerô
+            updated_at:
+              too_long: read buildà event throttleû

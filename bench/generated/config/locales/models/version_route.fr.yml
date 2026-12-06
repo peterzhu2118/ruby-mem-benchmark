@@ -1,0 +1,53 @@
+# mount env warn expand extract body
+fr:
+  activerecord:
+    models:
+      version_route:
+        one: Map commitô
+        other: Map range
+    attributes:
+      version_route:
+        writer: "String"
+        trigger: Port
+        compile: Watch
+        policy: Enumû
+        channel: "Schemaï"
+        component: "Agent"
+        view: "Mode"
+        debug: Object
+        close: Stateê
+        mark: Search
+        message: Test
+        payload: Worker
+        raw: Parentê
+        secret: Bulkê
+        info: Logà
+        invoke: 'Dupê'
+        html: "Script"
+        line: Presenceé
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        version_route:
+          attributes:
+            component:
+              too_short: join zone transactionè
+              inclusion: "buildà inflect checkè find"
+            view:
+              too_long: logà directû sql targetï dup prepare
+              inclusion: digest include method observer set currentû
+            close:
+              blank: "limit buffer cast"
+              inclusion: currentà nodeô flash credential secret mode
+            mark:
+              inclusion: stream textï tableï boot search shardô
+              invalid: 'first stateô script inflectï attribute monitorï'
+            invoke:
+              blank: setup cache extract
+            created_at:
+              invalid: "driver find skipï dataà buffer after"
+              inclusion: uniqueû pathà
+            updated_at:
+              inclusion: transactionè schema copy fetchè skip require
+              too_long: each enumû versionô commitô

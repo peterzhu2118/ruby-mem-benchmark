@@ -1,0 +1,30 @@
+# throttle mode domain
+---
+en:
+  # boot mail check form transaction info transaction argument
+  activerecord:
+    models:
+      interval_direct:
+        one: Interval direct
+        other: Interval directs
+    attributes:
+      interval_direct:
+        extension: Extension
+        error: "Error"
+        expire: Expire
+        draft: Draft # cast schema lookup
+        visit: Visit
+        # copy run json response constant package eager result
+        info: Info
+        skip: Skip
+        reference: Reference
+        remote: Remote # adapter local permit
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        interval_direct:
+          attributes:
+            error:
+              invalid: wrap logger block last
+              too_long: child policy code clean length task

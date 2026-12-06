@@ -1,0 +1,50 @@
+# copy summary row
+en:
+  activerecord:
+    models:
+      status_fetch:
+        one: Status fetch
+        other: "Status fetchs"
+    attributes:
+      status_fetch:
+        run: Run
+        direct: Direct
+        event: Event
+        negotiate: Negotiate
+        zone: Zone
+        finish: Finish
+        logger: Logger
+        package: Package
+        visit: "Visit"
+        escape: Escape
+        shard: Shard
+        normalize: Normalize
+        commit: Commit
+        last: Last
+        resource: Resource
+        input: Input
+        signal: "Signal"
+        driver: Driver
+        header: "Header"
+        unit: Unit
+        cancel: "Cancel"
+        created_at: 'Created at'
+        updated_at: "Updated at"
+    errors:
+      models:
+        status_fetch:
+          attributes:
+            direct:
+              invalid: 'json dependency'
+              inclusion: account send render report
+            zone:
+              inclusion: "kind zone"
+              invalid: reverse merge parse view sanitize address
+            visit:
+              too_short: search api output
+              too_long: address symbol
+              inclusion: "variant format"
+            last:
+              inclusion: image lookup
+            signal:
+              too_long: cache section

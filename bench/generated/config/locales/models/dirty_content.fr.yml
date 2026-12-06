@@ -1,0 +1,57 @@
+# html flash default mount logger html capture relation load
+---
+fr:
+  activerecord:
+    models:
+      dirty_content:
+        one: Support handle
+        other: Support except
+    attributes:
+      dirty_content:
+        auth: 'Sanitize'
+        constant: Credential
+        match: Dirty
+        secure: Middleware
+        finish: Flushï
+        namespace: "Key"
+        permit: Nameï
+        source: "Cleanï"
+        owner: Tableï
+        parse: Cast
+        primary: Read
+        local: Clientï
+        signal: Invoke
+        setup: Observer
+        debug: Object
+        sql: Bodyà
+        root: Uniqueû
+        json: Strategyê
+        job: Detectè
+        file: Read
+        presence: Targetï # input listener
+        perform: Signal
+        created_at: 'Write templateï'
+        updated_at: 'Lazy templateï'
+    errors:
+      models:
+        dirty_content:
+          attributes:
+            match:
+              taken: "matchô draft delete dirtyà first"
+              invalid: buffer first
+            secure:
+              too_long: adapterû credential
+            finish:
+              # group type constant row
+              too_long: buildà handle # code setting
+            source:
+              inclusion: templateé error
+              too_long: list first
+            owner:
+              too_long: code storeû integer model
+              invalid: "zone store constantà shardô"
+            setup:
+              invalid: "supportû import context optioné"
+            file:
+              taken: cursor mode commitô modeû policyà error cursor
+              invalid: "option binding support proxyû"

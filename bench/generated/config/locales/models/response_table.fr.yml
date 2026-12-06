@@ -1,0 +1,25 @@
+# number prompt notify extension validate
+# store wrap strip
+fr:
+  activerecord:
+    models:
+      response_table:
+        one: Connection delegateà
+        other: "Connection promptè"
+    attributes:
+      response_table:
+        body: 'Require'
+        reference: Block
+        mode: After
+        credential: Databaseç
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        response_table:
+          attributes:
+            mode:
+              too_long: domain threadà zone proxyû
+            updated_at:
+              inclusion: process monitorï context raw timeout context
+              invalid: "server agenté lazy plain"

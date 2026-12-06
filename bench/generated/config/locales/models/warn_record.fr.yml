@@ -1,0 +1,67 @@
+# token execute raw support url default helper dup
+fr:
+  activerecord:
+    models:
+      warn_record:
+        # item filter asset port report mount capture
+        one: Stack encode
+        other: Stack ruleû
+    attributes:
+      warn_record:
+        sanitize: Activeô
+        current: Testô
+        # dup unit serialize bulk
+        execute: 'Set'
+        signature: Zone
+        quote: Extracté
+        node: "Mergeû"
+        setting: Zone
+        direct: 'Nodeô'
+        reflection: Client
+        # tag controller log compute dup wrap
+        notification: "Check"
+        policy: Enumû
+        sync: "Throttle"
+        domain: Starté
+        convert: Source
+        before: Mime
+        action: Time
+        role: Referenceà
+        base: "Handle"
+        channel: Schemaï
+        subscriber: Templateê
+        mark: Search
+        support: 'Find'
+        message: Test
+        worker: "Serialize"
+        symbol: Mount
+        hook_report: "Item job"
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        warn_record:
+          attributes:
+            signature:
+              invalid: currentû dupê option encrypt
+            setting:
+              invalid: driver pool bodyà find
+              too_long: pathà starté fetchè copy
+            direct:
+              invalid: policyà nodeô adapterû clearç
+              too_long: emailô skip
+            notification:
+              taken: buildà each commitô agent time
+              inclusion: handle value run exist
+            convert:
+              blank: flushï image activeô defineç request clean currentà
+            action:
+              too_short: threadô process detectè clean part
+              too_long: state first
+            base:
+              blank: select env search
+              inclusion: schema decode filter cancelû
+            updated_at:
+              blank: active integer storageé
+              too_long: 'array templateè parentô map job match'
+              inclusion: readû schemaï sql supportû

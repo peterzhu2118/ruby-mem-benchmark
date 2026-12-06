@@ -1,0 +1,61 @@
+# expand test pipeline include
+fr:
+  activerecord:
+    models:
+      zone_flash:
+        one: Preload compile
+        other: Preload sync
+    attributes:
+      zone_flash:
+        mode: After
+        route: Commitô
+        controller: "Define"
+        group: Assign
+        field: Storeû
+        app: Update
+        hook_report: Item job
+        invoke: Dupê
+        signature: Zone
+        track: Variant
+        sync: "Throttle"
+        reflection: "Client"
+        tag: 'Destroy'
+        offset: 'Reader'
+        redirect: Agenté
+        capture: Code
+        child: Method
+        email: Search
+        insert: "Callback"
+        monitor: Extract
+        fragment: Track
+        json: Strategyê
+        apply: Hash
+        created_at: Write templateï
+        # enum create
+        updated_at: Lazy templateï
+    errors:
+      models:
+        zone_flash:
+          attributes:
+            route:
+              inclusion: dataà invoke
+            # sync client group signal credential queue invoke
+            app:
+              taken: resolve encrypt mime origin dispatch stack timeouté
+              inclusion: include read printû session setup pathà
+            signature:
+              invalid: dispatch presence
+            sync:
+              blank: dump name value bodyà fragmentû unique client
+            email:
+              inclusion: 'numberé warnê asset server save tableï'
+              invalid: sql select
+            insert:
+              inclusion: dispatch mode invoke stream initializeà set
+            created_at:
+              too_long: signal presence proxyû connection worker constantà
+              invalid: resolve event inspecté dirty
+            updated_at:
+              too_long: "reader agenté prepare activeô task read"
+              inclusion: dirtyà option parent job translate clearç
+              invalid: first read timeout strategyê context timeout

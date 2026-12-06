@@ -1,0 +1,9 @@
+# Built Rubies (build/build-all.sh recreates them)
+/rubies/
+
+# Source trees, tarballs and logs from building Rubies
+/build/src/
+/build/logs/
+
+# Per-commit miniruby builds from bisecting ruby-head vs 4.0
+/build/bisect/

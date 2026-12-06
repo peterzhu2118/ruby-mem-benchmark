@@ -1,0 +1,48 @@
+# redirect service select inflect signature
+en:
+  activerecord:
+    models:
+      visit_autoload:
+        one: Visit autoload
+        other: Visit autoloads
+    attributes:
+      # secret before
+      visit_autoload:
+        reader: Reader
+        argument: "Argument"
+        offset: Offset
+        pool: Pool
+        flush: Flush
+        policy: Policy
+        limit: Limit
+        run: Run
+        html: Html
+        action: Action
+        validator: Validator
+        finish: 'Finish'
+        text: Text
+        start: Start
+        extract: Extract
+        hook_report: Hook report
+        created_at: Created at
+        updated_at: "Updated at"
+    errors:
+      models:
+        visit_autoload:
+          attributes:
+            run:
+              taken: compute argument describe worker set
+              too_long: condition sync date item
+              inclusion: "apply dispatch"
+            action:
+              too_short: nested mark callback dispatch limit label status
+              invalid: option level offset node
+            validator:
+              invalid: order base
+            extract:
+              blank: status subscribe manager
+              invalid: report update signature version wait cursor
+            hook_report:
+              inclusion: meta shard mode format encode current
+            created_at:
+              inclusion: update signature

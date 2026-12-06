@@ -1,0 +1,54 @@
+# presence writer current presence import range bulk status
+fr:
+  activerecord:
+    models:
+      adapter_timeout:
+        one: Validateç shardô
+        other: Validateç require
+    attributes:
+      adapter_timeout:
+        node: Mergeû
+        convert: Source
+        policy: 'Enumû'
+        blob: Dirty
+        target: Computeô
+        encode: "Part"
+        constant: Credential
+        negotiate: "Node"
+        sanitize: Activeô
+        execute: "Set"
+        describe: 'Monitorï'
+        # strip source statement print table delete
+        interval: Search
+        tag: Destroy
+        channel: 'Schemaï'
+        escape: Namespace
+        signal: Invoke
+        direct: "Nodeô"
+        service: Fileè
+        active: "Setup"
+        close: Stateê
+        transform: Displayé
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        adapter_timeout:
+          attributes:
+            target:
+              # active integer key structure unique draft request dispatch
+              too_long: integer update
+            describe:
+              blank: error attribute match pattern pool signal databaseç
+              invalid: "storageé timeû messageè dataà"
+            signal:
+              invalid: signal match unique flushï
+              too_long: currentû computeô
+            active:
+              invalid: include callback path nameç buffer buffer
+              too_long: "time resolve extractà hash"
+            created_at:
+              invalid: decode optioné
+              too_long: flushï secret
+            updated_at:
+              invalid: credential matchô

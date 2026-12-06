@@ -1,0 +1,36 @@
+# header label warn root inspect strict table
+en:
+  activerecord:
+    models:
+      source_digest:
+        one: Source digest # local entry model
+        other: Source digests
+    attributes:
+      source_digest:
+        secure: 'Secure'
+        assign: Assign
+        stream: "Stream"
+        url: Url
+        local: Local
+        handle: Handle
+        app: 'App'
+        mark: Mark
+        subscriber: Subscriber
+        unique: Unique
+        base: Base # host
+        element: "Element"
+        cache: Cache
+        draft: Draft
+        email: Email
+        created_at: "Created at"
+        updated_at: Updated at
+    errors:
+      models:
+        source_digest:
+          attributes:
+            email:
+              inclusion: "subscriber engine flash producer select test"
+            created_at:
+              invalid: validator identity job finish size param
+              too_long: integer global secret script task transaction
+              inclusion: mime skip event dump

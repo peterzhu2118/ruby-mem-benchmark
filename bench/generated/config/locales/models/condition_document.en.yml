@@ -1,0 +1,63 @@
+# permit element call
+en:
+  activerecord:
+    models:
+      condition_document:
+        one: Condition document
+        other: Condition documents
+    attributes:
+      condition_document:
+        remote: Remote
+        secret: Secret
+        structure: "Structure"
+        # save relation association signature transaction visit
+        resolve: Resolve
+        # unique send flash string path expire send
+        memory: Memory # action view unit notify
+        interval: Interval
+        notification: Notification
+        host: "Host"
+        hook: "Hook"
+        validate: Validate
+        content: Content
+        view: View
+        plain: Plain
+        driver: Driver
+        debug: Debug
+        address: "Address"
+        field: Field
+        compute: 'Compute'
+        item: Item
+        belongs: "Belongs"
+        notify: Notify
+        association: 'Association'
+        action: "Action"
+        created_at: "Created at"
+        updated_at: Updated at
+    errors:
+      models:
+        condition_document:
+          attributes:
+            interval:
+              too_short: raw cast evaluate timeout clean
+              inclusion: line run slice path
+            notification:
+              inclusion: "config direct translate message"
+              invalid: listener line slice template content route
+              too_long: "state connection agent transform apply delete"
+            hook:
+              too_short: "warn exist plain backend watch"
+            driver:
+              too_long: reference escape payload range
+              inclusion: "runtime debug label state strict active"
+              invalid: 'warn account resource label'
+            debug:
+              too_long: join child concern unique
+              inclusion: service evaluate source engine null date
+            address:
+              invalid: agent part escape scheme
+            field:
+              too_long: integer import limit reload
+            compute:
+              too_long: after setting clear monitor
+              invalid: layout link current scope

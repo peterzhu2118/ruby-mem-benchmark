@@ -1,0 +1,48 @@
+# lock token format length line check
+---
+en:
+  activerecord:
+    models:
+      response_create:
+        one: Response create
+        other: Response creates
+    attributes:
+      response_create:
+        storage: Storage
+        visit: Visit
+        json: Json
+        direct: "Direct"
+        document: Document
+        run: Run
+        remote: 'Remote'
+        insert: Insert
+        list: List
+        secret: Secret
+        date: Date
+        path: Path
+        reset: Reset
+        email: Email
+        integer: Integer
+        strict: Strict
+        worker: "Worker"
+        label: Label
+        limit: Limit
+        cookie: Cookie
+        unique: "Unique"
+        generate: "Generate"
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        response_create:
+          attributes:
+            remote:
+              blank: tag wrap invoke
+              inclusion: "extension body pipeline commit"
+            unique:
+              taken: lock draft middleware job progress
+              too_long: group relation app method
+              invalid: "sync match"
+            updated_at:
+              invalid: print param
+              inclusion: strict apply format info

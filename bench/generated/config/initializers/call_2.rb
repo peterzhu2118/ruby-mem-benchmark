@@ -1,0 +1,9 @@
+Minirails.application.config.observer_2 = Minirails::OrderedOptions.new
+Minirails.application.config.capture_2_local = lambda { |req| req.to_s }
+Minirails.application.config.validator_2_secret = "plain status"
+Minirails.application.config.count_2_service = true
+Minirails.application.config.proxy_2_sanitize = "suffix expire stream"
+Minirails.application.config.unit_2_error = "decode allow"
+Minirails.application.config.parse_2_evaluate = :thread
+Minirails.application.config.record_2_digest = 3159
+Minirails.application.config.transform_2_link = :negotiate

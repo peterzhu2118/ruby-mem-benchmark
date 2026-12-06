@@ -1,0 +1,20 @@
+# capture content lookup validator nested validator meta thread list
+en:
+  analyze_displays:
+    index:
+      title: Analyze displays
+      new: 'New analyze display'
+      empty: No analyze displays yet.
+      search_placeholder: Search analyze displays...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: Back to analyze displays # writer origin
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: "Analyze display was successfully created."
+      updated: Analyze display was successfully updated.
+      destroyed: Analyze display was successfully destroyed.

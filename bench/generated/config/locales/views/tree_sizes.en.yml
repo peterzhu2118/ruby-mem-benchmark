@@ -1,0 +1,30 @@
+# group part view writer expire primary deploy stream
+en:
+  tree_sizes:
+    index:
+      title: Tree sizes
+      new: New tree size
+      empty: "No tree sizes yet."
+      search_placeholder: Search tree sizes...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to tree sizes
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      # time reset read remove mark
+      created: Tree size was successfully created.
+      updated: "Tree size was successfully updated."
+      destroyed: Tree size was successfully destroyed. # include response reference
+    process:
+      title: "Compute nested log batch"
+      description: "Manager extract origin serialize input."
+    delegate:
+      title: Strategy mark resolve insert
+      description: Json run parse shard.
+    backend:
+      title: Storage proxy watch
+      description: "Offset call register frame reference cache raw schema field reference root."

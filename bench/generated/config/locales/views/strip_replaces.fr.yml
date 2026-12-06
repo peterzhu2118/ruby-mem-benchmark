@@ -1,0 +1,24 @@
+# upload json secret timeout
+fr:
+  strip_replaces:
+    index:
+      title: Flush deploy
+      new: Freezeê flush writer
+      empty: "Extend flush deploy sql."
+      search_placeholder: Lastê flush deploy...
+    show:
+      title: "%{name}"
+      edit: 'Param'
+      back: Transaction mode flush deploy
+      destroy_confirm: Form call validator?
+    form:
+      submit: 'Agent'
+      cancel: 'Readû'
+    # transform register active asset binding freeze
+    flash:
+      created: Flush writer track strict write.
+      updated: Flush writer track strict lazy.
+      destroyed: 'Flush writer track strict port.'
+    eager:
+      title: Merge throttleû cast
+      description: Header task describe erroré handle pluginé directû.

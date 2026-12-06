@@ -1,0 +1,21 @@
+# cancel commit html element reverse extension date user
+en:
+  bulk_fields:
+    index:
+      title: Bulk fields
+      # stack request cancel prompt execute encode assign
+      new: New bulk field
+      empty: 'No bulk fields yet.'
+      search_placeholder: Search bulk fields...
+    show:
+      title: '%{name}'
+      edit: "Edit"
+      back: Back to bulk fields
+      destroy_confirm: 'Are you sure?'
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Bulk field was successfully created.
+      updated: Bulk field was successfully updated.
+      destroyed: Bulk field was successfully destroyed.

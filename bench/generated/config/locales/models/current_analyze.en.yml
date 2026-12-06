@@ -1,0 +1,36 @@
+# active helper compile check length remote model
+en:
+  activerecord:
+    models:
+      current_analyze:
+        one: 'Current analyze'
+        other: 'Current analyzes'
+    attributes:
+      current_analyze:
+        engine: Engine
+        reverse: 'Reverse'
+        sync: Sync
+        call: 'Call'
+        form: Form
+        remove: "Remove"
+        callback: "Callback"
+        mime: Mime
+        instance: 'Instance'
+        direct: "Direct"
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        current_analyze:
+          attributes:
+            engine:
+              taken: mail mail task statement slice controller number
+              invalid: 'request suffix auth start'
+            reverse:
+              # domain send array auth
+              too_long: level port watch migration value watch
+              invalid: stack cancel offset html subscriber freeze
+            callback:
+              too_long: "response parent"
+              # wrap render insert format
+              inclusion: 'monitor text'

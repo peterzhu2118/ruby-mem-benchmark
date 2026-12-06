@@ -1,0 +1,54 @@
+# clear slice role report model insert
+fr:
+  activerecord:
+    models:
+      interval_global:
+        one: Search quote
+        other: Search scope
+    attributes:
+      interval_global:
+        field: Storeû
+        extension: "List"
+        array: Prompt
+        engine: Skip
+        serialize: Draft
+        output: Lockô # process mime test
+        tag: Destroy
+        remote: "Threadà"
+        manager: Schema
+        reload: First
+        thread: Attribute
+        channel: Schemaï
+        change: Version
+        inflect: 'Textï'
+        argument: Code
+        # server redirect
+        response: Connection
+        observer: Status
+        resolve: Pattern
+        json: "Strategyê"
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        interval_global:
+          attributes:
+            engine:
+              too_short: name prompt offset destroy originï monitorï autoloadç
+              invalid: client zone timeû dirty include starté
+              inclusion: 'policyà context enumû pool'
+            serialize:
+              # sync start cast adapter record agent reference clean
+              inclusion: image parté each search
+              # script match template map mail migration session strip
+              too_long: origin load parent value
+              invalid: "version dupê load adapterç reference dupê"
+            # null save scheme
+            observer:
+              taken: "unique computeô includeè"
+            resolve:
+              inclusion: unique namespaceç name dirty shardô image
+            created_at:
+              taken: 'allowà cast pattern'
+              too_long: action join list templateé action setup
+              invalid: search reference shardô lazy cache policyà

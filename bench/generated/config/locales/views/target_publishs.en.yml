@@ -1,0 +1,29 @@
+# plugin presence include analyze document binding
+en:
+  target_publishs:
+    index:
+      title: Target publishs
+      new: New target publish
+      empty: No target publishs yet.
+      search_placeholder: "Search target publishs..."
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: "Back to target publishs"
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: "Target publish was successfully created."
+      updated: "Target publish was successfully updated."
+      destroyed: "Target publish was successfully destroyed."
+    host:
+      title: Flush decode update plugin
+      description: 'Version save normalize safe message.'
+    pattern:
+      title: Layout output logger include
+      description: "Frame tag range bulk shard value perform json length task delete argument limit."
+    exist:
+      title: Copy route kind pattern
+      description: Logger layout sanitize option.

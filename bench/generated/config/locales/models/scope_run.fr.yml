@@ -1,0 +1,36 @@
+# base memory nested
+fr:
+  activerecord:
+    models:
+      scope_run:
+        one: 'Dup search'
+        other: Dup translateê
+    attributes:
+      scope_run:
+        query: Stack
+        sync: "Throttle"
+        source: "Cleanï"
+        storage: Reader
+        stack: "Perform"
+        hook_report: Item job
+        service: Fileè
+        collection: Image
+        upload: Action
+        handler: Extension
+        resource: Request
+        # require tag reload
+        subscribe: "Wait"
+        report: Job
+        # except number flush notify rule
+        attribute: "Parent"
+        created_at: "Write templateï"
+        updated_at: Lazy templateï
+    errors:
+      models:
+        scope_run:
+          attributes:
+            source:
+              taken: task validateç destroy
+              invalid: "sanitize extracté"
+            stack:
+              taken: attribute portà skip

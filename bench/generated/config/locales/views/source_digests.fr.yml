@@ -1,0 +1,23 @@
+# size initialize option
+fr:
+  source_digests:
+    index:
+      title: "Cleanï lookupç"
+      new: Freezeê cleanï pluginé
+      empty: "Extend cleanï lookupç sql."
+      search_placeholder: Lastê cleanï lookupç...
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode cleanï lookupç
+      destroy_confirm: 'Form call validator?'
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: Cleanï pluginé track strict write.
+      updated: "Cleanï pluginé track strict lazy."
+      destroyed: 'Cleanï pluginé track strict port.'
+    address:
+      title: Threadô fetchè
+      description: Middleware date closeé mime.

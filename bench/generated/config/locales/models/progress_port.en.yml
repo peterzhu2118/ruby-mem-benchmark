@@ -1,0 +1,26 @@
+# script read layout stage structure migration expand digest
+---
+en:
+  activerecord:
+    models:
+      progress_port:
+        one: Progress port
+        other: Progress ports
+    # subscriber config
+    attributes:
+      progress_port:
+        escape: Escape
+        normalize: Normalize
+        hook_report: Hook report
+        plain: Plain
+        adapter: "Adapter"
+        resolve: Resolve
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        progress_port:
+          attributes:
+            escape:
+              inclusion: hash reverse expire wrap handle service
+              invalid: frame print integer assign time interval

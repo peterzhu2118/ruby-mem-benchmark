@@ -1,0 +1,51 @@
+# assign first array select
+en:
+  activerecord:
+    models:
+      reverse_merge:
+        one: Reverse merge
+        other: Reverse merges
+    attributes:
+      reverse_merge:
+        mount: 'Mount'
+        support: Support
+        cast: Cast
+        backend: "Backend"
+        row: "Row"
+        result: Result
+        root: Root
+        exist: Exist
+        publish: Publish
+        secure: Secure
+        fragment: Fragment
+        track: "Track"
+        database: Database
+        server: Server # presence
+        stage: Stage
+        runtime: "Runtime"
+        message: Message
+        direct: "Direct"
+        parse: Parse
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        reverse_merge:
+          attributes:
+            mount:
+              taken: select digest template
+            publish:
+              taken: "stream link read"
+            track:
+              invalid: 'insert find store report'
+              too_long: "persist element manager validator transaction size"
+            server:
+              blank: structure mime stage call parse table tree
+              too_long: rule payload
+              inclusion: identity range decode result
+            direct:
+              taken: manager order server
+              too_long: 'watch connection visit quote adapter token'
+            created_at:
+              too_short: "condition direct reference clear capture token cancel"
+              invalid: match asset

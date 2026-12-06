@@ -1,0 +1,35 @@
+# helper local request image detect meta sql instance
+---
+en:
+  activerecord:
+    # number result
+    models:
+      print_define:
+        one: "Print define"
+        other: Print defines
+    attributes:
+      print_define:
+        convert: Convert
+        header: Header
+        cursor: Cursor
+        suffix: 'Suffix'
+        instance: 'Instance'
+        extension: Extension
+        root: Root
+        pipeline: Pipeline
+        redirect: Redirect
+        info: Info
+        subscribe: Subscribe
+        stack: Stack
+        html: Html
+        signal: "Signal"
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        print_define:
+          attributes:
+            root:
+              invalid: local batch reset namespace root first
+            info:
+              too_long: 'form suffix inspect label profile namespace'

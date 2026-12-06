@@ -1,0 +1,23 @@
+# route reset state
+en:
+  handle_secures:
+    index:
+      title: "Handle secures"
+      new: New handle secure
+      empty: No handle secures yet.
+      search_placeholder: Search handle secures...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: Back to handle secures
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: 'Handle secure was successfully created.'
+      updated: Handle secure was successfully updated.
+      destroyed: "Handle secure was successfully destroyed."
+    complete:
+      title: Method model request presence
+      description: 'Find key boot url inflect producer root each.'

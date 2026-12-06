@@ -1,0 +1,204 @@
+<title>Ruby Memory After Rails Boot</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  /* Layout: one column; header, chart, notes, data table. */
+  :root {
+    --surface: #fcfcfb;
+    --ink: #0b0b0b;
+    --ink-2: #52514e;
+    --muted: #898781;
+    --grid: #e1e0d9;
+    --axis: #c3c2b7;
+    --heap: #2a78d6;
+    --tip-bg: #ffffff;
+    --tip-border: #e1e0d9;
+    --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+      --grid: #2c2c2a; --axis: #383835; --heap: #3987e5;
+      --tip-bg: #242422; --tip-border: #383835; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+    --grid: #2c2c2a; --axis: #383835; --heap: #3987e5;
+    --tip-bg: #242422; --tip-border: #383835; color-scheme: dark;
+  }
+  body {
+    background: var(--surface); color: var(--ink); font-family: var(--font-body);
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 32px 48px;
+  }
+  main { max-width: 960px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px; }
+  section { display: flex; flex-direction: column; gap: 20px; }
+  h1 { font-size: 1.6rem; font-weight: 600; margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+  h2 { font-size: 1.25rem; font-weight: 600; margin: 0; text-wrap: balance; }
+  .sub { margin: 6px 0 0; color: var(--ink-2); max-width: 68ch; line-height: 1.5; }
+  .chart-scroll { overflow-x: auto; }
+  .chart { position: relative; min-width: 680px; }
+  svg { display: block; width: 100%; height: auto; font-family: var(--font-data); }
+  .tick { fill: var(--muted); font-size: 11px; }
+  .xlab { fill: var(--ink-2); font-size: 11px; }
+  .cap { fill: var(--ink); font-size: 11px; font-weight: 500; }
+  .hit { fill: transparent; cursor: default; outline: none; }
+  .hit:focus-visible { stroke: var(--ink-2); stroke-width: 1; stroke-dasharray: 3 3; }
+  .col.dim path { opacity: 0.35; }
+  .tip {
+    position: absolute; pointer-events: none; background: var(--tip-bg);
+    border: 1px solid var(--tip-border); border-radius: 6px; padding: 8px 10px;
+    font-size: 0.8rem; line-height: 1.45; box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    min-width: 200px; font-variant-numeric: tabular-nums;
+  }
+  .tip strong { display: block; margin-bottom: 4px; font-weight: 600; }
+  .tip .row { display: flex; justify-content: space-between; gap: 16px; color: var(--ink-2); }
+  .tip .row b { color: var(--ink); font-weight: 500; font-family: var(--font-data); }
+  .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px 28px; margin: 0; padding: 0; list-style: none; }
+  .notes li { min-width: 0; line-height: 1.5; color: var(--ink-2); font-size: 0.92rem; }
+  .notes b { color: var(--ink); font-weight: 600; }
+  details { border-top: 1px solid var(--grid); padding-top: 12px; }
+  summary { cursor: pointer; color: var(--ink-2); font-size: 0.9rem; }
+  summary:focus-visible { outline: 2px solid var(--heap); outline-offset: 2px; }
+  .table-scroll { overflow-x: auto; margin-top: 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+  th, td { padding: 6px 10px; text-align: right; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--muted); font-weight: 500; font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; }
+  td { font-family: var(--font-data); }
+  .foot { color: var(--muted); font-size: 0.8rem; line-height: 1.5; margin: 0; }
+</style>
+
+<main>
+  <section>
+    <header>
+      <h1>Ruby memory after a Rails-shaped boot</h1>
+      <p class="sub">Resident memory (RSS) of one process after booting a synthetic app calibrated to Rails 8.1's heap, including 331 Ruby and YAML locale files with 10.5k translations, then running 4 full GCs. The same code runs on every version. Median of 10 runs per Ruby, in MB (1 MB = 1024 kB).</p>
+    </header>
+    <div class="chart-scroll"><div class="chart" id="boot-chart"></div></div>
+    <ul class="notes">
+      <li><b>ruby-head is the lowest at 75.0 MB</b>: 18% below 4.0.10 and 23% below 1.8.7.</li>
+      <li><b>2.1.10 is the peak at 141.5 MB</b>, 89% above ruby-head.</li>
+    </ul>
+    <details>
+      <summary>Show data table</summary>
+      <div class="table-scroll"><table id="boot-table"></table></div>
+    </details>
+  </section>
+
+  <p class="foot">Linux 7.0 x86_64, glibc 2.43 malloc, GCC 15.2. All Rubies built from source the same way, run with <code>--disable-gems</code>, no YJIT, <code>ulimit -s 8192</code>. ruby-head is commit 4f9356cb01 (2026-12-06).</p>
+</main>
+
+<script>
+(function () {
+  var VERSIONS = ["1.8.7", "1.9.3", "2.0.0", "2.1.10", "2.2.10", "2.3.8", "2.4.10", "2.5.9", "2.6.10",
+    "2.7.8", "3.0.7", "3.1.7", "3.2.11", "3.3.14", "3.4.13", "4.0.10", "head"];
+
+  // [value, min, max, empty VM]
+  var BOOT = [
+    [96.9, 96.8, 96.9, 4.3], [116.2, 116.2, 116.3, 6.5], [126.9, 126.3, 126.9, 6.8], [141.5, 141.3, 141.5, 15.2],
+    [118.8, 118.6, 119.0, 15.1], [114.9, 114.9, 115.0, 15.0], [98.4, 97.5, 99.0, 14.8], [99.1, 99.0, 99.8, 15.0],
+    [98.1, 98.0, 98.2, 19.4], [99.5, 99.4, 99.5, 19.5], [96.8, 96.6, 96.8, 20.1], [100.7, 100.3, 100.8, 20.5],
+    [101.0, 100.5, 101.1, 22.0], [97.4, 96.9, 97.4, 18.7], [90.8, 90.6, 90.8, 11.2], [91.7, 91.4, 92.5, 12.0],
+    [75.0, 74.8, 75.7, 12.4]
+  ];
+  var NS = "http://www.w3.org/2000/svg";
+  function f1(v) { return v.toFixed(1); }
+
+  function drawChart(host, rows, opts) {
+    var svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", opts.label);
+    host.appendChild(svg);
+    var tip = document.createElement("div");
+    tip.className = "tip";
+    tip.hidden = true;
+    host.appendChild(tip);
+
+    var W = 920, H = 380, M = { t: 28, r: 8, b: 34, l: 46 };
+    var PW = W - M.l - M.r, PH = H - M.t - M.b;
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    function y(v) { return M.t + PH - (v / opts.yMax) * PH; }
+    function el(name, attrs, parent) {
+      var e = document.createElementNS(NS, name);
+      for (var k in attrs) e.setAttribute(k, attrs[k]);
+      (parent || svg).appendChild(e);
+      return e;
+    }
+    function topRounded(x, yTop, w, h, r) {
+      r = Math.min(r, h, w / 2);
+      return "M" + x + "," + (yTop + h) + "V" + (yTop + r) + "Q" + x + "," + yTop + " " + (x + r) + "," + yTop +
+        "H" + (x + w - r) + "Q" + (x + w) + "," + yTop + " " + (x + w) + "," + (yTop + r) + "V" + (yTop + h) + "Z";
+    }
+
+    for (var t = 0; t <= opts.yMax; t += opts.step) {
+      el("line", { x1: M.l, x2: W - M.r, y1: y(t), y2: y(t), stroke: t === 0 ? "var(--axis)" : "var(--grid)", "stroke-width": 1 });
+      el("text", { x: M.l - 8, y: y(t) + 4, "text-anchor": "end", "class": "tick" }).textContent = t;
+    }
+    el("text", { x: M.l - 8, y: M.t - 12, "text-anchor": "end", "class": "tick" }).textContent = "MB";
+
+    var band = PW / rows.length, bw = Math.round(band * 0.62);
+    var cols = [];
+    rows.forEach(function (r, i) {
+      var v = r[0], cx = M.l + band * i + band / 2, x = cx - bw / 2;
+      var g = el("g", { "class": "col" });
+      el("path", { d: topRounded(x, y(v), bw, y(0) - y(v), 4), fill: "var(--heap)" }, g);
+      el("text", { x: cx, y: y(v) - 6, "text-anchor": "middle", "class": "cap" }, g).textContent = Math.round(v) === v || v >= 200 ? Math.round(v) : f1(v);
+      el("text", { x: cx, y: H - M.b + 18, "text-anchor": "middle", "class": "xlab" }, g).textContent = VERSIONS[i];
+      var hit = el("rect", { x: M.l + band * i, y: M.t, width: band, height: PH, "class": "hit", tabindex: 0,
+        "aria-label": "Ruby " + VERSIONS[i] + ": " + f1(v) + " MB" });
+      cols.push(g);
+      function show() {
+        cols.forEach(function (c, j) { c.classList.toggle("dim", j !== i); });
+        tip.innerHTML = "<strong>Ruby " + VERSIONS[i] + "</strong>" + opts.tipRows(r).map(function (p) {
+          return '<div class="row"><span>' + p[0] + '</span><b>' + p[1] + '</b></div>';
+        }).join("");
+        tip.hidden = false;
+        var scale = host.clientWidth / W;
+        var left = cx * scale + 12;
+        if (left + tip.offsetWidth > host.clientWidth) left = cx * scale - tip.offsetWidth - 12;
+        tip.style.left = Math.max(0, left) + "px";
+        tip.style.top = (y(v) * scale - 10) + "px";
+      }
+      function hide() {
+        tip.hidden = true;
+        cols.forEach(function (c) { c.classList.remove("dim"); });
+      }
+      hit.addEventListener("mouseenter", show);
+      hit.addEventListener("focus", show);
+      hit.addEventListener("click", show);
+      hit.addEventListener("mouseleave", hide);
+      hit.addEventListener("blur", hide);
+    });
+  }
+
+  function fillTable(table, headers, rows) {
+    var thead = document.createElement("thead"), tr = document.createElement("tr");
+    headers.forEach(function (h) { var th = document.createElement("th"); th.textContent = h; tr.appendChild(th); });
+    thead.appendChild(tr);
+    table.appendChild(thead);
+    var tbody = document.createElement("tbody");
+    rows.forEach(function (cells) {
+      var row = document.createElement("tr");
+      cells.forEach(function (c) { var td = document.createElement("td"); td.textContent = c; row.appendChild(td); });
+      tbody.appendChild(row);
+    });
+    table.appendChild(tbody);
+  }
+
+  drawChart(document.getElementById("boot-chart"), BOOT, {
+    yMax: 160, step: 20,
+    label: "Column chart of RSS after boot for 17 Ruby versions, from 96.9 MB on 1.8.7 to a peak of 141.5 MB on 2.1.10 and a low of 75.0 MB on ruby-head.",
+    tipRows: function (r) {
+      return [["RSS after boot", f1(r[0]) + " MB"], ["Range over 10 runs", f1(r[1]) + "–" + f1(r[2])], ["Empty VM", f1(r[3]) + " MB"]];
+    }
+  });
+  fillTable(document.getElementById("boot-table"), ["Ruby", "RSS (MB)", "Min–max", "Empty VM (MB)"],
+    BOOT.map(function (r, i) { return [VERSIONS[i], f1(r[0]), f1(r[1]) + "–" + f1(r[2]), f1(r[3])]; }));
+
+})();
+</script>

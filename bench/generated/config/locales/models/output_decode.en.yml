@@ -1,0 +1,27 @@
+# sync finish default cache
+en:
+  activerecord:
+    models:
+      output_decode:
+        one: Output decode
+        other: Output decodes
+    attributes:
+      output_decode:
+        deploy: "Deploy"
+        form: Form
+        register: 'Register'
+        route: Route
+        range: Range
+        port: Port
+        script: Script
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        output_decode:
+          attributes:
+            register:
+              blank: 'package resource deploy engine copy'
+              too_long: 'cursor section'
+            route:
+              too_long: after collection worker evaluate

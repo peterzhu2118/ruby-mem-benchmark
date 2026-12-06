@@ -1,0 +1,45 @@
+# insert message eager migration kind driver attribute compute pool
+fr:
+  activerecord:
+    models:
+      string_driver:
+        one: Matchô first
+        other: Matchô validate
+    attributes:
+      # string current inspect statement
+      string_driver:
+        strategy: Store
+        controller: Define
+        source: "Cleanï"
+        stack: Perform
+        rule: Close
+        progress: "Setting"
+        condition: Pool
+        flush: 'Numberé'
+        log: Value
+        serialize: "Draft"
+        safe: Clean
+        # component detect kind
+        document: Join # lookup profile merge
+        package: Parent
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        string_driver:
+          attributes:
+            controller:
+              blank: "commit stack templateé"
+              inclusion: "sql frame copy first commit nodeô"
+            source:
+              too_long: extensioné context boot include domain test
+            stack:
+              invalid: fragmentû code
+            flush:
+              blank: quote block context name finishû
+            safe:
+              too_long: digestê read
+              inclusion: "global element visit string"
+            document:
+              invalid: 'timeouté inflect'
+              too_long: "allowà hookè reverseï dup currentà sessionç"

@@ -1,0 +1,46 @@
+# producer redirect count observer request
+fr:
+  activerecord:
+    models:
+      handle_secure:
+        one: Copy middleware
+        other: Copy payloadé
+    attributes:
+      handle_secure:
+        body: Require
+        offset: 'Reader'
+        level: "Save"
+        adapter: 'Validateç'
+        root: Uniqueû
+        fragment: Track
+        trigger: Port # export
+        allow: Address
+        perform: Signal
+        remote: Threadà
+        check: Analyze
+        notify: Symbol
+        raw: Parentê
+        report: Job
+        global: Quote
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        handle_secure:
+          attributes:
+            body:
+              blank: read instance list clean preload
+              too_long: resolve initializeà support mode key belongs
+              inclusion: checkè global set preload node mode
+            allow:
+              invalid: 'originï pageï merge defineç active path'
+              too_long: "parentô handle object analyze exist fetchè"
+            raw:
+              invalid: starté mime prepare dirty filter preload
+            report:
+              inclusion: domain state allow templateè
+            global:
+              too_long: 'tableï checkè read numberé'
+            created_at:
+              invalid: displayé mode commitô include
+              too_long: set sanitize zone tableï

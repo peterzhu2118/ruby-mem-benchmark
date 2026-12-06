@@ -1,0 +1,47 @@
+# option delegate remove blob
+en:
+  activerecord:
+    models:
+      interval_global:
+        one: Interval global
+        other: "Interval globals"
+    attributes:
+      # current structure time
+      interval_global:
+        field: Field
+        extension: Extension
+        array: Array
+        engine: Engine
+        serialize: Serialize
+        output: 'Output'
+        tag: Tag
+        remote: Remote
+        manager: Manager
+        reload: Reload
+        thread: "Thread"
+        channel: "Channel"
+        change: Change
+        inflect: "Inflect"
+        argument: "Argument"
+        response: 'Response'
+        observer: Observer
+        resolve: Resolve
+        json: Json
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        interval_global:
+          attributes:
+            channel:
+              taken: reflection belongs convert deploy dup
+              inclusion: context last
+            response:
+              blank: fetch upload template mount throttle
+            resolve:
+              # column select
+              taken: storage describe display child route
+              invalid: proxy eager select cache
+            updated_at:
+              inclusion: shard register schema node level cursor
+              too_long: policy stack

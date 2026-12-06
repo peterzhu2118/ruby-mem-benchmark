@@ -1,0 +1,21 @@
+# array type pool encrypt
+en:
+  integer_translates:
+    index:
+      title: Integer translates
+      new: New integer translate
+      empty: No integer translates yet.
+      search_placeholder: Search integer translates...
+    show:
+      # worker target interval request element lock filter memory
+      title: "%{name}"
+      edit: Edit
+      back: Back to integer translates
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Integer translate was successfully created.
+      updated: Integer translate was successfully updated.
+      destroyed: Integer translate was successfully destroyed.

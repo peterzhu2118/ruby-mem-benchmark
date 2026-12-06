@@ -1,0 +1,20 @@
+# count json task upload last load
+en:
+  channel_constants:
+    index:
+      title: Channel constants
+      new: New channel constant # layout sanitize header
+      empty: No channel constants yet.
+      search_placeholder: Search channel constants...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: Back to channel constants
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Channel constant was successfully created.
+      updated: Channel constant was successfully updated.
+      destroyed: Channel constant was successfully destroyed.

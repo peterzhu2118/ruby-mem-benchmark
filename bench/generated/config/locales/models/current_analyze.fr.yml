@@ -1,0 +1,28 @@
+# controller cache interval
+fr:
+  activerecord:
+    models:
+      current_analyze:
+        one: 'Testô erroré'
+        other: Testô execute
+    attributes:
+      current_analyze:
+        engine: Skip
+        reverse: Proxyû
+        sync: Throttle
+        call: Signal
+        form: Binding
+        remove: "Process"
+        callback: Templateè
+        mime: "Include"
+        instance: Evaluate
+        direct: Nodeô
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        current_analyze:
+          attributes:
+            call:
+              taken: "printû throttle cancel renderô beforeç testô include"
+              inclusion: skip adapterû

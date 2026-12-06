@@ -1,0 +1,40 @@
+# integer primary database remote item skip
+en:
+  activerecord:
+    models:
+      collection_entry:
+        one: Collection entry
+        other: "Collection entrys"
+    attributes:
+      collection_entry:
+        transform: Transform
+        email: Email
+        cache: Cache
+        range: Range
+        app: App
+        draft: Draft
+        attribute: Attribute
+        encode: "Encode"
+        content: Content
+        label: "Label"
+        output: Output # option
+        created_at: Created at
+        updated_at: 'Updated at'
+    errors:
+      models:
+        collection_entry:
+          attributes:
+            draft:
+              inclusion: session level print assign backend channel
+              too_long: 'array complete plugin log join base'
+              invalid: expand setting resource task current method
+            encode:
+              too_short: transaction notify dirty part change
+              too_long: "copy insert relation env"
+              invalid: context generate json deploy app map
+            label:
+              too_short: state app migration callback summary
+            updated_at:
+              too_long: token fetch html service
+              inclusion: digest domain
+              invalid: compile job fragment invoke host relation

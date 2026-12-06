@@ -1,0 +1,2 @@
+RESULT mode=app ruby=1.8.7 rss_kb=99172 hwm_kb=99172 rss_anon_kb=95836 rss_file_kb=3336 stack_kb=200 rss_nostack_kb=98972 pss_kb=96760 private_dirty_kb=95836 boot_ms=516 loaded_features=2211 routes=511 initializers=98 app_constants=289 tables=90 locale_files=331 i18n_leaves=10480 middlewares=26
+MODULES modules=4687 instance_methods=35292

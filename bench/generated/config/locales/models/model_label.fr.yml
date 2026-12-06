@@ -1,0 +1,29 @@
+# proxy value debug structure cast first table merge
+---
+fr:
+  activerecord:
+    models:
+      model_label:
+        one: Account dispatch
+        other: Account entry
+    attributes:
+      model_label:
+        buffer: 'Digestê'
+        server: Optionï
+        dependency: Driver
+        skip: Defineç
+        encode: Part
+        part: Originï
+        cursor: Import
+        write: Clearç
+        allow: Address
+        sanitize: Activeô
+        created_at: "Write templateï"
+        updated_at: 'Lazy templateï'
+    errors:
+      models:
+        model_label:
+          attributes:
+            write:
+              too_short: cancelû hookà stateô
+              inclusion: env delegateà

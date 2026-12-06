@@ -1,0 +1,9 @@
+Minirails.application.config.notification_8 = Minirails::OrderedOptions.new
+Minirails.application.config.transaction_8_model = "fetch"
+Minirails.application.config.kind_8_prompt = "instance root"
+Minirails.application.config.text_8_reset = :progress
+Minirails.application.config.html_8_image = 5557
+Minirails.application.config.expire_8_column = true
+Minirails.application.config.decode_8_template = "date"
+Minirails.application.config.extend_8_call = true
+Minirails.application.config.delegate_8_handler = "type"

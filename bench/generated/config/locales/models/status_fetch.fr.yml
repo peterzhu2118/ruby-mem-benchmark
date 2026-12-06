@@ -1,0 +1,66 @@
+# import payload extend namespace
+fr:
+  activerecord:
+    models:
+      status_fetch:
+        one: Model allowû
+        other: Model runtime
+    attributes:
+      status_fetch:
+        run: "Search"
+        direct: Nodeô
+        event: 'Engine'
+        negotiate: Node
+        zone: Preload
+        finish: Flushï
+        logger: Warnê
+        package: Parent
+        visit: "Countï"
+        escape: "Namespace"
+        shard: Constantà
+        normalize: Columnè
+        commit: Dataç
+        last: Flash
+        resource: "Request"
+        input: Clean
+        signal: Invoke
+        driver: First
+        header: Read
+        # define safe
+        unit: Inspecté
+        cancel: Readû
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        status_fetch:
+          attributes:
+            run:
+              inclusion: parentô invoke bulkê modeû first plain
+              invalid: logà timeoutè
+            direct:
+              invalid: 'parentê event modeû frame'
+              too_long: "prompt save script dispatch"
+            event:
+              inclusion: errorè key lazy include extension update
+              too_long: readû nodeô
+            zone:
+              taken: intervalè match displayé
+              too_long: "threadà erroré set allowà"
+            visit:
+              taken: delete bulkê extract
+            escape:
+              invalid: countï check merge integer wait credential
+            normalize:
+              taken: unique setupé middleware portà code json boot
+            input:
+              too_short: flushï channel run bodyà request
+              inclusion: "read persistç"
+            driver:
+              # cookie interval pipeline escape summary cursor track
+              too_short: load status binding source pattern
+              too_long: "secret managerô unique frame"
+            unit:
+              blank: field logà autoloadç secret event allowà wait
+              inclusion: domain itemû
+              too_long: "dup managerô save collection"

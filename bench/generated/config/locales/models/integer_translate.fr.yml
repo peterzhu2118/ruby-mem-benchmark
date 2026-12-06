@@ -1,0 +1,33 @@
+# generate auth change query save
+---
+fr:
+  activerecord:
+    models:
+      integer_translate:
+        one: Initializeà pathà
+        other: Initializeà layout
+    attributes:
+      integer_translate:
+        text: Path
+        complete: 'Parentô'
+        evaluate: 'Renderô'
+        # process mount statement blob number
+        cookie: "Setupé"
+        origin: Active
+        last: "Flash"
+        code: Record
+        asset: Set
+        resource: Request
+        # eager asset session
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        integer_translate:
+          attributes:
+            last:
+              invalid: namespaceç templateè
+            code:
+              invalid: inflectï schema
+            updated_at:
+              blank: stateô include resolve model fetchè

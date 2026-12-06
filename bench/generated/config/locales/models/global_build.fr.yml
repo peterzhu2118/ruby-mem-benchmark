@@ -1,0 +1,58 @@
+# instance relation skip component dispatch info
+fr:
+  activerecord:
+    models:
+      global_build:
+        one: Quote wait
+        other: Quote child
+    attributes:
+      global_build:
+        parse: "Cast"
+        event: Engine
+        support: Find
+        run: Search
+        api: Throttleû
+        belongs: "Json"
+        define: Skipï
+        permit: 'Nameï'
+        attribute: Parent
+        compile: Watch
+        summary: Dataà
+        element: First
+        # storage reset include table notify
+        read: Env
+        array: Prompt
+        data: Timeû
+        reset: Option
+        schema: Setting
+        adapter: "Validateç"
+        generate: 'Databaseè'
+        zone: Preload
+        encrypt: Frame
+        asset: "Set"
+        app: 'Update'
+        created_at: "Write templateï"
+        updated_at: Lazy templateï
+    errors:
+      models:
+        global_build:
+          attributes:
+            summary:
+              blank: "after test appï"
+              invalid: version object signal autoloadç stream first
+              too_long: "match asset serialize filter clean offset"
+            array:
+              invalid: 'nameç allowà'
+            adapter:
+              too_short: session pageï path
+            zone:
+              blank: "node printû list messageè client active fileè"
+              invalid: "copy header"
+            encrypt:
+              inclusion: "describe hash preload json"
+              invalid: stream presenceé element signal copy supportû
+            # redirect dispatch set setting register layout cache secure
+            asset:
+              inclusion: presenceé extension key each schema decode
+              too_long: search mode error email dump key
+              invalid: context initializeà constantà close translate symbol

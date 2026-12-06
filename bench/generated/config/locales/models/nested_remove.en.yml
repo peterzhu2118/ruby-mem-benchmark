@@ -1,0 +1,49 @@
+# change log html current mode code dump
+en:
+  activerecord:
+    models:
+      nested_remove:
+        one: "Nested remove"
+        other: 'Nested removes'
+    attributes:
+      nested_remove:
+        header: Header
+        change: Change
+        input: 'Input'
+        draft: "Draft"
+        rule: "Rule"
+        path: 'Path'
+        script: Script
+        fragment: Fragment
+        allow: Allow
+        owner: Owner
+        json: Json
+        copy: Copy
+        track: Track
+        condition: 'Condition'
+        boot: Boot
+        setup: "Setup"
+        eager: Eager
+        message: Message
+        created_at: Created at
+        updated_at: "Updated at"
+    errors:
+      models:
+        nested_remove:
+          attributes:
+            header:
+              taken: api handler close batch value
+            change:
+              too_long: package engine
+            rule:
+              too_long: "find constant import save condition source"
+            fragment:
+              inclusion: safe log pattern template # item row
+            boot:
+              too_long: "plain order node target delegate asset"
+              invalid: unit resource assign decode call change
+            message:
+              invalid: redirect extend copy join define structure
+            created_at:
+              invalid: map row subscriber upload job header
+              too_long: 'before dirty define apply string script'

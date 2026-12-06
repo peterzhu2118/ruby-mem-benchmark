@@ -1,0 +1,23 @@
+# format package lock lock filter throttle map
+en:
+  type_defines:
+    index:
+      title: Type defines
+      new: New type define
+      empty: 'No type defines yet.'
+      search_placeholder: Search type defines...
+    show:
+      title: '%{name}'
+      edit: "Edit"
+      back: Back to type defines
+      destroy_confirm: 'Are you sure?'
+    form:
+      submit: 'Save'
+      cancel: Cancel
+    flash:
+      created: Type define was successfully created.
+      updated: Type define was successfully updated.
+      destroyed: Type define was successfully destroyed.
+    json:
+      title: Normalize save dependency map
+      description: Base setting record template autoload request mail adapter lock. # primary assign default

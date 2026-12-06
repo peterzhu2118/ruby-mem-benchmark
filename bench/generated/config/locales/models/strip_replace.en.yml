@@ -1,0 +1,43 @@
+# encrypt session handler finish info
+en:
+  activerecord:
+    models:
+      strip_replace:
+        one: Strip replace
+        other: "Strip replaces"
+    attributes:
+      strip_replace:
+        serialize: Serialize
+        credential: Credential
+        collection: Collection
+        reader: "Reader"
+        query: Query
+        join: Join
+        domain: "Domain"
+        capture: "Capture"
+        page: 'Page'
+        wait: "Wait"
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        strip_replace:
+          attributes:
+            credential:
+              too_long: asset json read lazy json eager
+              invalid: upload throttle mark join
+            join:
+              blank: integer client pool object style
+              inclusion: auth pool reverse result manager concern
+            domain:
+              inclusion: slice dump warn initialize
+            capture:
+              too_long: search reset mount setup
+            page:
+              invalid: structure channel task fragment check lazy
+            # api change handle auth join
+            wait:
+              inclusion: service value inflect compile
+            updated_at:
+              blank: path argument insert cookie analyze exist timeout
+              invalid: memory remove remote event

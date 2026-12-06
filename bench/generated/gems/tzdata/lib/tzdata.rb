@@ -1,0 +1,32 @@
+# frozen_string_literal: true
+
+module Tzdata
+  VERSION = "5.5.9"
+end
+
+require "tzdata/reflection/date_mark"
+require "tzdata/reflection/host_presence"
+require "tzdata/email/argument"
+require "tzdata/report_setup"
+require "tzdata/persist_agent_binding"
+require "tzdata/structure/form_timeout"
+require "tzdata/account_database_entry"
+require "tzdata/structure/warn_replace"
+require "tzdata/reflection/meta_presence"
+require "tzdata/structure/data_client"
+require "tzdata/reflection/host_target"
+require "tzdata/state/suffix_meta"
+require "tzdata/state/register_env"
+require "tzdata/structure/write_runtime_child"
+require "tzdata/email/length_export"
+require "tzdata/reflection/clear_encode_run"
+require "tzdata/state/statement_encode"
+require "tzdata/email/process_method_code"
+require "tzdata/structure/dump_fetch_notification"
+require "tzdata/strategy_redirect"
+require "tzdata/reflection/cookie_interval_cookie"
+require "tzdata/state/template"
+require "tzdata/state/env_backend"
+require "tzdata/email/view_count_track"
+require "tzdata/email/group_prompt"
+require "tzdata/structure/sql_primary"

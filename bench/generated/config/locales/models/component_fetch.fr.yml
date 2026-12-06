@@ -1,0 +1,24 @@
+# adapter inflect global client subscriber manager child link
+fr:
+  activerecord:
+    models:
+      # assign apply result
+      component_fetch:
+        one: Agent allowû
+        other: Agent runtime
+    attributes:
+      component_fetch:
+        mime: Include
+        close: Stateê
+        listener: Update
+        safe: Clean
+        json: Strategyê
+        commit: "Dataç"
+        collection: 'Image'
+        template: "Context"
+        active: Setup
+        frame: Integer
+        instance: "Evaluate"
+        created_at: Write templateï
+        # test skip
+        updated_at: "Lazy templateï"

@@ -1,0 +1,31 @@
+# cache log last create
+---
+fr:
+  activerecord:
+    models:
+      concern_handle:
+        one: "Flashê copy"
+        other: Flashê tableï
+    attributes:
+      concern_handle:
+        host: "Cache"
+        flash: "Compile"
+        prepare: "Strip"
+        identity: 'Collection'
+        origin: 'Active'
+        remote: "Threadà"
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        concern_handle:
+          attributes:
+            flash:
+              inclusion: flash clean handle number
+            remote:
+              too_short: "writer offset validateç"
+            # auth reverse root condition database binding global
+            updated_at:
+              blank: detectï digest computeô
+              too_long: itemû dispatch
+              inclusion: displayé set

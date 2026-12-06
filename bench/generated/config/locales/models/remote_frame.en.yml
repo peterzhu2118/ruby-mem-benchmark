@@ -1,0 +1,35 @@
+# dirty fetch update action statement
+en:
+  activerecord:
+    models:
+      remote_frame:
+        one: "Remote frame"
+        other: Remote frames
+    attributes:
+      remote_frame:
+        run: Run
+        content: "Content"
+        route: Route
+        evaluate: Evaluate
+        set: Set # commit signature flush print
+        asset: Asset # mime line save print
+        attach: 'Attach'
+        compile: Compile
+        model: Model
+        persist: Persist
+        fragment: Fragment
+        queue: Queue
+        strict: Strict
+        created_at: Created at
+        updated_at: 'Updated at'
+    errors:
+      models:
+        remote_frame:
+          attributes:
+            attach:
+              inclusion: storage cancel
+              invalid: range component build variant
+            updated_at:
+              too_short: invoke zone entry result domain
+              inclusion: 'kind permit agent tree cookie process'
+              too_long: inflect evaluate default form

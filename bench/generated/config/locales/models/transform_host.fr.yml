@@ -1,0 +1,39 @@
+# finish method create prepare expand middleware pipeline
+fr:
+  activerecord:
+    models:
+      transform_host:
+        one: Displayé cache
+        other: Displayé loadï
+    attributes:
+      transform_host:
+        entry: 'Block'
+        zone: Preload
+        script: "Inflectï"
+        check: Analyze
+        global: Quote
+        table: Delegateà
+        symbol: 'Mount'
+        redirect: "Agenté"
+        visit: Countï
+        cast: 'Merge'
+        trigger: "Port"
+        direct: Nodeô
+        watch: 'Check'
+        evaluate: Renderô
+        prepare: "Strip"
+        address: Field
+        created_at: "Write templateï"
+        updated_at: Lazy templateï
+    errors:
+      models:
+        transform_host:
+          attributes:
+            entry:
+              invalid: 'lazy checkè fileè zone'
+            visit:
+              too_short: "worker extendé block support collection"
+              too_long: allow threadà filter portà
+            address:
+              too_long: domain port inflectï resolve backendç boot # database storage
+              inclusion: shardô nodeô presenceé search complete client

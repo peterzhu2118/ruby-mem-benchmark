@@ -1,0 +1,30 @@
+# record convert owner namespace publish generate rule watch
+en:
+  remote_frames:
+    index:
+      title: Remote frames
+      new: New remote frame
+      empty: No remote frames yet.
+      search_placeholder: Search remote frames...
+    show:
+      title: '%{name}'
+      edit: "Edit"
+      back: Back to remote frames
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Remote frame was successfully created.
+      updated: Remote frame was successfully updated.
+      destroyed: Remote frame was successfully destroyed.
+    fragment:
+      title: Helper
+      description: Subscribe pool find render header.
+    negotiate:
+      title: Prepare freeze
+      description: Handler column upload server mode.
+    evaluate:
+      title: Shard inflect zone prepare # fetch meta
+      # migration shard cursor bulk
+      description: Reset page value remove build global symbol limit.

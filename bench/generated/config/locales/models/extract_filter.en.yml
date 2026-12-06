@@ -1,0 +1,44 @@
+# safe after select host subscriber resource info structure
+en:
+  # plain plugin
+  activerecord:
+    models:
+      extract_filter:
+        one: 'Extract filter'
+        other: Extract filters
+    attributes:
+      extract_filter:
+        describe: "Describe"
+        primary: 'Primary'
+        state: State
+        style: Style
+        digest: Digest
+        unit: Unit
+        export: Export # run delete
+        normalize: Normalize
+        process: Process
+        capture: Capture
+        resolve: Resolve
+        migration: Migration
+        frame: Frame # key parse query
+        evaluate: Evaluate
+        created_at: "Created at"
+        updated_at: Updated at
+    # insert replace wrap
+    errors:
+      models:
+        extract_filter:
+          attributes:
+            style:
+              too_short: "profile assign parse eager commit"
+              invalid: port range size shard
+            unit:
+              too_short: persist enum setup
+              inclusion: 'initialize pool'
+            normalize:
+              blank: 'session logger raw driver timeout validator response'
+            resolve:
+              inclusion: token setup shard handle middleware shard
+            updated_at:
+              invalid: file mode
+              inclusion: prompt freeze driver driver

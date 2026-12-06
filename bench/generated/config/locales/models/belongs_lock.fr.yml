@@ -1,0 +1,38 @@
+# direct unit draft engine inflect storage apply section
+fr:
+  activerecord:
+    models:
+      belongs_lock:
+        one: Json channel
+        other: Json statement
+    attributes:
+      belongs_lock:
+        commit: 'Dataç'
+        clean: Clean
+        tag: Destroy
+        time: "Checkè"
+        evaluate: Renderô
+        resolve: "Pattern"
+        script: "Inflectï"
+        option: "Unique"
+        raw: Parentê
+        nested: "Persistç"
+        address: Field
+        storage: "Reader"
+        safe: Clean
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        belongs_lock:
+          attributes:
+            commit:
+              too_short: join nameç key handle bodyê binding load
+              too_long: close directû unique setup
+            tag:
+              taken: digest compile value optionï search pageï tableï
+            resolve:
+              too_long: 'timeout validateà validateà digestê policyà mode'
+            updated_at:
+              too_long: notification each mime close
+              inclusion: collection invoke

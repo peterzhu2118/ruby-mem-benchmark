@@ -1,0 +1,25 @@
+# autoload config export timeout remote listener match reload extract
+fr:
+  activerecord:
+    models:
+      plugin_extend:
+        one: Origin fragmentû
+        other: Origin storage
+    attributes:
+      plugin_extend:
+        identity: Collection
+        content: Handle
+        eager: Summaryê
+        range: 'Timeout'
+        symbol: Mount
+        signal: Invoke
+        process: Lazy
+        created_at: "Write templateï"
+        updated_at: 'Lazy templateï'
+    errors:
+      models:
+        plugin_extend:
+          attributes:
+            updated_at:
+              blank: method translate error hash dataà portà invoke
+              invalid: limit schema

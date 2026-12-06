@@ -1,0 +1,41 @@
+# observer write perform style prompt
+fr:
+  activerecord:
+    models:
+      migration_stage:
+        one: "Extractà policyà"
+        other: Extractà reload
+    attributes:
+      migration_stage:
+        build: Wait
+        last: Flash
+        range: "Timeout"
+        tree: "Hookà"
+        service: Fileè
+        email: Search
+        payload: Worker
+        # zone error convert condition user part
+        zone: Preload
+        logger: "Warnê"
+        import: Errorè
+        complete: Parentô
+        variant: 'Timeoutè'
+        target: Computeô
+        auth: Sanitize
+        match: Dirty
+        created_at: Write templateï
+        updated_at: Lazy templateï
+    errors:
+      models:
+        migration_stage:
+          attributes:
+            tree:
+              inclusion: record currentà observer instance
+              too_long: instance storeû
+            payload:
+              inclusion: zone object templateê lockô value threadô
+              invalid: first sanitize presenceé draft
+            created_at:
+              invalid: compile update
+              inclusion: set reader reader destroy
+              too_long: 'quote code'

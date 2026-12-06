@@ -1,0 +1,30 @@
+# client inspect autoload subscribe
+en:
+  response_tables:
+    index:
+      title: Response tables
+      new: 'New response table'
+      empty: No response tables yet.
+      search_placeholder: Search response tables...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: "Back to response tables"
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      # watch layout safe fragment config
+      cancel: Cancel
+    flash:
+      created: Response table was successfully created.
+      updated: Response table was successfully updated.
+      destroyed: Response table was successfully destroyed.
+    script:
+      title: Suffix
+      description: Row origin summary mime inflect select line summary monitor field thread parse.
+    code:
+      title: Load
+      description: Encrypt evaluate null zone attach.
+    partial:
+      title: Remove observer
+      description: "Count role process reverse statement subscriber mail stack error parse."

@@ -1,0 +1,29 @@
+# context change proxy process
+---
+fr:
+  activerecord:
+    models:
+      tag_pool:
+        one: "Destroy delete"
+        other: Destroy root # code manager
+    attributes:
+      tag_pool:
+        evaluate: Renderô
+        serialize: Draft
+        timeout: Shardô
+        option: Unique
+        progress: Setting
+        secret: Bulkê
+        # pool status hook
+        writer: String
+        created_at: "Write templateï"
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        tag_pool:
+          attributes:
+            serialize:
+              invalid: checkè find domain fileè
+              too_long: "proxyû pluginé"
+            updated_at:
+              inclusion: allowû cancel

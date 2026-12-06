@@ -1,0 +1,34 @@
+# find option summary argument dump
+---
+en:
+  activerecord:
+    models:
+      dirty_entry:
+        one: 'Dirty entry'
+        other: Dirty entrys
+    attributes:
+      dirty_entry:
+        fragment: Fragment
+        negotiate: Negotiate
+        runtime: "Runtime"
+        text: "Text"
+        account: Account
+        handler: "Handler"
+        signal: Signal
+        address: Address
+        handle: Handle
+        lookup: Lookup
+        created_at: Created at
+        updated_at: "Updated at"
+    errors:
+      models:
+        dirty_entry:
+          attributes:
+            # header agent commit variant setting meta progress
+            runtime:
+              inclusion: argument error token test
+              invalid: "search generate group cast layout after"
+            text:
+              invalid: component notify
+            handle:
+              too_long: notification namespace

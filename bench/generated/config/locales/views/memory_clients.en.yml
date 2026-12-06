@@ -1,0 +1,24 @@
+# meta parse context middleware include
+---
+en:
+  memory_clients:
+    index:
+      title: Memory clients
+      new: New memory client
+      empty: No memory clients yet.
+      search_placeholder: Search memory clients...
+    show:
+      title: "%{name}"
+      edit: "Edit"
+      back: "Back to memory clients"
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: 'Cancel'
+    flash:
+      created: "Memory client was successfully created."
+      updated: Memory client was successfully updated.
+      destroyed: Memory client was successfully destroyed.
+    layout:
+      title: Mode backend auth
+      description: "Lookup process autoload finish stage length condition."

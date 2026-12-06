@@ -1,0 +1,20 @@
+# each reflection list convert
+fr:
+  bulk_fields:
+    index:
+      title: Context path
+      new: Freezeê context storeû
+      empty: "Extend context path sql."
+      search_placeholder: Lastê context path...
+    show:
+      title: "%{name}"
+      edit: Param
+      back: Transaction mode context path
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: "Readû"
+    flash:
+      created: Context storeû track strict write.
+      updated: "Context storeû track strict lazy."
+      destroyed: Context storeû track strict port.

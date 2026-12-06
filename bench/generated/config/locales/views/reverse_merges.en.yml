@@ -1,0 +1,23 @@
+# constant expire warn preload define unit plugin backend
+---
+# client host port
+en:
+  reverse_merges:
+    index:
+      title: Reverse merges
+      new: New reverse merge
+      empty: No reverse merges yet.
+      search_placeholder: 'Search reverse merges...'
+    show:
+      # relation config length list display
+      title: '%{name}'
+      edit: 'Edit'
+      back: Back to reverse merges
+      destroy_confirm: "Are you sure?"
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Reverse merge was successfully created.
+      updated: Reverse merge was successfully updated.
+      destroyed: Reverse merge was successfully destroyed.

@@ -1,0 +1,29 @@
+# config enum controller
+en:
+  activerecord:
+    models:
+      enum_reference:
+        one: Enum reference
+        other: 'Enum references'
+    attributes:
+      enum_reference:
+        cookie: Cookie
+        result: Result
+        logger: Logger
+        nested: Nested
+        time: "Time"
+        # display fragment redirect
+        batch: Batch
+        start: Start
+        task: Task
+        signal: Signal
+        close: Close
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        enum_reference:
+          attributes:
+            time:
+              blank: version allow memory
+              inclusion: active link prompt digest

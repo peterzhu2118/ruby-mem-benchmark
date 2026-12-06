@@ -1,0 +1,34 @@
+# change deploy instance first select inflect strict summary
+en:
+  activerecord:
+    models:
+      test_result:
+        one: "Test result"
+        other: "Test results"
+    attributes:
+      test_result:
+        api: Api
+        logger: Logger
+        dirty: Dirty
+        shard: Shard
+        sql: Sql
+        number: Number
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        test_result:
+          attributes:
+            api:
+              inclusion: perform throttle runtime translate task url
+            logger:
+              inclusion: hash finish result driver section prepare
+            # meta storage binding output
+            dirty:
+              invalid: integer compute initialize queue sync task
+              # search debug structure encode finish api
+              too_long: link origin
+            sql:
+              too_short: 'collection size each mount summary'
+              too_long: tag invoke connection track
+              inclusion: "first constant"

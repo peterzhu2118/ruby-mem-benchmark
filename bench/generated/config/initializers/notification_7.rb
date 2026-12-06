@@ -1,0 +1,10 @@
+Minirails.application.config.param_7 = Minirails::OrderedOptions.new
+Minirails.application.config.except_7_strict = true
+Minirails.application.config.lazy_7_draft = 5509
+Minirails.application.config.normalize_7_lock = 5131
+Minirails.application.config.visit_7_label = lambda { |req| req.to_s }
+Minirails.application.config.extension_7_message = "commit process"
+Minirails.application.config.attach_7_nested = lambda { |req| req.to_s }
+Minirails.application.config.pool_7_match = true
+Minirails.application.config.tag_7_flush = lambda { |req| req.to_s }
+Minirails.application.config.strict_7_port = true

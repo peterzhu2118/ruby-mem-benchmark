@@ -1,0 +1,30 @@
+# status exist delegate action run document pool
+en:
+  setup_orders:
+    index:
+      title: Setup orders
+      new: New setup order # change
+      empty: No setup orders yet.
+      search_placeholder: Search setup orders...
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: Back to setup orders
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: "Setup order was successfully created."
+      updated: Setup order was successfully updated.
+      destroyed: Setup order was successfully destroyed.
+    # buffer store
+    string:
+      title: Group target slice
+      description: "Suffix null adapter freeze account call instance database driver send root domain."
+    include:
+      title: "Document"
+      description: Perform channel namespace prepare input element load.
+    define:
+      title: Domain record preload fragment
+      description: "Sql template extend execute skip option find migration scheme fragment transform strip compile."

@@ -1,0 +1,28 @@
+# strip nested time offset
+---
+en:
+  section_groups:
+    index:
+      title: Section groups
+      new: New section group
+      empty: No section groups yet.
+      search_placeholder: "Search section groups..."
+    show:
+      title: "%{name}"
+      edit: Edit
+      back: "Back to section groups"
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Section group was successfully created.
+      updated: Section group was successfully updated.
+      destroyed: Section group was successfully destroyed.
+    count:
+      # export freeze preload
+      title: Store namespace policy
+      description: Secure block server record.
+    redirect:
+      title: Level
+      description: "Exist producer job find zone config autoload redirect cursor copy extension."

@@ -1,0 +1,29 @@
+# meta tag subscribe
+en:
+  compute_stores:
+    index:
+      title: Compute stores
+      new: New compute store
+      empty: "No compute stores yet."
+      search_placeholder: Search compute stores...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: Back to compute stores
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: "Cancel"
+    flash:
+      created: Compute store was successfully created.
+      updated: Compute store was successfully updated.
+      destroyed: "Compute store was successfully destroyed."
+    producer:
+      title: Page
+      description: 'Image structure url delegate sanitize address origin header track payload date.'
+    build:
+      title: Host part print column
+      description: Pool host association decode.
+    replace:
+      title: Perform event read
+      description: Backend helper reference session.

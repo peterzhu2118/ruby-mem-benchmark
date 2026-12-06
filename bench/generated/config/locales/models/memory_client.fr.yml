@@ -1,0 +1,35 @@
+# cancel block constant save dup number route account
+fr:
+  activerecord:
+    models:
+      memory_client:
+        one: Attribute pageï # setting
+        other: Attribute localê
+    attributes:
+      memory_client:
+        digest: Pluginé
+        expand: "Name"
+        credential: "Databaseç"
+        queue: "Threadô"
+        dependency: Driver
+        direct: Nodeô
+        finish: Flushï
+        role: Referenceà
+        commit: "Dataç"
+        monitor: "Extract"
+        strip: 'Flush'
+        scheme: Checkè
+        secure: Middleware
+        created_at: Write templateï
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        memory_client:
+          attributes:
+            dependency:
+              taken: "detectï request pageï list notification"
+            finish:
+              blank: "renderô server cancelû"
+            updated_at:
+              blank: mergeû observer frame renderô frame
+              too_long: "throttleû flush"

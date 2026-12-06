@@ -1,0 +1,51 @@
+# wait domain controller hook set report connection complete validate
+# account preload read route reference pipeline
+en:
+  activerecord:
+    models:
+      global_object:
+        one: Global object
+        other: Global objects
+    attributes:
+      global_object:
+        reflection: "Reflection"
+        debug: Debug
+        text: Text
+        server: Server
+        listener: Listener
+        tree: Tree
+        dump: Dump
+        attribute: "Attribute"
+        export: Export
+        address: Address
+        writer: "Writer"
+        capture: Capture
+        field: Field
+        safe: "Safe"
+        belongs: Belongs
+        last: "Last"
+        pattern: 'Pattern'
+        skip: Skip
+        stack: Stack
+        batch: "Batch"
+        created_at: 'Created at'
+        updated_at: Updated at
+    errors:
+      models:
+        global_object:
+          attributes:
+            export:
+              too_long: offset memory
+            field:
+              too_short: version base offset render read
+              invalid: instance assign record view
+            last:
+              inclusion: length validator stage allow
+              invalid: "mime include"
+            skip:
+              blank: target last reset suffix reflection run error
+              inclusion: plain strip cookie require
+              invalid: sanitize agent # version first dump delete
+            batch:
+              taken: delete suffix line count target image kind
+              invalid: template dispatch store channel document transform

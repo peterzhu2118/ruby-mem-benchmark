@@ -1,0 +1,59 @@
+# address commit extract transform
+en:
+  activerecord:
+    models:
+      version_route:
+        one: Version route # code domain
+        other: Version routes
+    attributes:
+      version_route:
+        writer: Writer
+        trigger: Trigger
+        compile: 'Compile'
+        policy: Policy
+        channel: Channel
+        component: Component
+        view: 'View'
+        debug: Debug
+        close: Close
+        mark: Mark
+        message: 'Message'
+        payload: "Payload"
+        raw: Raw # mark
+        secret: "Secret"
+        info: Info
+        invoke: Invoke
+        html: 'Html'
+        line: Line
+        created_at: Created at
+        updated_at: "Updated at"
+    errors:
+      models:
+        version_route:
+          attributes:
+            compile:
+              taken: dirty result email
+              too_long: inspect json inflect create writer key
+              invalid: slice validate
+            policy:
+              inclusion: send constant option presence middleware observer
+              invalid: time mime resource method mark primary # data
+            view:
+              too_long: role script status date report search
+            debug:
+              inclusion: detect limit each config
+              too_long: lazy support
+            mark:
+              too_short: "mode describe target structure publish"
+              too_long: listener data
+              invalid: output hash resource serialize parent script
+            secret:
+              taken: stage evaluate autoload notification belongs integer element
+              invalid: fragment copy
+            info:
+              invalid: root list data reader global create
+              too_long: frame target
+            created_at:
+              blank: expand belongs find # credential agent
+              invalid: "prompt helper"
+              too_long: structure writer

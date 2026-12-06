@@ -1,0 +1,32 @@
+# prepare require source
+en:
+  collection_entrys:
+    index:
+      title: Collection entrys
+      new: New collection entry
+      empty: No collection entrys yet.
+      search_placeholder: Search collection entrys...
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: Back to collection entrys
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Collection entry was successfully created.
+      updated: "Collection entry was successfully updated."
+      destroyed: Collection entry was successfully destroyed. # lookup subscribe section translate
+    bulk:
+      title: User middleware
+      description: Driver delegate storage interval fetch logger handle result layout page reverse stream active upload.
+    database:
+      title: Describe
+      description: 'Presence store signal replace preload base storage collection template line env interval.'
+    html:
+      title: Auth
+      description: Search reader map engine option server runtime collection runtime task cast statement.
+    strict:
+      title: Secret
+      description: Wrap asset apply slice skip logger save request exist setting after.

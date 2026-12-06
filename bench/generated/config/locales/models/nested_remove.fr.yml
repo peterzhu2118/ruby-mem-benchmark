@@ -1,0 +1,46 @@
+# owner update strict component belongs method error global frame
+fr:
+  activerecord:
+    models:
+      nested_remove:
+        one: Persistç process
+        other: "Persistç default"
+    attributes:
+      nested_remove:
+        header: 'Read'
+        change: Version
+        input: Clean
+        draft: Asset
+        rule: 'Close'
+        path: Include
+        script: Inflectï
+        fragment: Track
+        allow: "Address"
+        owner: Tableï
+        json: Strategyê
+        copy: "Preload"
+        track: "Variant"
+        condition: Pool
+        boot: Import
+        setup: Observer
+        eager: Summaryê
+        message: Test
+        created_at: "Write templateï"
+        updated_at: "Lazy templateï"
+    errors:
+      models:
+        nested_remove:
+          attributes:
+            owner:
+              blank: code pluginé pattern evaluate versionô
+              inclusion: draft raw
+            json:
+              invalid: search record
+            condition:
+              inclusion: after agenté cursor optionè
+              too_long: "unique dump include warnê object json"
+            setup:
+              taken: fetch server namespace clean presence
+              inclusion: "key digestê dupê originï resolve currentà"
+            created_at:
+              inclusion: "string parté agent mime"

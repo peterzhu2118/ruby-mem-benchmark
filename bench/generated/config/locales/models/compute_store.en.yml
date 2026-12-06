@@ -1,0 +1,44 @@
+# policy structure invoke
+en:
+  activerecord:
+    models:
+      compute_store:
+        one: "Compute store"
+        other: "Compute stores"
+    attributes:
+      compute_store:
+        upload: Upload
+        tree: "Tree"
+        table: Table
+        dump: Dump
+        offset: Offset
+        hook_report: 'Hook report'
+        dependency: 'Dependency'
+        part: "Part"
+        read: Read
+        profile: Profile
+        commit: Commit
+        param: Param
+        complete: "Complete"
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        compute_store:
+          attributes:
+            tree:
+              invalid: root suffix runtime domain
+            hook_report:
+              taken: encode controller migration api action shard type
+              inclusion: mail link pattern model
+            profile:
+              blank: throttle client origin header secret check prompt # response node progress
+              inclusion: draft write remove pipeline read document
+            commit:
+              too_long: quote wait buffer sync define runtime
+            param:
+              inclusion: handler allow length extend
+            complete:
+              too_long: escape item warn owner track transaction
+              invalid: transform monitor direct offset debug interval
+              inclusion: null publish invoke cancel

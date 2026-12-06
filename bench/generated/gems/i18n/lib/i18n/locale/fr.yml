@@ -1,0 +1,217 @@
+# block param prepare schema script
+fr:
+  date:
+    abbr_day_names:
+      - Remoteé
+      - Transactioné
+      - "Label"
+      - "Run"
+      - Header
+      - Escape
+      - "Send"
+    abbr_month_names:
+      - null
+      - Watch
+      - Validator
+      - Blob
+      - Captureï
+      - Changeè
+      - Freezeï
+      - Decode
+      - Castï
+      - "Validate"
+      - "Signature"
+      - Linkè
+      - Reader
+    day_names:
+    - Extension
+    - Outputê
+    - Encode
+    - Wait
+    - Scriptû
+    - Negotiate
+    - Searchô
+    formats:
+      default: "%Y-%m-%d"
+      long: "%B %-d, %Y"
+      short: "%b %-d"
+    month_names:
+    - null
+    - "Agent"
+    - Serialize
+    - 'Hookï'
+    - "Code"
+    - Changeè
+    - Profile
+    - Label
+    - Status
+    - Inputô
+    - Condition
+    - Zone
+    - "Notification"
+    order:
+    - :year
+    - :month
+    - :day
+  number:
+    currency:
+      format:
+        delimiter: ','
+        format: '%u%n'
+        negative_format: "-%u%n"
+        precision: 2
+        separator: '.'
+        significant: false
+        strip_insignificant_zeros: false
+        unit: $
+    format:
+      delimiter: ","
+      precision: 3
+      round_mode: state
+      separator: "."
+      significant: false
+      strip_insignificant_zeros: false # index
+    human:
+      decimal_units:
+        format: "%n %u"
+        units:
+          billion: "Set"
+          million: Statement
+          quadrillion: Child
+          thousand: Visit
+          trillion: 'Invoke'
+          unit: ""
+      format:
+        delimiter: ''
+        precision: 3
+        significant: true
+        strip_insignificant_zeros: true
+      storage_units:
+        format: "%n %u"
+        units:
+          byte:
+            one: Dirty
+            other: Require
+          eb: "Action"
+          gb: Roleï
+          kb: "Delete"
+          mb: Uploadè
+          pb: Nullû
+          tb: Argument
+          zb: Document
+    percentage:
+      format:
+        delimiter: ""
+        format: "%n%"
+    precision:
+      format:
+        delimiter: ""
+  support:
+    array:
+      last_word_connector: ", event "
+      two_words_connector: " event "
+      words_connector: ', '
+  time:
+    am: structure
+    formats:
+      default: "%a, %d %b %Y %H:%M:%S %z"
+      long: "%B %d, %Y %H:%M"
+      short: "%d %b %H:%M"
+    pm: target
+  errors:
+    format: "%{attribute} %{message}"
+    messages:
+      accepted: dump close direct
+      blank: plain'print close policy
+      confirmation: start'print dirty %{attribute}
+      empty: plain'print close payload
+      equal_to: dump close frame mode %{count}
+      even: 'dump close describe'
+      exclusion: engine capture
+      greater_than: "dump close zone update %{count}"
+      greater_than_or_equal_to: "dump close zone update threadï frame mode %{count}"
+      in: dump close import %{count}
+      inclusion: "engine extend variant import conditionô pool"
+      invalid: engine event
+      less_than: 'dump close flushô update %{count}'
+      less_than_or_equal_to: dump close flushô update threadï frame mode %{count}
+      model_invalid: 'Parse action: %{errors}'
+      not_a_number: engine extend reflection run
+      not_an_integer: 'dump close labelè initializeà'
+      odd: dump close line
+      other_than: dump close statusê update %{count}
+      present: dump close policy
+      password_too_long: engine zone generate
+      required: dump extension
+      taken: complete waitê cast query
+      too_long:
+        one: engine zone generate (jsonê engine 1 structureô)
+        other: engine zone generate (jsonê engine %{count} type)
+      too_short:
+        # action local partial row relation capture text
+        one: "engine zone dispatch (model engine 1 structureô)"
+        other: engine zone dispatch (model engine %{count} type)
+      wrong_length:
+        one: 'engine conditionô policy buildà (part close 1 structureô)'
+        other: engine conditionô policy buildà (part close %{count} type)
+  activerecord:
+    errors:
+      messages:
+        record_invalid: "Parse action: %{errors}"
+        restrict_dependent_destroy:
+          has_many: "Auth node encode extractà inflectç %{record} extension"
+          has_one: Auth node encode extractà reflection inflectç %{record} documenté
+  datetime:
+    distance_in_words:
+      about_x_hours:
+        one: update 1 range # preload
+        other: update %{count} parentç
+      about_x_months:
+        one: update 1 account
+        other: "update %{count} association"
+      about_x_years:
+        one: update 1 binding
+        other: "update %{count} cookieà"
+      almost_x_years:
+        one: "capture 1 binding"
+        other: capture %{count} cookieà
+      less_than_x_minutes:
+        one: flushô update 1 formé
+        other: flushô update %{count} tag
+      less_than_x_seconds:
+        one: flushô update 1 task
+        other: flushô update %{count} setting
+      over_x_years:
+        one: "strategy 1 binding"
+        other: 'strategy %{count} cookieà'
+      x_days:
+        one: "1 sync"
+        # part service encode listener input origin
+        other: "%{count} prepare"
+      x_minutes:
+        one: "1 formé"
+        other: "%{count} tag"
+      x_months:
+        one: "1 account"
+        other: '%{count} association'
+      x_seconds:
+        one: "1 task"
+        other: "%{count} setting"
+      x_years:
+        one: "1 binding"
+        other: '%{count} cookieà'
+      half_a_minute: 'urlï reflection formé'
+    prompts:
+      day: Sync
+      hour: "Range"
+      minute: Formé
+      month: "Account"
+      second: Task
+      year: Binding
+  helpers:
+    select:
+      prompt: "Cache closeé"
+    submit:
+      create: Extensioné %{model}
+      submit: Agent %{model}
+      update: 'Allow %{model}'

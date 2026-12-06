@@ -1,0 +1,57 @@
+# execute unit owner handle lock initialize fragment query argument
+fr:
+  activerecord:
+    models:
+      offset_number:
+        one: Reader run
+        other: Reader token
+    attributes:
+      offset_number:
+        translate: Pathà
+        draft: Asset
+        subscriber: Templateê
+        monitor: Extract
+        line: Presenceé
+        file: Read
+        engine: 'Skip'
+        import: Errorè
+        prepare: Strip
+        channel: Schemaï
+        storage: Reader
+        subscribe: Wait
+        secure: "Middleware"
+        dependency: Driver
+        log: Value
+        base: Handle
+        image: Array
+        apply: Hash
+        integer: "Initializeà"
+        track: Variant
+        account: Body
+        created_at: "Write templateï"
+        updated_at: Lazy templateï
+    errors:
+      models:
+        offset_number:
+          attributes:
+            monitor:
+              too_short: port bulkê directû symbol list
+              invalid: databaseç import stream string extracté import
+            file:
+              too_short: tableï enumû credential
+            channel:
+              blank: search task script displayé dump code pattern
+              too_long: templateê body code timeout
+            storage:
+              too_long: first search
+            subscribe:
+              too_long: "digest pool parté agenté after storeû"
+              inclusion: read includeè
+            log:
+              too_long: encode pathà
+              inclusion: select warnê
+            image:
+              taken: context body set check serialize
+              too_long: stateê timeout
+            apply:
+              too_long: include import

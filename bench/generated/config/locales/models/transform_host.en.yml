@@ -1,0 +1,43 @@
+# draft escape clean attach data remove layout timeout structure
+en:
+  activerecord:
+    models:
+      transform_host:
+        one: Transform host
+        other: Transform hosts
+    attributes:
+      transform_host:
+        entry: "Entry"
+        zone: Zone
+        script: Script
+        check: Check
+        global: Global
+        table: Table
+        symbol: Symbol
+        redirect: Redirect
+        visit: Visit
+        cast: Cast
+        trigger: Trigger
+        direct: Direct
+        watch: Watch
+        evaluate: Evaluate
+        prepare: "Prepare"
+        address: Address
+        created_at: "Created at"
+        updated_at: Updated at
+    errors:
+      models:
+        transform_host:
+          attributes:
+            script:
+              # dependency change info
+              too_short: root capture api finish run
+              invalid: "expand flush"
+            table:
+              too_long: entry connection
+            cast:
+              blank: argument validate remote display subscribe identity allow
+              inclusion: sanitize shard extension pipeline
+            address:
+              taken: child default test expire record client decode
+              invalid: "level trigger"

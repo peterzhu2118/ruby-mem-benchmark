@@ -1,0 +1,32 @@
+# param json fetch send
+fr:
+  handle_secures:
+    index:
+      title: Copy payloadé
+      new: Freezeê copy middleware
+      empty: Extend copy payloadé sql.
+      search_placeholder: "Lastê copy payloadé..."
+    show:
+      title: "%{name}"
+      edit: 'Param'
+      back: "Transaction mode copy payloadé"
+      destroy_confirm: "Form call validator?"
+    form:
+      submit: Agent
+      cancel: "Readû"
+    flash:
+      created: Copy middleware track strict write.
+      updated: Copy middleware track strict lazy.
+      destroyed: "Copy middleware track strict port."
+    page:
+      title: Describe first
+      description: "Supportû cancelû collection prepare templateé zone buffer."
+    job:
+      title: Job parentê
+      description: "Templateé flushï set digestê first preload."
+    timeout:
+      title: "Computeô"
+      description: Wait notification integer draft.
+    key:
+      title: Intervalè
+      description: Erroré parent optionï throttle timeout decode blockç summaryê match.

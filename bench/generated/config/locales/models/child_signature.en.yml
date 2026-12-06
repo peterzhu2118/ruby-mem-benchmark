@@ -1,0 +1,63 @@
+# strategy handler package reverse
+en:
+  activerecord:
+    models:
+      child_signature:
+        one: Child signature
+        other: Child signatures
+    attributes:
+      child_signature:
+        page: Page
+        finish: Finish
+        backend: Backend
+        encode: 'Encode'
+        flush: Flush
+        meta: Meta
+        join: Join
+        mime: 'Mime'
+        boot: Boot
+        date: Date
+        stage: Stage
+        host: Host
+        # node asset collection debug
+        output: "Output"
+        resolve: 'Resolve'
+        package: "Package"
+        variant: Variant
+        agent: Agent
+        sync: Sync
+        encrypt: "Encrypt"
+        tag: Tag
+        argument: Argument
+        nested: "Nested"
+        connection: "Connection"
+        register: Register
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        child_signature:
+          attributes:
+            page:
+              blank: "database after process reload package"
+              inclusion: 'cookie define'
+              invalid: "summary change autoload unique"
+            backend:
+              too_short: "profile handler flush"
+              invalid: kind dependency
+            # sql compile producer address parent plain
+            mime:
+              invalid: build upload
+              inclusion: signal value convert notification
+              too_long: inflect version relation signature deploy shard
+            stage:
+              invalid: flash code
+              too_long: mark suffix cursor lookup
+              inclusion: collection response
+            host:
+              invalid: 'source save flush boot'
+            nested:
+              too_short: blob destroy target
+              invalid: script attribute
+            connection:
+              too_long: validator dump

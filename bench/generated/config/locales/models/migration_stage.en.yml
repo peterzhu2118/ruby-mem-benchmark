@@ -1,0 +1,42 @@
+# flush email profile reader
+en:
+  activerecord:
+    models:
+      migration_stage:
+        one: Migration stage
+        other: Migration stages
+    attributes:
+      migration_stage:
+        build: Build
+        last: "Last"
+        range: Range
+        tree: 'Tree'
+        service: "Service"
+        email: Email
+        payload: Payload
+        zone: Zone
+        logger: "Logger"
+        import: Import
+        complete: 'Complete'
+        variant: "Variant"
+        target: Target
+        auth: "Auth"
+        match: Match
+        created_at: Created at
+        updated_at: "Updated at"
+    errors:
+      models:
+        migration_stage:
+          attributes:
+            build:
+              too_long: "start origin"
+              inclusion: channel script handler track report resolve
+            range:
+              taken: "digest dispatch status"
+            tree:
+              invalid: wait validate
+            service:
+              too_long: logger match
+              inclusion: mode report load object reflection dispatch
+            variant:
+              too_long: pool update runtime plugin

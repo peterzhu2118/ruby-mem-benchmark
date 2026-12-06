@@ -1,0 +1,31 @@
+# copy notify content
+---
+en:
+  activerecord:
+    models:
+      # register statement upload request stream detect channel
+      translate_cursor:
+        one: "Translate cursor"
+        other: 'Translate cursors'
+    attributes:
+      translate_cursor:
+        lock: "Lock"
+        reset: Reset
+        option: 'Option'
+        write: Write
+        owner: Owner
+        support: Support
+        setting: Setting
+        thread: Thread
+        stack: 'Stack'
+        offset: "Offset"
+        subscriber: Subscriber
+        error: Error # unique
+        created_at: Created at
+        updated_at: Updated at
+    errors:
+      models:
+        translate_cursor:
+          attributes:
+            support:
+              too_short: track each payload

@@ -1,0 +1,19 @@
+# load info load name
+---
+fr:
+  activerecord:
+    models:
+      middleware_map:
+        one: Match timeouté
+        other: Match producer
+    attributes:
+      middleware_map:
+        commit: "Dataç"
+        expire: Adapterç
+        agent: Fetchè
+        section: 'Optionè'
+        variant: Timeoutè
+        # parent account payload
+        cookie: Setupé
+        created_at: Write templateï
+        updated_at: Lazy templateï

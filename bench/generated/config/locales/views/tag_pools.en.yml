@@ -1,0 +1,20 @@
+# row buffer client copy partial slice task extension encrypt
+en:
+  tag_pools:
+    index:
+      title: 'Tag pools'
+      new: New tag pool
+      empty: No tag pools yet.
+      search_placeholder: 'Search tag pools...'
+    show:
+      title: '%{name}'
+      edit: Edit
+      back: Back to tag pools
+      destroy_confirm: Are you sure?
+    form:
+      submit: Save
+      cancel: Cancel
+    flash:
+      created: Tag pool was successfully created.
+      updated: Tag pool was successfully updated.
+      destroyed: Tag pool was successfully destroyed.

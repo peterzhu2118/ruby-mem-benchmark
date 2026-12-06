@@ -1,0 +1,27 @@
+# label timeout partial client code body
+fr:
+  section_groups:
+    index:
+      title: "Optionè bodyé"
+      new: "Freezeê optionè assign"
+      empty: "Extend optionè bodyé sql."
+      search_placeholder: Lastê optionè bodyé...
+    show:
+      title: '%{name}'
+      edit: Param
+      back: Transaction mode optionè bodyé
+      destroy_confirm: Form call validator?
+    form:
+      submit: Agent
+      cancel: Readû
+    flash:
+      created: Optionè assign track strict write.
+      updated: Optionè assign track strict lazy.
+      destroyed: "Optionè assign track strict port."
+    manager:
+      title: Key inspecté require cleanï
+      # attribute limit query
+      description: Strip read signalê frame date dump.
+    flush:
+      title: Setup
+      description: Testô dirty dataà databaseè sql array env source.
