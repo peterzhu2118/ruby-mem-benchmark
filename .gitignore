@@ -7,3 +7,7 @@
 
 # Per-commit miniruby builds from bisecting ruby-head vs 4.0
 /build/bisect/
+
+# ruby-bench checkout used by bench/railsbench.rb
+/build/ruby-bench/
+/results/railsbench/tmp/

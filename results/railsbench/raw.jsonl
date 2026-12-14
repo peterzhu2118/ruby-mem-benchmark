@@ -1,0 +1,25 @@
+{"name":"3.2.11","rss_mib":118.9,"hwm_mib":118.6,"time_ms":1150,"description":"ruby 3.2.11 (2026-03-27 revision 5483bfc1ae) [x86_64-linux]","iteration":0}
+{"name":"3.3.14","rss_mib":114.7,"hwm_mib":116.6,"time_ms":1160,"description":"ruby 3.3.14 (2026-11-19 revision f4c37f481b) [x86_64-linux]","iteration":0}
+{"name":"3.4.13","rss_mib":104.3,"hwm_mib":104.5,"time_ms":1141,"description":"ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]","iteration":0}
+{"name":"4.0.10","rss_mib":114.4,"hwm_mib":114.4,"time_ms":1145,"description":"ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]","iteration":0}
+{"name":"4.1.0-preview2","rss_mib":95.9,"hwm_mib":96.0,"time_ms":1075,"description":"ruby 4.1.0preview2 (2026-12-06T15:41:27Z main 1612762785) +PRISM [x86_64-linux]","iteration":0}
+{"name":"3.2.11","rss_mib":118.0,"hwm_mib":119.2,"time_ms":1138,"description":"ruby 3.2.11 (2026-03-27 revision 5483bfc1ae) [x86_64-linux]","iteration":1}
+{"name":"3.3.14","rss_mib":113.8,"hwm_mib":115.4,"time_ms":1153,"description":"ruby 3.3.14 (2026-11-19 revision f4c37f481b) [x86_64-linux]","iteration":1}
+{"name":"3.4.13","rss_mib":103.9,"hwm_mib":104.1,"time_ms":1136,"description":"ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]","iteration":1}
+{"name":"4.0.10","rss_mib":114.4,"hwm_mib":114.4,"time_ms":1103,"description":"ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]","iteration":1}
+{"name":"4.1.0-preview2","rss_mib":95.3,"hwm_mib":95.4,"time_ms":1094,"description":"ruby 4.1.0preview2 (2026-12-06T15:41:27Z main 1612762785) +PRISM [x86_64-linux]","iteration":1}
+{"name":"3.2.11","rss_mib":118.1,"hwm_mib":119.6,"time_ms":1147,"description":"ruby 3.2.11 (2026-03-27 revision 5483bfc1ae) [x86_64-linux]","iteration":2}
+{"name":"3.3.14","rss_mib":113.6,"hwm_mib":115.2,"time_ms":1151,"description":"ruby 3.3.14 (2026-11-19 revision f4c37f481b) [x86_64-linux]","iteration":2}
+{"name":"3.4.13","rss_mib":104.4,"hwm_mib":104.5,"time_ms":1139,"description":"ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]","iteration":2}
+{"name":"4.0.10","rss_mib":113.9,"hwm_mib":113.9,"time_ms":1093,"description":"ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]","iteration":2}
+{"name":"4.1.0-preview2","rss_mib":97.3,"hwm_mib":97.3,"time_ms":1071,"description":"ruby 4.1.0preview2 (2026-12-06T15:41:27Z main 1612762785) +PRISM [x86_64-linux]","iteration":2}
+{"name":"3.2.11","rss_mib":118.6,"hwm_mib":119.8,"time_ms":1149,"description":"ruby 3.2.11 (2026-03-27 revision 5483bfc1ae) [x86_64-linux]","iteration":3}
+{"name":"3.3.14","rss_mib":114.0,"hwm_mib":115.7,"time_ms":1161,"description":"ruby 3.3.14 (2026-11-19 revision f4c37f481b) [x86_64-linux]","iteration":3}
+{"name":"3.4.13","rss_mib":103.7,"hwm_mib":103.9,"time_ms":1118,"description":"ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]","iteration":3}
+{"name":"4.0.10","rss_mib":114.2,"hwm_mib":114.2,"time_ms":1100,"description":"ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]","iteration":3}
+{"name":"4.1.0-preview2","rss_mib":95.8,"hwm_mib":95.8,"time_ms":1089,"description":"ruby 4.1.0preview2 (2026-12-06T15:41:27Z main 1612762785) +PRISM [x86_64-linux]","iteration":3}
+{"name":"3.2.11","rss_mib":117.9,"hwm_mib":118.8,"time_ms":1163,"description":"ruby 3.2.11 (2026-03-27 revision 5483bfc1ae) [x86_64-linux]","iteration":4}
+{"name":"3.3.14","rss_mib":115.5,"hwm_mib":117.2,"time_ms":1146,"description":"ruby 3.3.14 (2026-11-19 revision f4c37f481b) [x86_64-linux]","iteration":4}
+{"name":"3.4.13","rss_mib":104.3,"hwm_mib":104.4,"time_ms":1153,"description":"ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]","iteration":4}
+{"name":"4.0.10","rss_mib":116.0,"hwm_mib":116.0,"time_ms":1120,"description":"ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]","iteration":4}
+{"name":"4.1.0-preview2","rss_mib":96.7,"hwm_mib":96.7,"time_ms":1087,"description":"ruby 4.1.0preview2 (2026-12-06T15:41:27Z main 1612762785) +PRISM [x86_64-linux]","iteration":4}

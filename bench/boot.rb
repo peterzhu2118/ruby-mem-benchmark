@@ -7,7 +7,7 @@
 # Boots the app (see app_boot.rb), then runs a few full GCs and reports
 # memory of the single booted process from /proc.
 #
-# Runs unmodified on Ruby 1.8.7 .. ruby-head: no stdlib, no extensions.
+# Runs unmodified on Ruby 1.8.7 .. 4.1: no stdlib, no extensions.
 
 BENCH_T0 = Time.now
 BENCH_ROOT = File.expand_path(File.dirname(__FILE__))

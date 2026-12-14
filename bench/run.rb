@@ -14,7 +14,6 @@ SCRIPT = File.join(ROOT, "bench", "boot.rb")
 MODES = %w(baseline app)
 
 def version_key(name)
-  return [99] if name == "head"
   name.scan(/\d+/).map(&:to_i)
 end
 
@@ -81,9 +80,8 @@ summary = rubies.map do |name, ruby|
   row
 end
 
-head_commit = File.exist?(File.join(ROOT, "build", "head-commit.txt")) ? File.read(File.join(ROOT, "build", "head-commit.txt")).strip : nil
 File.write(File.join(ROOT, "results", "summary.json"),
-           JSON.pretty_generate("iterations" => iterations, "head_commit" => head_commit,
+           JSON.pretty_generate("iterations" => iterations,
                                 "host" => `uname -srm`.strip, "rubies" => summary))
 
 mb = lambda { |kb| kb ? format("%.1f", kb / 1024.0) : "-" }

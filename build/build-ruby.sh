@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 # Build one Ruby version from source into ../rubies/<name>.
-# Usage: build-ruby.sh <version>        e.g. 1.8.7-p374, 3.4.13, 4.0.10
-#        build-ruby.sh head [<sha>]     latest commit on ruby/ruby master
+# Usage: build-ruby.sh <version>        e.g. 1.8.7-p374, 4.0.10, 4.1.0-preview2
 #
 # Every Ruby is built with the same host toolchain and the same malloc (glibc),
 # so memory differences come from the interpreter, not the build environment.
@@ -17,26 +16,13 @@ mkdir -p "$SRC"
 
 if [ -x "$PREFIX/bin/ruby" ]; then echo "already built: $VER"; exit 0; fi
 
-if [ "$VER" = head ]; then
-  SHA="${2:-master}"
-  DIR="$SRC/ruby-head"
-  rm -rf "$DIR"
-  git init -q "$DIR"
-  git -C "$DIR" fetch -q --depth 1 https://github.com/ruby/ruby.git "$SHA"
-  git -C "$DIR" checkout -q FETCH_HEAD
-  git -C "$DIR" log -1 --format='%H %cI' > "$ROOT/build/head-commit.txt"
-  (cd "$DIR" && ./autogen.sh >/dev/null)
-  BASERUBY="${BASERUBY:-$(command -v ruby)}"
-  EXTRA=(--with-baseruby="$BASERUBY")
-else
-  MINOR="$(echo "$VER" | cut -d. -f1-2)"
-  TARBALL="ruby-$VER.tar.gz"
-  [ -f "$SRC/$TARBALL" ] || curl -fsSL -o "$SRC/$TARBALL" "https://cache.ruby-lang.org/pub/ruby/$MINOR/$TARBALL"
-  DIR="$SRC/ruby-$VER"
-  rm -rf "$DIR"
-  tar -C "$SRC" -xzf "$SRC/$TARBALL"
-  EXTRA=()
-fi
+MINOR="$(echo "$VER" | cut -d. -f1-2)"
+TARBALL="ruby-$VER.tar.gz"
+[ -f "$SRC/$TARBALL" ] || curl -fsSL -o "$SRC/$TARBALL" "https://cache.ruby-lang.org/pub/ruby/$MINOR/$TARBALL"
+DIR="$SRC/ruby-$VER"
+rm -rf "$DIR"
+tar -C "$SRC" -xzf "$SRC/$TARBALL"
+EXTRA=()
 
 case "$VER" in
   1.*)

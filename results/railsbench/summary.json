@@ -1,0 +1,61 @@
+{
+  "iterations": 5,
+  "ruby_bench_commit": "43d41e2",
+  "rubies": [
+    {
+      "name": "3.2.11",
+      "description": "ruby 3.2.11 (2026-03-27 revision 5483bfc1ae) [x86_64-linux]",
+      "runs": 5,
+      "rss_mib": 118.1,
+      "rss_mib_sd": 0.43011626335213166,
+      "hwm_mib": 119.2,
+      "hwm_mib_sd": 0.5099019513592787,
+      "time_ms": 1149,
+      "time_ms_sd": 8.961026726887942
+    },
+    {
+      "name": "3.3.14",
+      "description": "ruby 3.3.14 (2026-11-19 revision f4c37f481b) [x86_64-linux]",
+      "runs": 5,
+      "rss_mib": 114.0,
+      "rss_mib_sd": 0.7791020472313003,
+      "hwm_mib": 115.7,
+      "hwm_mib_sd": 0.8497058314499181,
+      "time_ms": 1153,
+      "time_ms_sd": 6.300793600809346
+    },
+    {
+      "name": "3.4.13",
+      "description": "ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]",
+      "runs": 5,
+      "rss_mib": 104.3,
+      "rss_mib_sd": 0.3033150177620605,
+      "hwm_mib": 104.4,
+      "hwm_mib_sd": 0.26832815729997433,
+      "time_ms": 1139,
+      "time_ms_sd": 12.621410380777577
+    },
+    {
+      "name": "4.0.10",
+      "description": "ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]",
+      "runs": 5,
+      "rss_mib": 114.4,
+      "rss_mib_sd": 0.8197560612767657,
+      "hwm_mib": 114.4,
+      "hwm_mib_sd": 0.8197560612767657,
+      "time_ms": 1103,
+      "time_ms_sd": 20.849460424672866
+    },
+    {
+      "name": "4.1.0-preview2",
+      "description": "ruby 4.1.0preview2 (2026-12-06T15:41:27Z main 1612762785) +PRISM [x86_64-linux]",
+      "runs": 5,
+      "rss_mib": 95.9,
+      "rss_mib_sd": 0.7937253933193773,
+      "hwm_mib": 96.0,
+      "hwm_mib_sd": 0.7569676347110208,
+      "time_ms": 1087,
+      "time_ms_sd": 9.757048734120374
+    }
+  ]
+}

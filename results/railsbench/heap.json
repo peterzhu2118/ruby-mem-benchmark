@@ -1,0 +1,946 @@
+{
+  "4.0.10": {
+    "ruby": "ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]",
+    "rss_kb": 119020,
+    "hwm_kb": 119020,
+    "maps_kb": {
+      "files": 19336,
+      "anon": 1984,
+      "malloc_heap": 66432,
+      "gc_pages": 30784,
+      "other": 484
+    },
+    "gc_heap_bytes": 31522816,
+    "empty_slot_bytes": 16099536,
+    "data_structs": {
+      "proc": {
+        "count": 5239,
+        "bytes": 419120
+      },
+      "mutex": {
+        "count": 292,
+        "bytes": 23360
+      },
+      "marshal_compat_table": {
+        "count": 1,
+        "bytes": 544
+      },
+      "encoding": {
+        "count": 103,
+        "bytes": 4120
+      },
+      "condvar": {
+        "count": 25,
+        "bytes": 1600
+      },
+      "VM/shape_tree": {
+        "count": 1,
+        "bytes": 146632
+      },
+      "ARGF": {
+        "count": 1,
+        "bytes": 128
+      },
+      "ENV": {
+        "count": 1,
+        "bytes": 40
+      },
+      "memory_view/exported_object_registry": {
+        "count": 1,
+        "bytes": 40
+      },
+      "thgroup": {
+        "count": 1,
+        "bytes": 40
+      },
+      "binding": {
+        "count": 1,
+        "bytes": 88
+      },
+      "VM/thread": {
+        "count": 2,
+        "bytes": 1128
+      },
+      "VM": {
+        "count": 1,
+        "bytes": 421936
+      },
+      "ractor/port": {
+        "count": 1,
+        "bytes": 56
+      },
+      "ractor": {
+        "count": 1,
+        "bytes": 513
+      },
+      "weakkeymap": {
+        "count": 2,
+        "bytes": 400
+      },
+      "autoload_const": {
+        "count": 229,
+        "bytes": 27480
+      },
+      "autoload_data": {
+        "count": 220,
+        "bytes": 17600
+      },
+      "autoload_table": {
+        "count": 53,
+        "bytes": 29952
+      },
+      "fiber": {
+        "count": 2,
+        "bytes": 61184
+      },
+      "weakmap": {
+        "count": 2,
+        "bytes": 432
+      },
+      "T_IMEMO/iseq": {
+        "count": 7,
+        "bytes": 15588
+      },
+      "OpenSSL/X509/STORE": {
+        "count": 1,
+        "bytes": 40
+      },
+      "BigDecimal": {
+        "count": 5,
+        "bytes": 388
+      },
+      "Thread::Queue": {
+        "count": 1,
+        "bytes": 76
+      },
+      "JSON::Ext::Parser/ParserConfig": {
+        "count": 1,
+        "bytes": 80
+      },
+      "JSON/Generator/State": {
+        "count": 1,
+        "bytes": 128
+      },
+      "StackProf": {
+        "count": 1,
+        "bytes": 24880
+      },
+      "digest/metadata": {
+        "count": 5,
+        "bytes": 200
+      },
+      "random/MT": {
+        "count": 1,
+        "bytes": 2560
+      },
+      "SQLite3::Backup": {
+        "count": 3,
+        "bytes": 216
+      },
+      "backtrace": {
+        "count": 1,
+        "bytes": 40
+      },
+      "VM/cc_table": {
+        "count": 4075,
+        "bytes": 2214048
+      },
+      "VM/managed_id_table": {
+        "count": 91,
+        "bytes": 32432
+      },
+      "VM/pin_array_list": {
+        "count": 2,
+        "bytes": 16592
+      },
+      "VM/marked_id_table": {
+        "count": 77,
+        "bytes": 13136
+      },
+      "method": {
+        "count": 19,
+        "bytes": 1520
+      },
+      "time": {
+        "count": 81,
+        "bytes": 6480
+      },
+      "monitor": {
+        "count": 24,
+        "bytes": 1920
+      },
+      "Process::Status": {
+        "count": 1,
+        "bytes": 80
+      },
+      "set": {
+        "count": 809,
+        "bytes": 195088
+      },
+      "VM/concurrent_set": {
+        "count": 2,
+        "bytes": 3145952
+      },
+      "dump_arg": {
+        "count": 1,
+        "bytes": 160
+      }
+    },
+    "heap_pages": 481,
+    "types": {
+      "IMEMO:callcache": {
+        "count": 23201,
+        "slot_bytes": 928040,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 23201
+        }
+      },
+      "STRING": {
+        "count": 86065,
+        "slot_bytes": 5971760,
+        "malloc_bytes": 102094,
+        "slot_sizes": {
+          "40": 38262,
+          "80": 41656,
+          "160": 5434,
+          "320": 678,
+          "640": 35
+        }
+      },
+      "DATA": {
+        "count": 11388,
+        "slot_bytes": 662880,
+        "malloc_bytes": 6165117,
+        "slot_sizes": {
+          "40": 6206,
+          "80": 5181,
+          "160": 1
+        }
+      },
+      "IMEMO:constcache": {
+        "count": 3558,
+        "slot_bytes": 142320,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 3558
+        }
+      },
+      "IMEMO:iseq": {
+        "count": 36781,
+        "slot_bytes": 1471240,
+        "malloc_bytes": 34616444,
+        "slot_sizes": {
+          "40": 36781
+        }
+      },
+      "IMEMO:ment": {
+        "count": 45015,
+        "slot_bytes": 1800600,
+        "malloc_bytes": 360120,
+        "slot_sizes": {
+          "40": 45015
+        }
+      },
+      "IMEMO:cref": {
+        "count": 9201,
+        "slot_bytes": 368040,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 9201
+        }
+      },
+      "ARRAY": {
+        "count": 19355,
+        "slot_bytes": 855720,
+        "malloc_bytes": 3913648,
+        "slot_sizes": {
+          "40": 18659,
+          "80": 441,
+          "160": 157,
+          "320": 43,
+          "640": 55
+        }
+      },
+      "IMEMO:env": {
+        "count": 4408,
+        "slot_bytes": 176320,
+        "malloc_bytes": 190296,
+        "slot_sizes": {
+          "40": 4408
+        }
+      },
+      "SYMBOL": {
+        "count": 3445,
+        "slot_bytes": 137800,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 3445
+        }
+      },
+      "STRUCT": {
+        "count": 559,
+        "slot_bytes": 34200,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 443,
+          "80": 26,
+          "160": 90
+        }
+      },
+      "REGEXP": {
+        "count": 1537,
+        "slot_bytes": 61480,
+        "malloc_bytes": 907069,
+        "slot_sizes": {
+          "40": 1537
+        }
+      },
+      "IMEMO:callinfo": {
+        "count": 1242,
+        "slot_bytes": 49680,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 1242
+        }
+      },
+      "FLOAT": {
+        "count": 7,
+        "slot_bytes": 280,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 7
+        }
+      },
+      "OBJECT": {
+        "count": 5451,
+        "slot_bytes": 434200,
+        "malloc_bytes": 34096,
+        "slot_sizes": {
+          "40": 2445,
+          "80": 2329,
+          "160": 576,
+          "320": 21,
+          "640": 80
+        }
+      },
+      "IMEMO:fields": {
+        "count": 833,
+        "slot_bytes": 49040,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 710,
+          "80": 66,
+          "160": 42,
+          "320": 3,
+          "640": 12
+        }
+      },
+      "FILE": {
+        "count": 7,
+        "slot_bytes": 280,
+        "malloc_bytes": 26312,
+        "slot_sizes": {
+          "40": 7
+        }
+      },
+      "COMPLEX": {
+        "count": 2,
+        "slot_bytes": 80,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 2
+        }
+      },
+      "BIGNUM": {
+        "count": 23,
+        "slot_bytes": 920,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 23
+        }
+      },
+      "IMEMO:cvar_entry": {
+        "count": 182,
+        "slot_bytes": 7280,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 182
+        }
+      },
+      "RATIONAL": {
+        "count": 628,
+        "slot_bytes": 25120,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 628
+        }
+      },
+      "IMEMO:ifunc": {
+        "count": 3,
+        "slot_bytes": 120,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 3
+        }
+      },
+      "IMEMO:svar": {
+        "count": 5,
+        "slot_bytes": 200,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 5
+        }
+      },
+      "HASH": {
+        "count": 2798,
+        "slot_bytes": 444080,
+        "malloc_bytes": 682496,
+        "slot_sizes": {
+          "80": 45,
+          "160": 2753
+        }
+      },
+      "MATCH": {
+        "count": 744,
+        "slot_bytes": 59520,
+        "malloc_bytes": 65472,
+        "slot_sizes": {
+          "80": 744
+        }
+      },
+      "CLASS": {
+        "count": 7700,
+        "slot_bytes": 1232000,
+        "malloc_bytes": 1614200,
+        "slot_sizes": {
+          "160": 7700
+        }
+      },
+      "MODULE": {
+        "count": 1168,
+        "slot_bytes": 186880,
+        "malloc_bytes": 456880,
+        "slot_sizes": {
+          "160": 1168
+        }
+      },
+      "ICLASS": {
+        "count": 2020,
+        "slot_bytes": 323200,
+        "malloc_bytes": 64224,
+        "slot_sizes": {
+          "160": 2020
+        }
+      }
+    }
+  },
+  "4.1.0-preview2": {
+    "ruby": "ruby 4.1.0preview2 (2026-12-06T15:41:27Z main 1612762785) +PRISM [x86_64-linux]",
+    "rss_kb": 98948,
+    "hwm_kb": 98948,
+    "maps_kb": {
+      "files": 20948,
+      "anon": 2004,
+      "malloc_heap": 49816,
+      "gc_pages": 25792,
+      "other": 388
+    },
+    "gc_heap_bytes": 26411008,
+    "empty_slot_bytes": 12492312,
+    "data_structs": {
+      "VM/shape_tree": {
+        "count": 1,
+        "bytes": 91528
+      },
+      "VM/const_path_tree": {
+        "count": 1,
+        "bytes": 40056
+      },
+      "symbol_id_entry_list": {
+        "count": 67,
+        "bytes": 552616
+      },
+      "encoding": {
+        "count": 103,
+        "bytes": 4120
+      },
+      "marshal_compat_table": {
+        "count": 1,
+        "bytes": 528
+      },
+      "proc": {
+        "count": 5170,
+        "bytes": 372128
+      },
+      "ENV": {
+        "count": 1,
+        "bytes": 40
+      },
+      "ARGF": {
+        "count": 1,
+        "bytes": 128
+      },
+      "memory_view/exported_object_registry": {
+        "count": 1,
+        "bytes": 40
+      },
+      "memory_view/entry": {
+        "count": 1,
+        "bytes": 40
+      },
+      "ractor": {
+        "count": 1,
+        "bytes": 9856
+      },
+      "VM": {
+        "count": 1,
+        "bytes": 328944
+      },
+      "VM/thread": {
+        "count": 2,
+        "bytes": 1049688
+      },
+      "fiber": {
+        "count": 2,
+        "bytes": 44848
+      },
+      "binding": {
+        "count": 1,
+        "bytes": 88
+      },
+      "thgroup": {
+        "count": 1,
+        "bytes": 40
+      },
+      "autoload_data": {
+        "count": 205,
+        "bytes": 16400
+      },
+      "autoload_const": {
+        "count": 213,
+        "bytes": 27264
+      },
+      "mutex": {
+        "count": 291,
+        "bytes": 23280
+      },
+      "condvar": {
+        "count": 25,
+        "bytes": 1600
+      },
+      "JSON::Ext::Parser/ParserConfig": {
+        "count": 1,
+        "bytes": 80
+      },
+      "JSON/Generator/State": {
+        "count": 1,
+        "bytes": 128
+      },
+      "Thread::Queue": {
+        "count": 1,
+        "bytes": 168
+      },
+      "BigDecimal": {
+        "count": 5,
+        "bytes": 388
+      },
+      "OpenSSL/X509/STORE": {
+        "count": 1,
+        "bytes": 40
+      },
+      "weakkeymap": {
+        "count": 2,
+        "bytes": 352
+      },
+      "digest/metadata": {
+        "count": 5,
+        "bytes": 200
+      },
+      "SQLite3::Backup": {
+        "count": 3,
+        "bytes": 216
+      },
+      "StackProf": {
+        "count": 1,
+        "bytes": 24880
+      },
+      "symbol_id_entry_directory": {
+        "count": 1,
+        "bytes": 1080
+      },
+      "backtrace": {
+        "count": 1,
+        "bytes": 40
+      },
+      "random/MT": {
+        "count": 1,
+        "bytes": 2560
+      },
+      "VM/cc_refinement_set": {
+        "count": 1,
+        "bytes": 64
+      },
+      "VM/cc_table": {
+        "count": 3172,
+        "bytes": 1666704
+      },
+      "VM/managed_id_table": {
+        "count": 85,
+        "bytes": 23248
+      },
+      "struct/info": {
+        "count": 98,
+        "bytes": 6272
+      },
+      "ractor/port": {
+        "count": 1,
+        "bytes": 64
+      },
+      "VM/marked_id_table": {
+        "count": 77,
+        "bytes": 10160
+      },
+      "monitor": {
+        "count": 24,
+        "bytes": 1536
+      },
+      "Process::Status": {
+        "count": 1,
+        "bytes": 64
+      },
+      "weakmap": {
+        "count": 2,
+        "bytes": 400
+      },
+      "VM/concurrent_set": {
+        "count": 2,
+        "bytes": 3145920
+      },
+      "set": {
+        "count": 809,
+        "bytes": 195088
+      },
+      "time": {
+        "count": 79,
+        "bytes": 6320
+      },
+      "method": {
+        "count": 19,
+        "bytes": 1520
+      },
+      "dump_arg": {
+        "count": 1,
+        "bytes": 512
+      }
+    },
+    "heap_pages": 403,
+    "types": {
+      "IMEMO:subclasses": {
+        "count": 1279,
+        "slot_bytes": 66272,
+        "malloc_bytes": 14336,
+        "slot_sizes": {
+          "32": 983,
+          "64": 141,
+          "80": 72,
+          "160": 66,
+          "512": 11,
+          "640": 6
+        }
+      },
+      "IMEMO:iseq": {
+        "count": 34618,
+        "slot_bytes": 1107776,
+        "malloc_bytes": 21330902,
+        "slot_sizes": {
+          "32": 34618
+        }
+      },
+      "OBJECT": {
+        "count": 5443,
+        "slot_bytes": 358520,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "32": 1007,
+          "40": 1437,
+          "64": 1941,
+          "80": 387,
+          "96": 193,
+          "128": 339,
+          "160": 40,
+          "256": 21,
+          "512": 78
+        }
+      },
+      "IMEMO:fields": {
+        "count": 1447,
+        "slot_bytes": 96464,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "32": 533,
+          "40": 66,
+          "64": 311,
+          "80": 358,
+          "96": 38,
+          "128": 118,
+          "160": 4,
+          "256": 4,
+          "512": 14,
+          "640": 1
+        }
+      },
+      "IMEMO:constcache": {
+        "count": 3076,
+        "slot_bytes": 98432,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "32": 3076
+        }
+      },
+      "FLOAT": {
+        "count": 7,
+        "slot_bytes": 224,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "32": 7
+        }
+      },
+      "HASH": {
+        "count": 2547,
+        "slot_bytes": 169952,
+        "malloc_bytes": 639840,
+        "slot_sizes": {
+          "32": 1,
+          "64": 2379,
+          "80": 58,
+          "96": 43,
+          "128": 52,
+          "160": 14
+        }
+      },
+      "FILE": {
+        "count": 7,
+        "slot_bytes": 224,
+        "malloc_bytes": 9928,
+        "slot_sizes": {
+          "32": 7
+        }
+      },
+      "BIGNUM": {
+        "count": 27,
+        "slot_bytes": 896,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "32": 23,
+          "40": 4
+        }
+      },
+      "COMPLEX": {
+        "count": 2,
+        "slot_bytes": 64,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "32": 2
+        }
+      },
+      "IMEMO:callinfo": {
+        "count": 1232,
+        "slot_bytes": 39424,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "32": 1232
+        }
+      },
+      "RATIONAL": {
+        "count": 628,
+        "slot_bytes": 20096,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "32": 628
+        }
+      },
+      "STRUCT": {
+        "count": 558,
+        "slot_bytes": 35696,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "32": 8,
+          "40": 368,
+          "64": 66,
+          "80": 25,
+          "96": 1,
+          "160": 90
+        }
+      },
+      "IMEMO:once_storage": {
+        "count": 13,
+        "slot_bytes": 416,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "32": 13
+        }
+      },
+      "DATA": {
+        "count": 10483,
+        "slot_bytes": 539184,
+        "malloc_bytes": 7112052,
+        "slot_sizes": {
+          "40": 6112,
+          "64": 3463,
+          "80": 907,
+          "512": 1
+        }
+      },
+      "STRING": {
+        "count": 84520,
+        "slot_bytes": 5123512,
+        "malloc_bytes": 84098,
+        "slot_sizes": {
+          "40": 37957,
+          "64": 36903,
+          "80": 3885,
+          "96": 1132,
+          "128": 1340,
+          "160": 2297,
+          "256": 923,
+          "512": 58,
+          "640": 16,
+          "768": 2,
+          "1024": 7
+        }
+      },
+      "IMEMO:ment": {
+        "count": 42664,
+        "slot_bytes": 1706560,
+        "malloc_bytes": 2730496,
+        "slot_sizes": {
+          "40": 42664
+        }
+      },
+      "ARRAY": {
+        "count": 14287,
+        "slot_bytes": 651792,
+        "malloc_bytes": 3345352,
+        "slot_sizes": {
+          "40": 13572,
+          "64": 347,
+          "80": 95,
+          "96": 65,
+          "128": 70,
+          "160": 21,
+          "256": 34,
+          "512": 53,
+          "640": 13,
+          "768": 4,
+          "1024": 13
+        }
+      },
+      "IMEMO:cref": {
+        "count": 9378,
+        "slot_bytes": 375120,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 9378
+        }
+      },
+      "IMEMO:callcache": {
+        "count": 17544,
+        "slot_bytes": 701760,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 17544
+        }
+      },
+      "IMEMO:env": {
+        "count": 4336,
+        "slot_bytes": 173440,
+        "malloc_bytes": 187296,
+        "slot_sizes": {
+          "40": 4336
+        }
+      },
+      "SYMBOL": {
+        "count": 3445,
+        "slot_bytes": 137800,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 3445
+        }
+      },
+      "IMEMO:cvar_entry": {
+        "count": 182,
+        "slot_bytes": 7280,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 182
+        }
+      },
+      "IMEMO:ifunc": {
+        "count": 3,
+        "slot_bytes": 120,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 3
+        }
+      },
+      "IMEMO:svar": {
+        "count": 5,
+        "slot_bytes": 200,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "40": 5
+        }
+      },
+      "IMEMO:cdhash": {
+        "count": 237,
+        "slot_bytes": 15168,
+        "malloc_bytes": 45856,
+        "slot_sizes": {
+          "64": 237
+        }
+      },
+      "MATCH": {
+        "count": 704,
+        "slot_bytes": 67536,
+        "malloc_bytes": 0,
+        "slot_sizes": {
+          "80": 3,
+          "96": 701
+        }
+      },
+      "CLASS": {
+        "count": 7128,
+        "slot_bytes": 1140480,
+        "malloc_bytes": 1228936,
+        "slot_sizes": {
+          "160": 7128
+        }
+      },
+      "MODULE": {
+        "count": 1147,
+        "slot_bytes": 183520,
+        "malloc_bytes": 346224,
+        "slot_sizes": {
+          "160": 1147
+        }
+      },
+      "ICLASS": {
+        "count": 2003,
+        "slot_bytes": 320480,
+        "malloc_bytes": 48264,
+        "slot_sizes": {
+          "160": 2003
+        }
+      },
+      "REGEXP": {
+        "count": 1524,
+        "slot_bytes": 780288,
+        "malloc_bytes": 208583,
+        "slot_sizes": {
+          "512": 1524
+        }
+      }
+    }
+  }
+}

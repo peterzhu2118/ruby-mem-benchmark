@@ -1,3 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Ruby Memory After Rails Boot</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,18 +22,7 @@
     --tip-border: #e1e0d9;
     --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
     --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
-      --grid: #2c2c2a; --axis: #383835; --heap: #3987e5;
-      --tip-bg: #242422; --tip-border: #383835; color-scheme: dark;
-    }
-  }
-  :root[data-theme="dark"] {
-    --surface: #1a1a19; --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
-    --grid: #2c2c2a; --axis: #383835; --heap: #3987e5;
-    --tip-bg: #242422; --tip-border: #383835; color-scheme: dark;
+    color-scheme: light;
   }
   body {
     background: var(--surface); color: var(--ink); font-family: var(--font-body);
@@ -42,6 +37,7 @@
   .sub { margin: 6px 0 0; color: var(--ink-2); max-width: 68ch; line-height: 1.5; }
   .chart-scroll { overflow-x: auto; }
   .chart { position: relative; min-width: 680px; }
+  .chart.narrow { min-width: 0; max-width: 600px; }
   svg { display: block; width: 100%; height: auto; font-family: var(--font-data); }
   .tick { fill: var(--muted); font-size: 11px; }
   .xlab { fill: var(--ink-2); font-size: 11px; }
@@ -71,8 +67,11 @@
   th { color: var(--muted); font-weight: 500; font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; }
   td { font-family: var(--font-data); }
   .foot { color: var(--muted); font-size: 0.8rem; line-height: 1.5; margin: 0; }
+  .sub a { color: var(--heap); }
 </style>
 
+</head>
+<body>
 <main>
   <section>
     <header>
@@ -81,8 +80,8 @@
     </header>
     <div class="chart-scroll"><div class="chart" id="boot-chart"></div></div>
     <ul class="notes">
-      <li><b>ruby-head is the lowest at 75.0 MB</b>: 18% below 4.0.10 and 23% below 1.8.7.</li>
-      <li><b>2.1.10 is the peak at 141.5 MB</b>, 89% above ruby-head.</li>
+      <li><b>4.1.0-preview2 is the lowest at 75.7 MB</b>: 17% below 4.0.10 and 22% below 1.8.7.</li>
+      <li><b>2.1.10 is the peak at 141.5 MB</b>, 87% above 4.1.0-preview2.</li>
     </ul>
     <details>
       <summary>Show data table</summary>
@@ -90,22 +89,42 @@
     </details>
   </section>
 
-  <p class="foot">Linux 7.0 x86_64, glibc 2.43 malloc, GCC 15.2. All Rubies built from source the same way, run with <code>--disable-gems</code>, no YJIT, <code>ulimit -s 8192</code>. ruby-head is commit 4f9356cb01 (2026-12-06).</p>
+  <section>
+    <header>
+      <h2>Peak memory running railsbench</h2>
+      <p class="sub">Peak RSS (<code>VmHWM</code>) of one process running <a href="https://github.com/ruby/ruby-bench/tree/main/benchmarks/railsbench">railsbench</a> from ruby-bench: a small SQLite-backed Rails 8.1 app serving HTML and JSON routes, 25 iterations of 2,000 requests. Rails 8.1 needs Ruby 3.2 or later. Median of 5 runs per Ruby, in MB.</p>
+    </header>
+    <div class="chart-scroll"><div class="chart narrow" id="rails-chart"></div></div>
+    <ul class="notes">
+      <li><b>4.1.0-preview2 is the lowest at 96.0 MB</b>: 16% below 4.0.10 and 8% below 3.4.13.</li>
+      <li><b>4.0.10 is 10.0 MB above 3.4.13</b> here, while the synthetic boot shows only 0.9 MB between them.</li>
+    </ul>
+    <details>
+      <summary>Show data table</summary>
+      <div class="table-scroll"><table id="rails-table"></table></div>
+    </details>
+  </section>
+
+  <p class="foot">Linux 7.0 x86_64, glibc 2.43 malloc, GCC 15.2. All Rubies built from source the same way, no YJIT, <code>ulimit -s 8192</code>. The boot benchmark runs with <code>--disable-gems</code>; railsbench runs with Bundler and its gems (ruby-bench <code>43d41e2</code>).</p>
 </main>
 
 <script>
 (function () {
   var VERSIONS = ["1.8.7", "1.9.3", "2.0.0", "2.1.10", "2.2.10", "2.3.8", "2.4.10", "2.5.9", "2.6.10",
-    "2.7.8", "3.0.7", "3.1.7", "3.2.11", "3.3.14", "3.4.13", "4.0.10", "head"];
+    "2.7.8", "3.0.7", "3.1.7", "3.2.11", "3.3.14", "3.4.13", "4.0.10", "4.1.0-preview2"];
 
   // [value, min, max, empty VM]
   var BOOT = [
-    [96.9, 96.8, 96.9, 4.3], [116.2, 116.2, 116.3, 6.5], [126.9, 126.3, 126.9, 6.8], [141.5, 141.3, 141.5, 15.2],
-    [118.8, 118.6, 119.0, 15.1], [114.9, 114.9, 115.0, 15.0], [98.4, 97.5, 99.0, 14.8], [99.1, 99.0, 99.8, 15.0],
-    [98.1, 98.0, 98.2, 19.4], [99.5, 99.4, 99.5, 19.5], [96.8, 96.6, 96.8, 20.1], [100.7, 100.3, 100.8, 20.5],
-    [101.0, 100.5, 101.1, 22.0], [97.4, 96.9, 97.4, 18.7], [90.8, 90.6, 90.8, 11.2], [91.7, 91.4, 92.5, 12.0],
-    [75.0, 74.8, 75.7, 12.4]
+    [96.9, 96.8, 96.9, 4.3], [116.2, 116.2, 116.3, 6.5], [126.9, 124.0, 126.9, 6.8], [141.5, 141.3, 141.6, 15.2],
+    [118.7, 118.6, 118.9, 15.1], [115.0, 114.9, 115.0, 15.0], [97.9, 96.4, 99.1, 14.8], [99.2, 98.9, 99.8, 14.9],
+    [98.1, 98.1, 98.2, 19.4], [99.5, 99.4, 99.6, 19.5], [96.7, 96.6, 96.8, 20.1], [100.7, 100.6, 100.9, 20.5],
+    [100.9, 100.6, 101.1, 21.9], [97.2, 96.9, 97.5, 18.7], [90.8, 90.7, 91.7, 11.3], [91.7, 91.5, 91.9, 11.9],
+    [75.7, 74.6, 76.0, 12.4]
   ];
+
+  // railsbench peak RSS: [median, min, max] over 5 runs
+  var RAILS_VERSIONS = ["3.2.11", "3.3.14", "3.4.13", "4.0.10", "4.1.0-preview2"];
+  var RAILS = [[119.2, 118.6, 119.8], [115.7, 115.2, 117.2], [104.4, 103.9, 104.5], [114.4, 113.9, 116.0], [96.0, 95.4, 97.3]];
   var NS = "http://www.w3.org/2000/svg";
   function f1(v) { return v.toFixed(1); }
 
@@ -119,7 +138,7 @@
     tip.hidden = true;
     host.appendChild(tip);
 
-    var W = 920, H = 380, M = { t: 28, r: 8, b: 34, l: 46 };
+    var W = opts.width || 920, H = 380, M = { t: 28, r: 8, b: 34, l: 46 };
     var PW = W - M.l - M.r, PH = H - M.t - M.b;
     svg.setAttribute("viewBox", "0 0 " + W + " " + H);
     function y(v) { return M.t + PH - (v / opts.yMax) * PH; }
@@ -141,20 +160,23 @@
     }
     el("text", { x: M.l - 8, y: M.t - 12, "text-anchor": "end", "class": "tick" }).textContent = "MB";
 
-    var band = PW / rows.length, bw = Math.round(band * 0.62);
+    var labels = opts.labels || VERSIONS;
+    var band = PW / rows.length, bw = Math.min(Math.round(band * 0.62), 56);
     var cols = [];
     rows.forEach(function (r, i) {
       var v = r[0], cx = M.l + band * i + band / 2, x = cx - bw / 2;
       var g = el("g", { "class": "col" });
       el("path", { d: topRounded(x, y(v), bw, y(0) - y(v), 4), fill: "var(--heap)" }, g);
-      el("text", { x: cx, y: y(v) - 6, "text-anchor": "middle", "class": "cap" }, g).textContent = Math.round(v) === v || v >= 200 ? Math.round(v) : f1(v);
-      el("text", { x: cx, y: H - M.b + 18, "text-anchor": "middle", "class": "xlab" }, g).textContent = VERSIONS[i];
+      el("text", { x: cx, y: y(v) - 6, "text-anchor": "middle", "class": "cap" }, g).textContent = f1(v);
+      labels[i].split("-").forEach(function (part, n) {
+        el("text", { x: cx, y: H - M.b + 16 + n * 13, "text-anchor": "middle", "class": "xlab" }, g).textContent = part;
+      });
       var hit = el("rect", { x: M.l + band * i, y: M.t, width: band, height: PH, "class": "hit", tabindex: 0,
-        "aria-label": "Ruby " + VERSIONS[i] + ": " + f1(v) + " MB" });
+        "aria-label": "Ruby " + labels[i] + ": " + f1(v) + " MB" });
       cols.push(g);
       function show() {
         cols.forEach(function (c, j) { c.classList.toggle("dim", j !== i); });
-        tip.innerHTML = "<strong>Ruby " + VERSIONS[i] + "</strong>" + opts.tipRows(r).map(function (p) {
+        tip.innerHTML = "<strong>Ruby " + labels[i] + "</strong>" + opts.tipRows(r).map(function (p) {
           return '<div class="row"><span>' + p[0] + '</span><b>' + p[1] + '</b></div>';
         }).join("");
         tip.hidden = false;
@@ -192,7 +214,7 @@
 
   drawChart(document.getElementById("boot-chart"), BOOT, {
     yMax: 160, step: 20,
-    label: "Column chart of RSS after boot for 17 Ruby versions, from 96.9 MB on 1.8.7 to a peak of 141.5 MB on 2.1.10 and a low of 75.0 MB on ruby-head.",
+    label: "Column chart of RSS after boot for 17 Ruby versions, from 96.9 MB on 1.8.7 to a peak of 141.5 MB on 2.1.10 and a low of 75.7 MB on 4.1.0-preview2.",
     tipRows: function (r) {
       return [["RSS after boot", f1(r[0]) + " MB"], ["Range over 10 runs", f1(r[1]) + "–" + f1(r[2])], ["Empty VM", f1(r[3]) + " MB"]];
     }
@@ -200,5 +222,17 @@
   fillTable(document.getElementById("boot-table"), ["Ruby", "RSS (MB)", "Min–max", "Empty VM (MB)"],
     BOOT.map(function (r, i) { return [VERSIONS[i], f1(r[0]), f1(r[1]) + "–" + f1(r[2]), f1(r[3])]; }));
 
+  drawChart(document.getElementById("rails-chart"), RAILS, {
+    yMax: 120, step: 20, labels: RAILS_VERSIONS, width: 480,
+    label: "Column chart of peak RSS running railsbench for 5 Ruby versions: 119.2 MB on 3.2.11, 115.7 on 3.3.14, 104.4 on 3.4.13, 114.4 on 4.0.10 and 96.0 MB on 4.1.0-preview2.",
+    tipRows: function (r) {
+      return [["Peak RSS", f1(r[0]) + " MB"], ["Range over 5 runs", f1(r[1]) + "–" + f1(r[2])]];
+    }
+  });
+  fillTable(document.getElementById("rails-table"), ["Ruby", "Peak RSS (MB)", "Min–max"],
+    RAILS.map(function (r, i) { return [RAILS_VERSIONS[i], f1(r[0]), f1(r[1]) + "–" + f1(r[2])]; }));
+
 })();
 </script>
+</body>
+</html>

@@ -4,7 +4,7 @@
 #
 # Output is fully deterministic (own LCG, no Random), so every Ruby version
 # loads byte-identical code. The *generated* code is restricted to syntax
-# that Ruby 1.8.7 through ruby-head all accept.
+# that Ruby 1.8.7 through 4.1 all accept.
 #
 # Shape targets come from a freshly generated Rails 8.1 app booted in
 # production mode with eager loading (see README.md, "Calibration").

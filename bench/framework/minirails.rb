@@ -7,7 +7,7 @@
 # compiled regexps, an I18n store, inflection rules, MIME registry, middleware
 # stack and an initializer graph.
 #
-# Deliberately written in the common subset of Ruby 1.8.7 .. ruby-head:
+# Deliberately written in the common subset of Ruby 1.8.7 .. 4.1:
 # no `->`, no `key:` hashes, no keyword args, no `singleton_class`, no
 # `each_with_object`, no `public_send`, no `require_relative`.
 
